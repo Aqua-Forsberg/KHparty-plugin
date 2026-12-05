@@ -1,0 +1,24 @@
+{
+  "Author": "Gotest / Arrenton; personal Party Edition fork",
+  "Name": "Kingdom Hearts Party Edition",
+  "InternalName": "KingdomHeartsPartyPlugin",
+  "AssemblyVersion": "1.0.14.2",
+  "Description": "Independent local fork of Kingdom Hearts UI Bars. Up to seven KH2 party rings, cross-world rosters, automatic Light/Full Party layouts, configurable buffs/debuffs, click targeting and a character portrait library. Uses its own settings and /khpartyconfig command. Can run alongside the maintained original with this edition's player HUD disabled.",
+  "ApplicableVersion": "any",
+  "RepoUrl": "https://github.com/Aqua-Forsberg/KHparty-plugin",
+  "Tags": [
+    "ui",
+    "kh",
+    "healthbar",
+    "party",
+    "portraits"
+  ],
+  "DalamudApiLevel": 15,
+  "LoadRequiredState": 0,
+  "LoadSync": false,
+  "CanUnloadAsync": false,
+  "LoadPriority": 0,
+  "Punchline": "Your local Kingdom Hearts party HUD and portrait library.",
+  "Changelog": "1.0.14.2: Party job icons now hide automatically when the game reports no valid job, instead of displaying the generic CLASS JOB tile. Applies to both the separate job badge and portrait placeholder. Icons return automatically when valid job data is available. Includes duty role sorting and optional custom portraits over the ring.",
+  "AcceptsFeedback": false
+}

@@ -1,0 +1,25 @@
+[
+  {
+    "Author": "Aqua-Forsberg; based on Gotest / Arrenton",
+    "Name": "Kingdom Hearts Party Edition",
+    "InternalName": "KingdomHeartsPartyPlugin",
+    "AssemblyVersion": "1.0.14.2",
+    "Description": "KH2-style party rings for up to seven other players, cross-world and Duty Finder support, independent Light/Full Party layouts, buffs/debuffs, and a character portrait library. Uses /khpartyconfig and separate settings from the original Kingdom Hearts plugin.",
+    "Punchline": "KH2-style party rings, portraits, and light/full-party layouts.",
+    "RepoUrl": "https://github.com/Aqua-Forsberg/KHparty-plugin",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/Aqua-Forsberg/KHparty-plugin/releases/download/v1.0.14.2/KingdomHeartsPartyEdition-1.0.14.2.zip",
+    "DownloadLinkUpdate": "https://github.com/Aqua-Forsberg/KHparty-plugin/releases/download/v1.0.14.2/KingdomHeartsPartyEdition-1.0.14.2.zip",
+    "Changelog": "1.0.14.2: Party job icons now hide automatically when the game reports no valid job, instead of displaying the generic CLASS JOB tile. Applies to both the separate job badge and portrait placeholder. Icons return automatically when valid job data is available. Includes duty role sorting and optional custom portraits over the ring.",
+    "Tags": [
+      "ui",
+      "kh",
+      "healthbar",
+      "party",
+      "portraits"
+    ]
+  }
+]
