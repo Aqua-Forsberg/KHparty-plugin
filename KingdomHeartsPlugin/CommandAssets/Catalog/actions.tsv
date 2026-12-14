@@ -1,0 +1,1530 @@
+Id	Name	DisplayName	Category	Jobs	Level	Relation	Parent	PvP	Kind	Unlock	Family
+3	Sprint	Sprint	Reaction	1,2,3,4,5,6,7,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43	0	GeneralAction	0	0	System	0	
+5	Teleport	Teleport	Reaction	1,2,3,4,5,6,7,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43	0	GeneralAction	0	0	System	4	
+6	Return	Return	Reaction	1,2,3,4,5,6,7,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43	0	GeneralAction	0	0	System	1	
+9	Fast Blade	Fast Blade	Attack	1,19	1	Base	0	0	Weaponskill	0	
+15	Riot Blade	Riot Blade	Attack	1,19	4	Combo	9	0	Weaponskill	0	
+16	Shield Bash	Shield Bash	Attack	1,19	10	Base	0	0	Weaponskill	0	
+17	Sentinel	Sentinel	Attack	1,19	38	Base	0	0	Ability	0	Sentinel
+20	Fight or Flight	Fight or Flight	Drive	1,19	2	Base	0	0	Ability	0	
+21	Rage of Halone	Rage of Halone	Attack	1,19	26	Combo	15	0	Weaponskill	0	Rage of Halone
+22	Bulwark	Bulwark	Attack	19	52	Base	0	0	Ability	0	
+23	Circle of Scorn	Circle of Scorn	Limit	1,19	50	Base	0	0	Ability	0	
+24	Shield Lob	Shield Lob	Attack	1,19	15	Base	0	0	Weaponskill	65798	
+27	Cover	Cover	Attack	19	45	Base	0	0	Ability	66595	
+28	Iron Will	Iron Will	Attack	1,19	10	Base	0	0	Ability	0	
+29	Spirits Within	Spirits Within	Limit	19	30	Base	0	0	Ability	66591	Spirits Within
+30	Hallowed Ground	Hallowed Ground	Attack	19	50	Base	0	0	Ability	66596	
+31	Heavy Swing	Heavy Swing	Attack	3,21	1	Base	0	0	Weaponskill	0	
+37	Maim	Maim	Attack	3,21	4	Combo	31	0	Weaponskill	0	
+38	Berserk	Berserk	Drive	3,21	6	Base	0	0	Ability	0	Berserk
+40	Thrill of Battle	Thrill of Battle	Attack	3,21	30	Base	0	0	Ability	65855	
+41	Overpower	Overpower	Attack	3,21	10	Base	0	0	Weaponskill	0	
+42	Storm's Path	Storm's Path	Attack	3,21	26	Combo	37	0	Weaponskill	0	
+43	Holmgang	Holmgang	Attack	3,21	42	Base	0	0	Ability	0	
+44	Vengeance	Vengeance	Attack	3,21	38	Base	0	0	Ability	0	Vengeance
+45	Storm's Eye	Storm's Eye	Attack	3,21	50	Combo	37	0	Weaponskill	0	
+46	Tomahawk	Tomahawk	Attack	3,21	15	Base	0	0	Weaponskill	65852	
+48	Defiance	Defiance	Attack	3,21	10	Base	0	0	Ability	0	
+49	Inner Beast	Inner Beast	Limit	21	35	Base	0	0	Weaponskill	66586	Inner Beast
+51	Steel Cyclone	Steel Cyclone	Limit	21	45	Base	0	0	Weaponskill	66589	Steel Cyclone
+52	Infuriate	Infuriate	Drive	21	50	Base	0	0	Ability	66590	
+53	Bootshine	Bootshine	Attack	2,20	1	Base	0	0	Weaponskill	0	Bootshine
+54	True Strike	True Strike	Attack	2,20	4	Base	0	0	Weaponskill	0	True Strike
+56	Snap Punch	Snap Punch	Attack	2,20	6	Base	0	0	Weaponskill	0	Snap Punch
+61	Twin Snakes	Twin Snakes	Attack	2,20	18	Base	0	0	Weaponskill	0	
+62	Arm of the Destroyer	Arm of the Destroyer	Attack	2,20	26	Base	0	0	Weaponskill	0	Arm of the Destroyer
+65	Mantra	Mantra	Attack	2,20	42	Base	0	0	Ability	0	
+66	Demolish	Demolish	Attack	2,20	30	Base	0	0	Weaponskill	0	
+69	Perfect Balance	Perfect Balance	Drive	20	50	Base	0	0	Ability	66602	
+70	Rockbreaker	Rockbreaker	Attack	20	30	Base	0	0	Weaponskill	66597	
+74	Dragon Kick	Dragon Kick	Attack	2,20	50	Base	0	0	Weaponskill	0	
+75	True Thrust	True Thrust	Attack	4,22	1	Base	0	0	Weaponskill	0	
+78	Vorpal Thrust	Vorpal Thrust	Attack	4,22	4	Combo	75	0	Weaponskill	0	Vorpal Thrust
+83	Life Surge	Life Surge	Drive	4,22	6	Base	0	0	Ability	0	
+84	Full Thrust	Full Thrust	Attack	4,22	26	Combo	78	0	Weaponskill	0	Full Thrust
+85	Lance Charge	Lance Charge	Drive	4,22	30	Base	0	0	Ability	65975	
+86	Doom Spike	Doom Spike	Attack	22	40	Base	0	0	Weaponskill	66605	
+87	Disembowel	Disembowel	Attack	4,22	18	Combo	75	0	Weaponskill	0	Disembowel
+88	Chaos Thrust	Chaos Thrust	Attack	4,22	50	Combo	87	0	Weaponskill	0	Chaos Thrust
+90	Piercing Talon	Piercing Talon	Attack	4,22	15	Base	0	0	Weaponskill	65591	
+92	Jump	Jump	Limit	22	30	Base	0	0	Ability	66603	Jump
+94	Elusive Jump	Elusive Jump	Attack	22	35	Base	0	0	Ability	66604	
+96	Dragonfire Dive	Dragonfire Dive	Limit	22	50	Base	0	0	Ability	66608	
+97	Heavy Shot	Heavy Shot	Attack	5,23	1	Base	0	0	Weaponskill	0	Heavy Shot
+98	Straight Shot	Straight Shot	Attack	5,23	2	Base	0	0	Weaponskill	0	Straight Shot
+100	Venomous Bite	Venomous Bite	Attack	5,23	6	Base	0	0	Weaponskill	0	Venomous Bite
+101	Raging Strikes	Raging Strikes	Drive	5,23	4	Base	0	0	Ability	0	
+106	Quick Nock	Quick Nock	Attack	5,23	18	Base	0	0	Weaponskill	0	Quick Nock
+107	Barrage	Barrage	Drive	5,23	38	Base	0	0	Ability	0	
+110	Bloodletter	Bloodletter	Attack	5,23	12	Base	0	0	Ability	0	Bloodletter
+112	Repelling Shot	Repelling Shot	Attack	5,23	15	Base	0	0	Ability	65604	
+113	Windbite	Windbite	Attack	5,23	30	Base	0	0	Weaponskill	65612	Windbite
+114	Mage's Ballad	Mage's Ballad	Drive	23	30	Base	0	0	Ability	66621	
+116	Army's Paeon	Army's Paeon	Drive	23	40	Base	0	0	Ability	66623	
+117	Rain of Death	Rain of Death	Attack	23	45	Base	0	0	Ability	66624	
+118	Battle Voice	Battle Voice	Drive	23	50	Base	0	0	Ability	66626	
+119	Stone	Stone	Magic	6,24	1	Base	0	0	Spell	0	Stone / Glare
+120	Cure	Cure	Magic	6,24	2	Base	0	0	Spell	0	
+121	Aero	Aero	Magic	6,24	4	Base	0	0	Spell	0	Aero / Dia
+124	Medica	Medica	Magic	6,24	10	Base	0	0	Spell	0	
+125	Raise	Raise	Magic	6,24	12	Base	0	0	Spell	0	
+127	Stone II	Stonera	Magic	6,24	18	Upgrade	119	0	Spell	0	Stone / Glare
+131	Cure III	Curaga	Magic	24	40	Base	0	0	Spell	66617	
+132	Aero II	Aerora	Magic	6,24	46	Upgrade	121	0	Spell	0	Aero / Dia
+133	Medica II	Medicara	Magic	6,24	50	Base	0	0	Spell	0	Medica II
+135	Cure II	Cura	Magic	6,24	30	Base	0	0	Spell	65977	
+136	Presence of Mind	Presence of Mind	Drive	24	30	Base	0	0	Ability	66615	
+137	Regen	Regen	Magic	24	35	Base	0	0	Spell	66616	
+139	Holy	Holy	Magic	24	45	Base	0	0	Spell	66619	Holy
+140	Benediction	Benediction	Magic	24	50	Base	0	0	Ability	66620	
+141	Fire	Fire	Magic	7,25	2	Base	0	0	Spell	0	
+142	Blizzard	Blizzard	Magic	7,25	1	Base	0	0	Spell	0	
+144	Thunder	Thunder	Magic	7,25	6	Base	0	0	Spell	0	Thunder - single
+147	Fire II	Fira	Magic	7,25	18	Base	0	0	Spell	0	Fire - area
+149	Transpose	Transpose	Magic	7,25	4	Base	0	0	Ability	0	
+152	Fire III	Firaga	Magic	7,25	35	Base	0	0	Spell	0	
+153	Thunder III	Thundaga	Magic	25	45	Upgrade	144	0	Spell	66612	Thunder - single
+154	Blizzard III	Blizzaga	Magic	25	35	Base	0	0	Spell	66610	
+155	Aetherial Manipulation	Aetherial Manipulation	Attack	7,25	50	Base	0	0	Ability	0	
+156	Scathe	Scathe	Magic	7,25	15	Base	0	0	Spell	65886	
+157	Manaward	Manaward	Magic	7,25	30	Base	0	0	Ability	65889	
+158	Manafont	Manafont	Drive	25	30	Base	0	0	Ability	66609	
+159	Freeze	Freeze	Magic	25	40	Base	0	0	Spell	66611	
+162	Flare	Flare	Magic	25	50	Base	0	0	Spell	66614	
+163	Ruin	Ruin	Magic	26,27	1	Base	0	0	Spell	0	Ruin
+166	Aetherflow	Aetherflow	Magic	28	45	Base	0	0	Ability	0	
+167	Energy Drain	Energy Drain	Magic	28	45	Base	0	0	Ability	0	
+172	Ruin II	Ruina	Magic	26,27	30	Upgrade	163	0	Spell	65997	Ruin
+173	Resurrection	Resurrection	Magic	26,27,28	12	Base	0	0	Spell	0	
+181	Fester	Fester	Limit	26,27	10	Base	0	0	Ability	0	Fester
+185	Adloquium	Adloquium	Magic	28	30	Base	0	0	Spell	66633	
+186	Succor	Succor	Magic	28	35	Base	0	0	Spell	66634	Succor / Concitation
+188	Sacred Soil	Sacred Soil	Magic	28	50	Base	0	0	Ability	66638	
+189	Lustrate	Lustrate	Magic	28	45	Base	0	0	Ability	66637	
+190	Physick	Physick	Magic	28	4	Base	0	0	Spell	0	
+197	Shield Wall	Shield Wall	Limit	1,3,19,21,32,37	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+198	Stronghold	Stronghold	Limit	1,3,19,21,32,37	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+199	Last Bastion	Last Bastion	Limit	1,19	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+200	Braver	Braver	Limit	2,4,20,22,29,30,34,39,41	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+201	Bladedance	Bladedance	Limit	2,4,20,22,29,30,34,39,41	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+202	Final Heaven	Final Heaven	Limit	2,20	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+203	Skyshard	Skyshard	Limit	7,25,26,27,35,42	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+204	Starstorm	Starstorm	Limit	7,25,26,27,35,42	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+205	Meteor	Meteor	Limit	7,25	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+206	Healing Wind	Healing Wind	Limit	6,24,28,33,40	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+207	Breath of the Earth	Breath of the Earth	Limit	6,24,28,33,40	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+208	Pulse of Life	Pulse of Life	Limit	6,24	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+2240	Spinning Edge	Spinning Edge	Attack	29,30	1	Base	0	0	Weaponskill	0	
+2241	Shade Shift	Shade Shift	Attack	29,30	2	Base	0	0	Ability	0	
+2242	Gust Slash	Gust Slash	Attack	29,30	4	Combo	2240	0	Weaponskill	0	
+2245	Hide	Hide	Attack	29,30	10	Base	0	0	Ability	0	
+2246	Assassinate	Assassinate	Limit	30	40	Base	0	0	Ability	0	Assassinate
+2247	Throwing Dagger	Throwing Dagger	Attack	29,30	15	Base	0	0	Weaponskill	65680	
+2248	Mug	Mug	Drive	29,30	15	Base	0	0	Ability	65681	Mug
+2254	Death Blossom	Death Blossom	Attack	29,30	38	Base	0	0	Weaponskill	0	
+2255	Aeolian Edge	Aeolian Edge	Attack	29,30	26	Combo	2242	0	Weaponskill	0	
+2258	Trick Attack	Trick Attack	Limit	29,30	18	Base	0	0	Ability	0	Trick Attack
+2259	Ten	Ten	Magic	30	30	Base	0	0	Ability	65748	Mudra
+2260	Ninjutsu	Ninjutsu	Magic	30	30	Base	0	0	Ability	65748	
+2261	Chi	Chi	Magic	30	35	Base	0	0	Ability	65750	Mudra
+2262	Shukuchi	Shukuchi	Attack	30	40	Base	0	0	Ability	65752	
+2263	Jin	Jin	Magic	30	45	Base	0	0	Ability	65768	Mudra
+2264	Kassatsu	Kassatsu	Drive	30	50	Base	0	0	Ability	65770	
+2265	Fuma Shuriken	Fuma Shuriken	Magic	30	30	Conditional	2260	0	Ability	65748	Ninjutsu
+2266	Katon	Katon	Magic	30	35	Conditional	2260	0	Ability	65750	Ninjutsu
+2267	Raiton	Raiton	Magic	30	35	Conditional	2260	0	Ability	65750	Ninjutsu
+2268	Hyoton	Hyoton	Magic	30	45	Conditional	2260	0	Ability	65768	Ninjutsu
+2269	Huton	Huton	Magic	30	45	Conditional	2260	0	Ability	65768	Ninjutsu
+2270	Doton	Doton	Magic	30	45	Conditional	2260	0	Ability	65768	Ninjutsu
+2271	Suiton	Suiton	Magic	30	45	Conditional	2260	0	Ability	65768	Ninjutsu
+2272	Rabbit Medium	Rabbit Medium	Magic	30	30	Conditional	2260	0	Ability	65748	Rabbit Medium
+2864	Rook Autoturret	Rook Autoturret	Summon	31	40	Base	0	0	Ability	67235	Rook Autoturret
+2866	Split Shot	Split Shot	Attack	31	1	Base	0	0	Weaponskill	0	Split Shot
+2868	Slug Shot	Slug Shot	Attack	31	2	Combo	2866	0	Weaponskill	0	Slug Shot
+2870	Spread Shot	Spread Shot	Attack	31	18	Base	0	0	Weaponskill	0	Spread Shot
+2872	Hot Shot	Hot Shot	Limit	31	4	Base	0	0	Weaponskill	0	Hot Shot
+2873	Clean Shot	Clean Shot	Attack	31	26	Combo	2868	0	Weaponskill	0	Clean Shot
+2874	Gauss Round	Gauss Round	Attack	31	15	Base	0	0	Ability	0	Gauss Round
+2876	Reassemble	Reassemble	Drive	31	10	Base	0	0	Ability	0	
+2878	Wildfire	Wildfire	Limit	31	45	Base	0	0	Ability	0	
+2887	Dismantle	Dismantle	Attack	31	62	Base	0	0	Ability	0	
+2890	Ricochet	Ricochet	Attack	31	50	Base	0	0	Ability	67240	Ricochet
+3538	Goring Blade	Goring Blade	Limit	19	54	FollowUp	0	0	Weaponskill	67570	Fight or Flight
+3539	Royal Authority	Royal Authority	Attack	19	60	Upgrade	21	0	Weaponskill	67573	Rage of Halone
+3540	Divine Veil	Divine Veil	Attack	19	56	Base	0	0	Ability	67571	
+3541	Clemency	Clemency	Magic	19	58	Base	0	0	Spell	67572	
+3542	Sheltron	Sheltron	Attack	19	35	Base	0	0	Ability	66592	Sheltron
+3543	Tornado Kick	Tornado Kick	Limit	20	60	Conditional	25764	0	Weaponskill	67567	Masterful Blitz
+3545	Elixir Field	Elixir Field	Limit	20	60	Conditional	25764	0	Weaponskill	67567	Masterful Blitz
+3547	the Forbidden Chakra	The Forbidden Chakra	Limit	20	54	Upgrade	25761	0	Ability	67564	Steel Peak
+3549	Fell Cleave	Fell Cleave	Limit	21	54	Upgrade	49	0	Weaponskill	66124	Inner Beast
+3550	Decimate	Decimate	Limit	21	60	Upgrade	51	0	Weaponskill	66137	Steel Cyclone
+3551	Raw Intuition	Raw Intuition	Attack	21	56	Base	0	0	Ability	66132	Raw Intuition
+3552	Equilibrium	Equilibrium	Attack	21	58	Base	0	0	Ability	66134	
+3554	Fang and Claw	Fang and Claw	Attack	22	56	Combo	84	0	Weaponskill	67229	
+3555	Geirskogul	Geirskogul	Limit	22	60	Base	0	0	Ability	67231	
+3556	Wheeling Thrust	Wheeling Thrust	Attack	22	58	Combo	88	0	Weaponskill	67230	
+3557	Battle Litany	Battle Litany	Drive	22	52	Base	0	0	Ability	67226	
+3558	Empyreal Arrow	Empyreal Arrow	Limit	23	54	Base	0	0	Ability	67251	
+3559	the Wanderer's Minuet	The Wanderer's Minuet	Drive	23	52	Base	0	0	Ability	67250	
+3560	Iron Jaws	Iron Jaws	Attack	23	56	Base	0	0	Weaponskill	67252	
+3561	the Warden's Paean	The Warden's Paean	Magic	23	35	Base	0	0	Ability	66622	
+3562	Sidewinder	Sidewinder	Limit	23	60	Base	0	0	Ability	67254	
+3563	Armor Crush	Armor Crush	Attack	30	54	Combo	2242	0	Weaponskill	67221	
+3566	Dream Within a Dream	Dream Within a Dream	Limit	30	56	Upgrade	2246	0	Ability	67222	Assassinate
+3568	Stone III	Stonega	Magic	24	54	Upgrade	127	0	Spell	67257	Stone / Glare
+3569	Asylum	Asylum	Magic	24	52	Base	0	0	Ability	67256	
+3570	Tetragrammaton	Tetragrammaton	Magic	24	60	Base	0	0	Ability	67261	
+3571	Assize	Assize	Limit	24	56	Base	0	0	Ability	67258	
+3573	Ley Lines	Ley Lines	Drive	25	52	Base	0	0	Ability	67215	
+3576	Blizzard IV	Blizzaja	Magic	25	58	Base	0	0	Spell	67218	
+3577	Fire IV	Firaja	Magic	25	60	Base	0	0	Spell	67219	
+3578	Painflare	Painflare	Limit	27	40	Base	0	0	Ability	66629	
+3579	Ruin III	Ruinga	Magic	27	54	Upgrade	172	0	Spell	67638	Ruin
+3581	Dreadwyrm Trance	Dreadwyrm Trance	Drive	27	58	Upgrade	25800	0	Spell	67640	Trance
+3582	Deathflare	Deathflare	Limit	27	60	Conditional	25822	0	Ability	67641	Astral Flow
+3583	Indomitability	Indomitability	Magic	28	52	Base	0	0	Ability	67208	
+3584	Broil	Broil	Magic	28	54	Upgrade	17869	0	Spell	67209	Ruin / Broil
+3585	Deployment Tactics	Deployment Tactics	Magic	28	56	Base	0	0	Ability	67210	
+3586	Emergency Tactics	Emergency Tactics	Magic	28	58	Base	0	0	Ability	67211	
+3587	Dissipation	Dissipation	Drive	28	60	Base	0	0	Ability	67212	
+3594	Benefic	Benefic	Magic	33	2	Base	0	0	Spell	0	
+3595	Aspected Benefic	Aspected Benefic	Magic	33	34	Base	0	0	Spell	0	
+3596	Malefic	Malefic	Magic	33	1	Base	0	0	Spell	0	Malefic
+3598	Malefic II	Malefira	Magic	33	54	Upgrade	3596	0	Spell	67558	Malefic
+3599	Combust	Combust	Magic	33	4	Base	0	0	Spell	0	Combust
+3600	Helios	Helios	Magic	33	10	Base	0	0	Spell	0	
+3601	Aspected Helios	Aspected Helios	Magic	33	40	Base	0	0	Spell	67551	Aspected Helios
+3603	Ascend	Ascend	Magic	33	12	Base	0	0	Spell	0	
+3606	Lightspeed	Lightspeed	Drive	33	6	Base	0	0	Ability	0	
+3608	Combust II	Combustra	Magic	33	46	Upgrade	3599	0	Spell	0	Combust
+3610	Benefic II	Benefira	Magic	33	26	Base	0	0	Spell	0	
+3612	Synastry	Synastry	Magic	33	50	Base	0	0	Ability	67554	
+3613	Collective Unconscious	Collective Unconscious	Magic	33	58	Base	0	0	Ability	67560	
+3614	Essential Dignity	Essential Dignity	Magic	33	15	Base	0	0	Ability	0	
+3615	Gravity	Gravity	Magic	33	45	Base	0	0	Spell	67553	Gravity
+3617	Hard Slash	Hard Slash	Attack	32	1	Base	0	0	Weaponskill	0	
+3621	Unleash	Unleash	Magic	32	6	Base	0	0	Spell	0	
+3623	Syphon Strike	Syphon Strike	Attack	32	2	Combo	3617	0	Weaponskill	0	
+3624	Unmend	Unmend	Magic	32	15	Base	0	0	Spell	0	
+3625	Blood Weapon	Blood Weapon	Drive	32	35	Base	0	0	Ability	67591	Blood Weapon
+3629	Grit	Grit	Attack	32	10	Base	0	0	Ability	0	
+3632	Souleater	Souleater	Attack	32	26	Combo	3623	0	Weaponskill	0	
+3634	Dark Mind	Dark Mind	Attack	32	45	Base	0	0	Ability	0	
+3636	Shadow Wall	Shadow Wall	Attack	32	38	Base	0	0	Ability	0	Shadow Wall
+3638	Living Dead	Living Dead	Attack	32	50	Base	0	0	Ability	67594	
+3639	Salted Earth	Salted Earth	Magic	32	52	Base	0	0	Ability	67596	
+3641	Abyssal Drain	Abyssal Drain	Limit	32	56	Base	0	0	Ability	67598	
+3643	Carve and Spit	Carve and Spit	Limit	32	60	Base	0	0	Ability	67600	
+4238	Big Shot	Big Shot	Limit	5,23,31,38	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+4239	Desperado	Desperado	Limit	5,23,31,38	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+4240	Land Waker	Land Waker	Limit	3,21	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+4241	Dark Force	Dark Force	Limit	32	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+4242	Dragonsong Dive	Dragonsong Dive	Limit	4,22	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+4243	Chimatsuri	Chimatsuri	Limit	29,30	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+4244	Sagittarius Arrow	Sagittarius Arrow	Limit	5,23	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+4245	Satellite Beam	Satellite Beam	Limit	31	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+4246	Teraflare	Teraflare	Limit	26,27	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+4247	Angel Feathers	Angel Feathers	Limit	28	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+4248	Astral Stasis	Astral Stasis	Limit	33	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+4262	Form Shift	Form Shift	Drive	20	52	Base	0	0	Weaponskill	67563	
+7381	Total Eclipse	Total Eclipse	Attack	1,19	6	Base	0	0	Weaponskill	0	
+7382	Intervention	Intervention	Attack	19	62	Base	0	0	Ability	0	
+7383	Requiescat	Requiescat	Drive	19	68	Base	0	0	Ability	0	Requiescat
+7384	Holy Spirit	Holy Spirit	Magic	19	64	Base	0	0	Spell	0	
+7385	Passage of Arms	Passage of Arms	Attack	19	70	Base	0	0	Ability	68111	
+7386	Onslaught	Onslaught	Attack	21	62	Base	0	0	Ability	0	
+7387	Upheaval	Upheaval	Limit	21	64	Base	0	0	Ability	0	
+7388	Shake It Off	Shake It Off	Attack	21	68	Base	0	0	Ability	0	
+7389	Inner Release	Inner Release	Drive	21	70	Upgrade	38	0	Ability	68440	Berserk
+7390	Delirium	Delirium	Drive	32	68	Upgrade	3625	0	Ability	0	Blood Weapon
+7391	Quietus	Quietus	Limit	32	64	Base	0	0	Weaponskill	0	Quietus
+7392	Bloodspiller	Bloodspiller	Limit	32	62	Base	0	0	Weaponskill	0	Bloodspiller
+7393	The Blackest Night	The Blackest Night	Magic	32	70	Base	0	0	Ability	68455	
+7394	Riddle of Earth	Riddle of Earth	Attack	20	64	Base	0	0	Ability	0	
+7395	Riddle of Fire	Riddle of Fire	Drive	20	68	Base	0	0	Ability	0	
+7396	Brotherhood	Brotherhood	Drive	20	70	Base	0	0	Ability	67966	
+7397	Sonic Thrust	Sonic Thrust	Attack	22	62	Combo	86	0	Weaponskill	0	
+7399	Mirage Dive	Mirage Dive	Reaction	22	68	FollowUp	92	0	Ability	0	Jump
+7400	Nastrond	Nastrond	Limit	22	70	FollowUp	3555	0	Ability	68450	Life of the Dragon
+7401	Hellfrog Medium	Hellfrog Medium	Summon	30	62	Base	0	0	Ability	0	
+7402	Bhavacakra	Bhavacakra	Limit	30	68	Base	0	0	Ability	0	
+7403	Ten Chi Jin	Ten Chi Jin	Drive	30	70	Base	0	0	Ability	68488	
+7404	Pitch Perfect	Pitch Perfect	Limit	23	52	FollowUp	3559	0	Ability	0	The Wanderer's Minuet
+7405	Troubadour	Troubadour	Magic	23	62	Base	0	0	Ability	0	
+7406	Caustic Bite	Caustic Bite	Attack	23	64	Upgrade	100	0	Weaponskill	0	Venomous Bite
+7407	Stormbite	Stormbite	Attack	23	64	Upgrade	113	0	Weaponskill	0	Windbite
+7408	Nature's Minne	Nature's Minne	Magic	23	66	Base	0	0	Ability	0	
+7409	Refulgent Arrow	Refulgent Arrow	Attack	23	70	Upgrade	98	0	Weaponskill	68430	Straight Shot
+7410	Heat Blast	Heat Blast	Attack	31	35	Base	0	0	Weaponskill	67234	Heat Blast
+7411	Heated Split Shot	Heated Split Shot	Attack	31	54	Upgrade	2866	0	Weaponskill	67243	Split Shot
+7412	Heated Slug Shot	Heated Slug Shot	Attack	31	60	Upgrade	2868	0	Weaponskill	67248	Slug Shot
+7413	Heated Clean Shot	Heated Clean Shot	Attack	31	64	Upgrade	2873	0	Weaponskill	0	Clean Shot
+7414	Barrel Stabilizer	Barrel Stabilizer	Drive	31	66	Base	0	0	Ability	0	
+7415	Rook Overdrive	Rook Overdrive	Summon	31	40	Base	0	0	Ability	0	Rook Overdrive
+7418	Flamethrower	Flamethrower	Limit	31	70	Base	0	0	Ability	68445	
+7419	Between the Lines	Between the Lines	Attack	25	62	Base	0	0	Ability	0	
+7420	Thunder IV	Thundaja	Magic	25	64	Upgrade	7447	0	Spell	0	Thunder - area
+7421	Triplecast	Triplecast	Drive	25	66	Base	0	0	Ability	0	
+7422	Foul	Foul	Limit	25	70	Base	0	0	Spell	68128	
+7426	Ruin IV	Ruinja	Magic	27	62	Conditional	0	0	Spell	0	Further Ruin
+7427	Summon Bahamut	Summon Bahamut	Drive	27	70	Upgrade	3581	0	Spell	68165	Trance
+7429	Enkindle Bahamut	Enkindle Bahamut	Limit	27	70	Base	0	0	Ability	68165	
+7430	Thin Air	Thin Air	Drive	24	58	Base	0	0	Ability	67259	
+7431	Stone IV	Stoneja	Magic	24	64	Upgrade	3568	0	Spell	0	Stone / Glare
+7432	Divine Benison	Divine Benison	Magic	24	66	Base	0	0	Ability	0	
+7433	Plenary Indulgence	Plenary Indulgence	Magic	24	70	Base	0	0	Ability	67954	
+7434	Excogitation	Excogitation	Magic	28	62	Base	0	0	Ability	0	
+7435	Broil II	Broilra	Magic	28	64	Upgrade	3584	0	Spell	0	Ruin / Broil
+7436	Chain Stratagem	Chain Stratagem	Magic	28	66	Base	0	0	Ability	0	
+7437	Aetherpact	Aetherpact	Summon	28	70	Base	0	0	Ability	68463	
+7439	Earthly Star	Earthly Star	Limit	33	62	Base	0	0	Ability	0	
+7442	Malefic III	Malefiga	Magic	33	64	Upgrade	3598	0	Spell	0	Malefic
+7444	Lord of Crowns	Lord of Crowns	Limit	33	70	Conditional	37022	0	Ability	0	Minor Arcana
+7445	Lady of Crowns	Lady of Crowns	Magic	33	70	Conditional	37022	0	Ability	0	Minor Arcana
+7447	Thunder II	Thundara	Magic	7,25	26	Base	0	0	Spell	0	Thunder - area
+7477	Hakaze	Hakaze	Attack	34	1	Base	0	0	Weaponskill	0	Hakaze
+7478	Jinpu	Jinpu	Attack	34	4	Combo	7477	0	Weaponskill	0	
+7479	Shifu	Shifu	Attack	34	18	Combo	7477	0	Weaponskill	0	
+7480	Yukikaze	Yukikaze	Attack	34	50	Combo	7477	0	Weaponskill	0	
+7481	Gekko	Gekko	Attack	34	30	Combo	7478	0	Weaponskill	0	
+7482	Kasha	Kasha	Attack	34	40	Combo	7479	0	Weaponskill	0	
+7483	Fuga	Fuga	Attack	34	26	Base	0	0	Weaponskill	0	Fuga
+7484	Mangetsu	Mangetsu	Attack	34	35	Combo	7483	0	Weaponskill	0	
+7485	Oka	Oka	Attack	34	45	Combo	7483	0	Weaponskill	0	
+7486	Enpi	Enpi	Attack	34	15	Base	0	0	Weaponskill	0	
+7487	Midare Setsugekka	Midare Setsugekka	Limit	34	50	Conditional	7867	0	Weaponskill	0	Iaijutsu
+7488	Tenka Goken	Tenka Goken	Limit	34	40	Conditional	7867	0	Weaponskill	0	Iaijutsu
+7489	Higanbana	Higanbana	Limit	34	30	Conditional	7867	0	Weaponskill	0	Iaijutsu
+7490	Hissatsu: Shinten	Hissatsu: Shinten	Attack	34	52	Base	0	0	Ability	0	
+7491	Hissatsu: Kyuten	Hissatsu: Kyuten	Attack	34	62	Base	0	0	Ability	0	
+7492	Hissatsu: Gyoten	Hissatsu: Gyoten	Attack	34	54	Base	0	0	Ability	0	
+7493	Hissatsu: Yaten	Hissatsu: Yaten	Attack	34	56	Base	0	0	Ability	0	
+7495	Hagakure	Hagakure	Drive	34	68	Base	0	0	Ability	0	
+7496	Hissatsu: Guren	Hissatsu: Guren	Limit	34	70	Base	0	0	Ability	68106	
+7497	Meditate	Meditate	Drive	34	60	Base	0	0	Ability	68101	
+7498	Third Eye	Third Eye	Attack	34	6	Base	0	0	Ability	0	Third Eye
+7499	Meikyo Shisui	Meikyo Shisui	Drive	34	50	Base	0	0	Ability	0	
+7503	Jolt	Jolt	Magic	35	2	Base	0	0	Spell	0	Jolt
+7504	Riposte	Riposte	Attack	35	1	Base	0	0	Weaponskill	0	
+7505	Verthunder	Verthunder	Magic	35	4	Base	0	0	Spell	0	Verthunder - single
+7506	Corps-a-corps	Corps-a-corps	Attack	35	6	Base	0	0	Ability	0	
+7507	Veraero	Veraero	Magic	35	10	Base	0	0	Spell	0	Veraero - single
+7509	Scatter	Scatter	Magic	35	15	Base	0	0	Spell	0	Scatter / Impact
+7510	Verfire	Verfire	Magic	35	26	Conditional	0	0	Spell	0	Verfire Ready
+7511	Verstone	Verstone	Magic	35	30	Conditional	0	0	Spell	0	Verstone Ready
+7512	Zwerchhau	Zwerchhau	Attack	35	35	Combo	7504	0	Weaponskill	0	
+7513	Moulinet	Moulinet	Attack	35	52	Base	0	0	Weaponskill	0	
+7514	Vercure	Vercure	Magic	35	54	Base	0	0	Spell	0	
+7515	Displacement	Displacement	Attack	35	40	Base	0	0	Ability	0	
+7516	Redoublement	Redoublement	Attack	35	50	Combo	7512	0	Weaponskill	0	
+7517	Fleche	Fleche	Limit	35	45	Base	0	0	Ability	0	
+7518	Acceleration	Acceleration	Drive	35	50	Base	0	0	Ability	0	
+7519	Contre Sixte	Contre Sixte	Limit	35	56	Base	0	0	Ability	0	
+7520	Embolden	Embolden	Drive	35	58	Base	0	0	Ability	0	
+7521	Manafication	Manafication	Drive	35	60	Base	0	0	Ability	68118	
+7523	Verraise	Verraise	Magic	35	64	Base	0	0	Spell	0	
+7524	Jolt II	Joltra	Magic	35	62	Upgrade	7503	0	Spell	0	Jolt
+7525	Verflare	Verflare	Magic	35	68	Conditional	7505	0	Spell	0	Mana Stacks - black
+7526	Verholy	Verholy	Magic	35	70	Conditional	7507	0	Spell	68123	Mana Stacks - white
+7527	Enchanted Riposte	Enchanted Riposte	Attack	35	1	Conditional	7504	0	Weaponskill	0	Enchanted Riposte
+7528	Enchanted Zwerchhau	Enchanted Zwerchhau	Attack	35	35	Conditional	7512	0	Weaponskill	0	Enchanted Zwerchhau
+7529	Enchanted Redoublement	Enchanted Redoublement	Attack	35	50	Conditional	7516	0	Weaponskill	0	Enchanted Redoublement
+7530	Enchanted Moulinet	Enchanted Moulinet	Attack	35	52	Conditional	7513	0	Weaponskill	0	Enchanted Moulinet
+7531	Rampart	Rampart	Reaction	1,3,19,21,32,37	8	RoleAction	0	0	Ability	0	
+7533	Provoke	Provoke	Reaction	1,3,19,21,32,37	15	RoleAction	0	0	Ability	0	
+7535	Reprisal	Reprisal	Reaction	1,3,19,21,32,37	22	RoleAction	0	0	Ability	0	
+7537	Shirk	Shirk	Reaction	1,3,19,21,32,37	48	RoleAction	0	0	Ability	0	
+7538	Interject	Interject	Reaction	1,3,19,21,32,37	18	RoleAction	0	0	Ability	0	
+7540	Low Blow	Low Blow	Reaction	1,3,19,21,32,37	12	RoleAction	0	0	Ability	0	
+7541	Second Wind	Second Wind	Reaction	2,4,5,20,22,23,29,30,31,34,38,39,41	8	RoleAction	0	0	Ability	0	
+7542	Bloodbath	Bloodbath	Reaction	2,4,20,22,29,30,34,39,41	12	RoleAction	0	0	Ability	0	
+7546	True North	True North	Reaction	2,4,20,22,29,30,34,39,41	50	RoleAction	0	0	Ability	0	
+7548	Arm's Length	Arm's Length	Reaction	1,2,3,4,5,19,20,21,22,23,29,30,31,32,34,37,38,39,41	32	RoleAction	0	0	Ability	0	
+7549	Feint	Feint	Reaction	2,4,20,22,29,30,34,39,41	22	RoleAction	0	0	Ability	0	
+7551	Head Graze	Head Graze	Reaction	5,23,31,38	24	RoleAction	0	0	Ability	0	
+7553	Foot Graze	Foot Graze	Reaction	5,23,31,38	10	RoleAction	0	0	Ability	0	
+7554	Leg Graze	Leg Graze	Reaction	5,23,31,38	6	RoleAction	0	0	Ability	0	
+7557	Peloton	Peloton	Reaction	5,23,31,38	20	RoleAction	0	0	Ability	0	
+7559	Surecast	Surecast	Reaction	6,7,24,25,26,27,28,33,35,36,40,42	44	RoleAction	0	0	Ability	0	
+7560	Addle	Addle	Reaction	7,25,26,27,35,36,42	8	RoleAction	0	0	Ability	0	
+7561	Swiftcast	Swiftcast	Reaction	6,7,24,25,26,27,28,33,35,36,40,42	18	RoleAction	0	0	Ability	0	
+7562	Lucid Dreaming	Lucid Dreaming	Reaction	6,7,24,25,26,27,28,33,35,36,40,42	14	RoleAction	0	0	Ability	0	
+7568	Esuna	Esuna	Reaction	6,24,28,33,40	10	RoleAction	0	0	Spell	0	
+7571	Rescue	Rescue	Reaction	6,24,28,33,40	48	RoleAction	0	0	Ability	0	
+7861	Doom of the Living	Doom of the Living	Limit	34	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+7862	Vermilion Scourge	Vermilion Scourge	Limit	35	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+7863	Leg Sweep	Leg Sweep	Reaction	2,4,20,22,29,30,34,39,41	10	RoleAction	0	0	Ability	0	
+7867	Iaijutsu	Iaijutsu	Limit	34	30	Base	0	0	Weaponskill	0	
+7869	Dissolve Union	Dissolve Union	Summon	28	70	FollowUp	7437	0	Ability	68463	Fey Union
+8324	Stellar Detonation	Stellar Detonation	Limit	33	62	FollowUp	7439	0	Ability	0	Earthly Star
+11383	Snort	Snort	Magic	36	1	Learned	0	0	Spell	102	
+11384	4-tonze Weight	4-tonze Weight	Magic	36	1	Learned	0	0	Spell	103	
+11385	Water Cannon	Water Cannon	Magic	36	1	Learned	0	0	Spell	104	
+11386	Song of Torment	Song of Torment	Magic	36	1	Learned	0	0	Spell	105	
+11387	High Voltage	High Voltage	Magic	36	1	Learned	0	0	Spell	106	
+11388	Bad Breath	Bad Breath	Magic	36	1	Learned	0	0	Spell	107	
+11389	Flying Frenzy	Flying Frenzy	Magic	36	1	Learned	0	0	Spell	108	
+11390	Aqua Breath	Aqua Breath	Magic	36	1	Learned	0	0	Spell	109	
+11391	Plaincracker	Plaincracker	Magic	36	1	Learned	0	0	Spell	110	
+11392	Acorn Bomb	Acorn Bomb	Magic	36	1	Learned	0	0	Spell	111	
+11393	Bristle	Bristle	Drive	36	1	Learned	0	0	Spell	112	
+11394	Mind Blast	Mind Blast	Magic	36	1	Learned	0	0	Spell	113	
+11395	Blood Drain	Blood Drain	Magic	36	1	Learned	0	0	Spell	114	
+11396	Bomb Toss	Bomb Toss	Magic	36	1	Learned	0	0	Spell	115	
+11397	1000 Needles	1000 Needles	Magic	36	1	Learned	0	0	Spell	116	
+11398	Drill Cannons	Drill Cannons	Magic	36	1	Learned	0	0	Spell	117	
+11399	the Look	the Look	Magic	36	1	Learned	0	0	Spell	118	
+11400	Sharpened Knife	Sharpened Knife	Magic	36	1	Learned	0	0	Spell	119	
+11401	Loom	Loom	Magic	36	1	Learned	0	0	Spell	120	
+11402	Flame Thrower	Flame Thrower	Magic	36	1	Learned	0	0	Spell	121	
+11403	Faze	Faze	Magic	36	1	Learned	0	0	Spell	122	
+11404	Glower	Glower	Magic	36	1	Learned	0	0	Spell	123	
+11405	Missile	Missile	Magic	36	1	Learned	0	0	Spell	124	
+11406	White Wind	White Wind	Magic	36	1	Learned	0	0	Spell	125	
+11407	Final Sting	Final Sting	Limit	36	1	Learned	0	0	Spell	126	
+11408	Self-destruct	Self-destruct	Limit	36	1	Learned	0	0	Spell	127	
+11409	Transfusion	Transfusion	Magic	36	1	Learned	0	0	Spell	128	
+11410	Toad Oil	Toad Oil	Magic	36	1	Learned	0	0	Spell	129	
+11411	Off-guard	Off-guard	Magic	36	1	Learned	0	0	Spell	130	
+11412	Sticky Tongue	Sticky Tongue	Magic	36	1	Learned	0	0	Spell	131	
+11413	Tail Screw	Tail Screw	Magic	36	1	Learned	0	0	Spell	132	
+11414	Level 5 Petrify	Level 5 Petrify	Magic	36	1	Learned	0	0	Spell	133	
+11415	Moon Flute	Moon Flute	Drive	36	1	Learned	0	0	Spell	134	
+11416	Doom	Doom	Magic	36	1	Learned	0	0	Spell	135	
+11417	Mighty Guard	Mighty Guard	Drive	36	1	Learned	0	0	Spell	136	
+11418	Ice Spikes	Ice Spikes	Magic	36	1	Learned	0	0	Spell	137	
+11419	the Ram's Voice	the Ram's Voice	Magic	36	1	Learned	0	0	Spell	138	
+11420	the Dragon's Voice	the Dragon's Voice	Magic	36	1	Learned	0	0	Spell	139	
+11421	Peculiar Light	Peculiar Light	Magic	36	1	Learned	0	0	Spell	140	
+11422	Ink Jet	Ink Jet	Magic	36	1	Learned	0	0	Spell	141	
+11423	Flying Sardine	Flying Sardine	Magic	36	1	Learned	0	0	Spell	142	
+11424	Diamondback	Diamondback	Magic	36	1	Learned	0	0	Spell	143	
+11425	Fire Angon	Fire Angon	Magic	36	1	Learned	0	0	Spell	144	
+11426	Feather Rain	Feather Rain	Limit	36	1	Learned	0	0	Ability	145	
+11427	Eruption	Eruption	Limit	36	1	Learned	0	0	Ability	146	
+11428	Mountain Buster	Mountain Buster	Limit	36	1	Learned	0	0	Ability	147	
+11429	Shock Strike	Shock Strike	Limit	36	1	Learned	0	0	Ability	148	
+11430	Glass Dance	Glass Dance	Limit	36	1	Learned	0	0	Ability	149	
+11431	Veil of the Whorl	Veil of the Whorl	Magic	36	1	Learned	0	0	Ability	150	
+15989	Cascade	Cascade	Attack	38	1	Base	0	0	Weaponskill	0	
+15990	Fountain	Fountain	Attack	38	2	Combo	15989	0	Weaponskill	0	
+15991	Reverse Cascade	Reverse Cascade	Attack	38	20	Conditional	0	0	Weaponskill	0	
+15992	Fountainfall	Fountainfall	Attack	38	40	Conditional	0	0	Weaponskill	0	
+15993	Windmill	Windmill	Attack	38	15	Base	0	0	Weaponskill	0	
+15994	Bladeshower	Bladeshower	Attack	38	25	Combo	15993	0	Weaponskill	0	
+15995	Rising Windmill	Rising Windmill	Attack	38	35	Conditional	0	0	Weaponskill	0	
+15996	Bloodshower	Bloodshower	Attack	38	45	Conditional	0	0	Weaponskill	0	
+15997	Standard Step	Standard Step	Drive	38	15	Base	0	0	Weaponskill	0	
+15998	Technical Step	Technical Step	Drive	38	70	Base	0	0	Weaponskill	68790	
+15999	Emboite	Emboite	Reaction	38	15	Conditional	15989	0	Weaponskill	0	Dance steps
+16000	Entrechat	Entrechat	Reaction	38	15	Conditional	15990	0	Weaponskill	0	Dance steps
+16001	Jete	Jete	Reaction	38	15	Conditional	15991	0	Weaponskill	0	Dance steps
+16002	Pirouette	Pirouette	Reaction	38	15	Conditional	15992	0	Weaponskill	0	Dance steps
+16003	Standard Finish	Standard Finish	Limit	38	15	FollowUp	15997	0	Weaponskill	0	Standard Step
+16004	Technical Finish	Technical Finish	Limit	38	70	FollowUp	15998	0	Weaponskill	68790	Technical Step
+16005	Saber Dance	Saber Dance	Limit	38	76	Base	0	0	Weaponskill	0	
+16006	Closed Position	Closed Position	Magic	38	60	Base	0	0	Ability	0	
+16007	Fan Dance	Fan Dance	Attack	38	30	Base	0	0	Ability	0	
+16008	Fan Dance II	Fan Dance II	Attack	38	50	Base	0	0	Ability	0	
+16009	Fan Dance III	Fan Dance III	Attack	38	66	Conditional	0	0	Ability	0	
+16010	En Avant	En Avant	Attack	38	50	Base	0	0	Ability	0	
+16011	Devilment	Devilment	Drive	38	62	Base	0	0	Ability	0	
+16012	Shield Samba	Shield Samba	Magic	38	56	Base	0	0	Ability	0	
+16013	Flourish	Flourish	Drive	38	72	Base	0	0	Ability	0	
+16014	Improvisation	Improvisation	Magic	38	80	Base	0	0	Ability	0	
+16015	Curing Waltz	Curing Waltz	Magic	38	52	Base	0	0	Ability	0	
+16137	Keen Edge	Keen Edge	Attack	37	1	Base	0	0	Weaponskill	0	
+16138	No Mercy	No Mercy	Drive	37	2	Base	0	0	Ability	0	
+16139	Brutal Shell	Brutal Shell	Attack	37	4	Combo	16137	0	Weaponskill	0	
+16140	Camouflage	Camouflage	Attack	37	6	Base	0	0	Ability	0	
+16141	Demon Slice	Demon Slice	Attack	37	10	Base	0	0	Weaponskill	0	
+16142	Royal Guard	Royal Guard	Attack	37	10	Base	0	0	Ability	0	
+16143	Lightning Shot	Lightning Shot	Attack	37	15	Base	0	0	Weaponskill	0	
+16144	Danger Zone	Danger Zone	Limit	37	18	Base	0	0	Ability	0	Danger Zone
+16145	Solid Barrel	Solid Barrel	Attack	37	26	Combo	16139	0	Weaponskill	0	
+16146	Gnashing Fang	Gnashing Fang	Limit	37	60	Base	0	0	Weaponskill	0	Gnashing Fang
+16147	Savage Claw	Savage Claw	Limit	37	60	FollowUp	16146	0	Weaponskill	0	Gnashing Fang
+16148	Nebula	Nebula	Attack	37	38	Base	0	0	Ability	0	Nebula
+16149	Demon Slaughter	Demon Slaughter	Attack	37	40	Combo	16141	0	Weaponskill	0	
+16150	Wicked Talon	Wicked Talon	Limit	37	60	FollowUp	16146	0	Weaponskill	0	Gnashing Fang
+16151	Aurora	Aurora	Attack	37	45	Base	0	0	Ability	0	
+16152	Superbolide	Superbolide	Attack	37	50	Base	0	0	Ability	0	
+16153	Sonic Break	Sonic Break	Limit	37	54	FollowUp	0	0	Weaponskill	0	No Mercy
+16155	Continuation	Continuation	Reaction	37	70	Base	0	0	Ability	68802	Continuation
+16156	Jugular Rip	Jugular Rip	Reaction	37	70	FollowUp	16155	0	Ability	68802	Continuation
+16157	Abdomen Tear	Abdomen Tear	Reaction	37	70	FollowUp	16155	0	Ability	68802	Continuation
+16158	Eye Gouge	Eye Gouge	Reaction	37	70	FollowUp	16155	0	Ability	68802	Continuation
+16159	Bow Shock	Bow Shock	Limit	37	62	Base	0	0	Ability	0	
+16160	Heart of Light	Heart of Light	Attack	37	64	Base	0	0	Ability	0	
+16161	Heart of Stone	Heart of Stone	Attack	37	68	Base	0	0	Ability	0	Heart of Stone
+16162	Burst Strike	Burst Strike	Attack	37	30	Base	0	0	Weaponskill	0	
+16163	Fated Circle	Fated Circle	Attack	37	72	Base	0	0	Weaponskill	0	
+16164	Bloodfest	Bloodfest	Drive	37	76	Base	0	0	Ability	0	
+16165	Blasting Zone	Blasting Zone	Limit	37	80	Upgrade	16144	0	Ability	0	Danger Zone
+16191	Single Standard Finish	Single Standard Finish	Limit	38	15	FollowUp	15997	0	Weaponskill	0	Standard Step
+16192	Double Standard Finish	Double Standard Finish	Limit	38	15	FollowUp	15997	0	Weaponskill	0	Standard Step
+16193	Single Technical Finish	Single Technical Finish	Limit	38	70	FollowUp	15998	0	Weaponskill	68790	Technical Step
+16194	Double Technical Finish	Double Technical Finish	Limit	38	70	FollowUp	15998	0	Weaponskill	68790	Technical Step
+16195	Triple Technical Finish	Triple Technical Finish	Limit	38	70	FollowUp	15998	0	Weaponskill	68790	Technical Step
+16196	Quadruple Technical Finish	Quadruple Technical Finish	Limit	38	70	FollowUp	15998	0	Weaponskill	68790	Technical Step
+16230	Physick	Physick	Magic	26,27	4	Base	0	0	Spell	0	
+16457	Prominence	Prominence	Attack	19	40	Combo	7381	0	Weaponskill	66593	
+16458	Holy Circle	Holy Circle	Magic	19	72	Base	0	0	Spell	0	
+16459	Confiteor	Confiteor	Magic	19	80	FollowUp	0	0	Spell	0	Confiteor
+16460	Atonement	Atonement	Attack	19	76	FollowUp	0	0	Weaponskill	0	Atonement
+16461	Intervene	Intervene	Attack	19	66	Base	0	0	Ability	0	
+16462	Mythril Tempest	Mythril Tempest	Attack	21	40	Combo	41	0	Weaponskill	66587	
+16463	Chaotic Cyclone	Chaotic Cyclone	Limit	21	72	Conditional	3550	0	Weaponskill	0	Steel Cyclone
+16464	Nascent Flash	Nascent Flash	Attack	21	76	Base	0	0	Ability	0	
+16465	Inner Chaos	Inner Chaos	Limit	21	80	Conditional	3549	0	Weaponskill	0	Inner Beast
+16466	Flood of Darkness	Flood of Darkness	Magic	32	30	Base	0	0	Ability	67590	Flood of Darkness
+16467	Edge of Darkness	Edge of Darkness	Magic	32	40	Base	0	0	Ability	67592	Edge of Darkness
+16468	Stalwart Soul	Stalwart Soul	Magic	32	40	Combo	3621	0	Spell	0	
+16469	Flood of Shadow	Flood of Shadow	Magic	32	74	Upgrade	16466	0	Ability	0	Flood of Darkness
+16470	Edge of Shadow	Edge of Shadow	Magic	32	74	Upgrade	16467	0	Ability	0	Edge of Darkness
+16471	Dark Missionary	Dark Missionary	Attack	32	66	Base	0	0	Ability	0	
+16472	Living Shadow	Living Shadow	Summon	32	80	Base	0	0	Ability	0	
+16473	Four-point Fury	Four-point Fury	Attack	20	45	Base	0	0	Weaponskill	66600	
+16474	Enlightenment	Enlightenment	Limit	20	74	Upgrade	25763	0	Ability	0	Howling Fist
+16476	Six-sided Star	Six-sided Star	Limit	20	80	Base	0	0	Weaponskill	0	
+16477	Coerthan Torment	Coerthan Torment	Attack	22	72	Combo	7397	0	Weaponskill	0	
+16478	High Jump	High Jump	Limit	22	74	Upgrade	92	0	Ability	0	Jump
+16479	Raiden Thrust	Raiden Thrust	Attack	22	76	Conditional	75	0	Weaponskill	0	True Thrust
+16480	Stardiver	Stardiver	Limit	22	80	Base	0	0	Ability	0	
+16481	Hissatsu: Senei	Hissatsu: Senei	Limit	34	72	Base	0	0	Ability	0	
+16482	Ikishoten	Ikishoten	Drive	34	68	Base	0	0	Ability	0	
+16483	Tsubame-gaeshi	Tsubame-gaeshi	Limit	34	74	Base	0	0	Weaponskill	0	
+16485	Kaeshi: Goken	Kaeshi: Goken	Limit	34	74	FollowUp	16483	0	Weaponskill	0	Tsubame-gaeshi
+16486	Kaeshi: Setsugekka	Kaeshi: Setsugekka	Limit	34	74	FollowUp	16483	0	Weaponskill	0	Tsubame-gaeshi
+16487	Shoha	Shoha	Limit	34	80	Base	0	0	Ability	0	
+16488	Hakke Mujinsatsu	Hakke Mujinsatsu	Attack	30	52	Combo	2254	0	Weaponskill	67220	
+16489	Meisui	Meisui	Drive	30	72	Base	0	0	Ability	0	
+16491	Goka Mekkyaku	Goka Mekkyaku	Magic	30	76	Conditional	2260	0	Ability	0	Kassatsu
+16492	Hyosho Ranryu	Hyosho Ranryu	Magic	30	76	Conditional	2260	0	Ability	0	Kassatsu
+16493	Bunshin	Bunshin	Summon	30	80	Base	0	0	Ability	0	
+16494	Shadowbite	Shadowbite	Attack	23	72	Upgrade	36974	0	Weaponskill	0	Wide Volley
+16495	Burst Shot	Burst Shot	Attack	23	76	Upgrade	97	0	Weaponskill	0	Heavy Shot
+16496	Apex Arrow	Apex Arrow	Limit	23	80	Base	0	0	Weaponskill	0	
+16497	Auto Crossbow	Auto Crossbow	Attack	31	52	Base	0	0	Weaponskill	67242	
+16498	Drill	Drill	Limit	31	58	Base	0	0	Weaponskill	67246	
+16499	Bioblaster	Bioblaster	Limit	31	72	Base	0	0	Weaponskill	0	
+16500	Air Anchor	Air Anchor	Limit	31	76	Upgrade	2872	0	Weaponskill	0	Hot Shot
+16501	Automaton Queen	Automaton Queen	Summon	31	80	Upgrade	2864	0	Ability	0	Rook Autoturret
+16502	Queen Overdrive	Queen Overdrive	Summon	31	80	Upgrade	7415	0	Ability	0	Rook Overdrive
+16505	Despair	Despair	Magic	25	72	Base	0	0	Spell	0	
+16506	Umbral Soul	Umbral Soul	Magic	25	35	Base	0	0	Spell	0	
+16507	Xenoglossy	Xenoglossy	Limit	25	80	Base	0	0	Spell	0	
+16508	Energy Drain	Energy Drain	Magic	26,27	10	Base	0	0	Ability	0	
+16510	Energy Siphon	Energy Siphon	Magic	27	52	Base	0	0	Ability	67637	
+16511	Outburst	Outburst	Magic	26,27	26	Base	0	0	Spell	0	Outburst
+16514	Fountain of Fire	Fountain of Fire	Magic	27	80	Conditional	3579	0	Spell	0	Trance - single
+16515	Brand of Purgatory	Brand of Purgatory	Magic	27	80	Conditional	16511	0	Spell	0	Trance - area
+16516	Enkindle Phoenix	Enkindle Phoenix	Limit	27	80	Conditional	7429	0	Ability	0	Enkindle
+16524	Verthunder II	Verthundara	Magic	35	18	Base	0	0	Spell	0	
+16525	Veraero II	Veraerora	Magic	35	22	Base	0	0	Spell	0	
+16526	Impact	Impact	Magic	35	66	Upgrade	7509	0	Spell	0	Scatter / Impact
+16527	Engagement	Engagement	Attack	35	40	Base	0	0	Ability	0	
+16528	Enchanted Reprise	Enchanted Reprise	Attack	35	76	Conditional	16529	0	Weaponskill	0	Enchanted Reprise
+16529	Reprise	Reprise	Attack	35	76	Base	0	0	Weaponskill	0	
+16530	Scorch	Scorch	Magic	35	80	FollowUp	7503	0	Spell	0	Scorch
+16531	Afflatus Solace	Afflatus Solace	Magic	24	52	Base	0	0	Spell	0	
+16532	Dia	Dia	Magic	24	72	Upgrade	132	0	Spell	0	Aero / Dia
+16533	Glare	Glare	Magic	24	72	Upgrade	7431	0	Spell	0	Stone / Glare
+16534	Afflatus Rapture	Afflatus Rapture	Magic	24	76	Base	0	0	Spell	0	
+16535	Afflatus Misery	Afflatus Misery	Limit	24	74	Base	0	0	Spell	0	
+16536	Temperance	Temperance	Drive	24	80	Base	0	0	Ability	0	
+16537	Whispering Dawn	Whispering Dawn	Summon	28	20	Base	0	0	Ability	0	
+16538	Fey Illumination	Fey Illumination	Summon	28	40	Base	0	0	Ability	0	
+16539	Art of War	Art of War	Magic	28	46	Base	0	0	Spell	0	Art of War
+16540	Biolysis	Biolysis	Magic	28	72	Upgrade	17865	0	Spell	0	Bio / Biolysis
+16541	Broil III	Broilga	Magic	28	72	Upgrade	7435	0	Spell	0	Ruin / Broil
+16542	Recitation	Recitation	Magic	28	74	Base	0	0	Ability	0	
+16543	Fey Blessing	Fey Blessing	Summon	28	76	Base	0	0	Ability	0	
+16545	Summon Seraph	Summon Seraph	Summon	28	80	Base	0	0	Ability	0	
+16546	Consolation	Consolation	Summon	28	80	Base	0	0	Ability	0	
+16552	Divination	Divination	Drive	33	50	Base	0	0	Ability	0	
+16553	Celestial Opposition	Celestial Opposition	Magic	33	60	Base	0	0	Ability	67561	
+16554	Combust III	Combustga	Magic	33	72	Upgrade	3608	0	Spell	0	Combust
+16555	Malefic IV	Malefija	Magic	33	72	Upgrade	7442	0	Spell	0	Malefic
+16556	Celestial Intersection	Celestial Intersection	Magic	33	74	Base	0	0	Ability	0	
+16557	Horoscope	Horoscope	Magic	33	76	Base	0	0	Ability	0	
+16558	Horoscope	Read Horoscope	Magic	33	76	FollowUp	16557	0	Ability	0	Horoscope
+16559	Neutral Sect	Neutral Sect	Drive	33	80	Base	0	0	Ability	0	
+16560	Repose	Repose	Reaction	6,24,28,33,40	8	RoleAction	0	0	Spell	0	
+16766	Detonator	Detonator	Limit	31	45	FollowUp	2878	0	Ability	0	Wildfire
+16889	Tactician	Tactician	Attack	31	56	Base	0	0	Ability	67244	
+17105	Gunmetal Soul	Gunmetal Soul	Limit	37	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+17106	Crimson Lotus	Crimson Lotus	Limit	38	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+17209	Hypercharge	Hypercharge	Drive	31	30	Base	0	0	Ability	67233	
+17215	Summon Eos	Summon Eos	Summon	28	4	Base	0	0	Spell	0	
+17864	Bio	Bio	Magic	28	2	Base	0	0	Spell	0	Bio / Biolysis
+17865	Bio II	Biora	Magic	28	26	Upgrade	17864	0	Spell	0	Bio / Biolysis
+17869	Ruin	Ruin	Magic	28	1	Base	0	0	Spell	0	Ruin / Broil
+17870	Ruin II	Ruina	Magic	28	38	Base	0	0	Spell	0	
+18073	Ending	Ending	Magic	38	60	FollowUp	16006	0	Ability	0	Closed Position
+18295	Alpine Draft	Alpine Draft	Magic	36	1	Learned	0	0	Spell	151	
+18296	Protean Wave	Protean Wave	Magic	36	1	Learned	0	0	Spell	152	
+18297	Northerlies	Northerlies	Magic	36	1	Learned	0	0	Spell	153	
+18298	Electrogenesis	Electrogenesis	Magic	36	1	Learned	0	0	Spell	154	
+18299	Kaltstrahl	Kaltstrahl	Magic	36	1	Learned	0	0	Spell	155	
+18300	Abyssal Transfixion	Abyssal Transfixion	Magic	36	1	Learned	0	0	Spell	156	
+18301	Chirp	Chirp	Magic	36	1	Learned	0	0	Spell	157	
+18302	Eerie Soundwave	Eerie Soundwave	Magic	36	1	Learned	0	0	Spell	158	
+18303	Pom Cure	Pom Cure	Magic	36	1	Learned	0	0	Spell	159	
+18304	Gobskin	Gobskin	Magic	36	1	Learned	0	0	Spell	160	
+18305	Magic Hammer	Magic Hammer	Magic	36	1	Learned	0	0	Spell	161	
+18306	Avail	Avail	Magic	36	1	Learned	0	0	Spell	162	
+18307	Frog Legs	Frog Legs	Magic	36	1	Learned	0	0	Spell	163	
+18308	Sonic Boom	Sonic Boom	Magic	36	1	Learned	0	0	Spell	164	
+18309	Whistle	Whistle	Drive	36	1	Learned	0	0	Spell	165	
+18310	White Knight's Tour	White Knight's Tour	Magic	36	1	Learned	0	0	Spell	166	
+18311	Black Knight's Tour	Black Knight's Tour	Magic	36	1	Learned	0	0	Spell	167	
+18312	Level 5 Death	Level 5 Death	Limit	36	1	Learned	0	0	Spell	168	
+18313	Launcher	Launcher	Magic	36	1	Learned	0	0	Spell	169	
+18314	Perpetual Ray	Perpetual Ray	Magic	36	1	Learned	0	0	Spell	170	
+18315	Cactguard	Cactguard	Magic	36	1	Learned	0	0	Spell	171	
+18316	Revenge Blast	Revenge Blast	Magic	36	1	Learned	0	0	Spell	172	
+18317	Angel Whisper	Angel Whisper	Magic	36	1	Learned	0	0	Spell	173	
+18318	Exuviation	Exuviation	Magic	36	1	Learned	0	0	Spell	174	
+18319	Reflux	Reflux	Magic	36	1	Learned	0	0	Spell	175	
+18320	Devour	Devour	Magic	36	1	Learned	0	0	Spell	176	
+18321	Condensed Libra	Condensed Libra	Magic	36	1	Learned	0	0	Spell	177	
+18322	Aetheric Mimicry	Aetheric Mimicry	Drive	36	1	Learned	0	0	Spell	178	
+18323	Surpanakha	Surpanakha	Limit	36	1	Learned	0	0	Ability	179	
+18324	Quasar	Quasar	Limit	36	1	Learned	0	0	Ability	180	
+18325	J Kick	J Kick	Limit	36	1	Learned	0	0	Ability	181	
+18805	Ten	Ten	Magic	30	30	Conditional	2259	0	Ability	65748	Mudra
+18806	Chi	Chi	Magic	30	35	Conditional	2261	0	Ability	65750	Mudra
+18807	Jin	Jin	Magic	30	45	Conditional	2263	0	Ability	65768	Mudra
+18873	Fuma Shuriken	Fuma Shuriken	Magic	30	30	Conditional	2259	0	Ability	65748	Ten Chi Jin
+18874	Fuma Shuriken	Fuma Shuriken	Magic	30	30	Conditional	2261	0	Ability	65748	Ten Chi Jin
+18875	Fuma Shuriken	Fuma Shuriken	Magic	30	30	Conditional	2263	0	Ability	65748	Ten Chi Jin
+18876	Katon	Katon	Magic	30	35	Conditional	2259	0	Ability	65750	Ten Chi Jin
+18877	Raiton	Raiton	Magic	30	35	Conditional	2261	0	Ability	65750	Ten Chi Jin
+18878	Hyoton	Hyoton	Magic	30	45	Conditional	2263	0	Ability	65768	Ten Chi Jin
+18879	Huton	Huton	Magic	30	45	Conditional	2259	0	Ability	65768	Ten Chi Jin
+18880	Doton	Doton	Magic	30	45	Conditional	2261	0	Ability	65768	Ten Chi Jin
+18881	Suiton	Suiton	Magic	30	45	Conditional	2263	0	Ability	65768	Ten Chi Jin
+19238	Aetheric Mimicry	Aetheric Mimicry	Drive	36	1	Conditional	18322	0	Spell	178	Aetheric Mimicry
+19239	Aetheric Mimicry	Aetheric Mimicry	Drive	36	1	Conditional	18322	0	Spell	178	Aetheric Mimicry
+19240	Aetheric Mimicry	Aetheric Mimicry	Drive	36	1	Conditional	18322	0	Spell	178	Aetheric Mimicry
+23264	Triple Trident	Triple Trident	Magic	36	1	Learned	0	0	Spell	182	
+23265	Tingle	Tingle	Drive	36	1	Learned	0	0	Spell	183	
+23266	Tatami-gaeshi	Tatami-gaeshi	Magic	36	1	Learned	0	0	Spell	184	
+23267	Cold Fog	Cold Fog	Magic	36	1	Learned	0	0	Spell	185	
+23268	White Death	White Death	Magic	36	1	Conditional	23267	0	Spell	185	Cold Fog
+23269	Stotram	Stotram	Magic	36	1	Learned	0	0	Spell	186	
+23270	Saintly Beam	Saintly Beam	Magic	36	1	Learned	0	0	Spell	187	
+23271	Feculent Flood	Feculent Flood	Magic	36	1	Learned	0	0	Spell	188	
+23272	Angel's Snack	Angel's Snack	Magic	36	1	Learned	0	0	Spell	189	
+23273	Chelonian Gate	Chelonian Gate	Magic	36	1	Learned	0	0	Spell	190	
+23274	Divine Cataract	Divine Cataract	Limit	36	1	FollowUp	23273	0	Spell	190	Chelonian Gate
+23275	The Rose of Destruction	The Rose of Destruction	Limit	36	1	Learned	0	0	Spell	191	
+23276	Basic Instinct	Basic Instinct	Drive	36	1	Learned	0	0	Spell	192	
+23277	Ultravibration	Ultravibration	Limit	36	1	Learned	0	0	Spell	193	
+23278	Blaze	Blaze	Magic	36	1	Learned	0	0	Spell	194	
+23279	Mustard Bomb	Mustard Bomb	Magic	36	1	Learned	0	0	Spell	195	
+23280	Dragon Force	Dragon Force	Magic	36	1	Learned	0	0	Spell	196	
+23281	Aetherial Spark	Aetherial Spark	Magic	36	1	Learned	0	0	Spell	197	
+23282	Hydro Pull	Hydro Pull	Magic	36	1	Learned	0	0	Spell	198	
+23283	Malediction of Water	Malediction of Water	Magic	36	1	Learned	0	0	Spell	199	
+23284	Choco Meteor	Choco Meteor	Magic	36	1	Learned	0	0	Spell	200	
+23285	Matra Magic	Matra Magic	Limit	36	1	Learned	0	0	Spell	201	
+23286	Peripheral Synthesis	Peripheral Synthesis	Magic	36	1	Learned	0	0	Spell	202	
+23287	Both Ends	Both Ends	Limit	36	1	Learned	0	0	Ability	203	
+23288	Phantom Flurry	Phantom Flurry	Limit	36	1	Learned	0	0	Ability	204	
+23289	Phantom Flurry	Phantom Flurry Finale	Limit	36	1	FollowUp	23288	0	Ability	204	Phantom Flurry
+23290	Nightbloom	Nightbloom	Limit	36	1	Learned	0	0	Ability	205	
+23416	Stotram	Stotram	Magic	36	1	Conditional	23269	0	Spell	186	Stotram
+24283	Dosis	Dosis	Magic	40	1	Base	0	0	Spell	0	Dosis
+24284	Diagnosis	Diagnosis	Magic	40	2	Base	0	0	Spell	0	
+24285	Kardia	Kardia	Magic	40	4	Base	0	0	Ability	0	
+24286	Prognosis	Prognosis	Magic	40	10	Base	0	0	Spell	0	
+24287	Egeiro	Egeiro	Magic	40	12	Base	0	0	Spell	0	
+24288	Physis	Physis	Magic	40	20	Base	0	0	Ability	0	Physis
+24289	Phlegma	Phlegma	Magic	40	26	Base	0	0	Spell	0	Phlegma
+24290	Eukrasia	Eukrasia	Magic	40	30	Base	0	0	Spell	0	
+24291	Eukrasian Diagnosis	Eukrasian Diagnosis	Magic	40	30	Conditional	24284	0	Spell	0	Eukrasian Diagnosis
+24292	Eukrasian Prognosis	Eukrasian Prognosis	Magic	40	30	Conditional	24286	0	Spell	0	Eukrasian Prognosis
+24293	Eukrasian Dosis	Eukrasian Dosis	Magic	40	30	Conditional	24283	0	Spell	0	Eukrasian Dosis
+24294	Soteria	Soteria	Drive	40	35	Base	0	0	Ability	0	
+24295	Icarus	Icarus	Attack	40	40	Base	0	0	Ability	0	
+24296	Druochole	Druochole	Magic	40	45	Base	0	0	Ability	0	
+24297	Dyskrasia	Dyskrasia	Magic	40	46	Base	0	0	Spell	0	Dyskrasia
+24298	Kerachole	Kerachole	Magic	40	50	Base	0	0	Ability	0	
+24299	Ixochole	Ixochole	Magic	40	52	Base	0	0	Ability	0	
+24300	Zoe	Zoe	Drive	40	56	Base	0	0	Ability	0	
+24301	Pepsis	Pepsis	Magic	40	58	Base	0	0	Ability	0	
+24302	Physis II	Physira	Magic	40	60	Upgrade	24288	0	Ability	0	Physis
+24303	Taurochole	Taurochole	Magic	40	62	Base	0	0	Ability	0	
+24304	Toxikon	Toxikon	Magic	40	66	Base	0	0	Spell	0	Toxikon
+24305	Haima	Haima	Magic	40	70	Base	0	0	Ability	0	
+24306	Dosis II	Dosira	Magic	40	72	Upgrade	24283	0	Spell	0	Dosis
+24307	Phlegma II	Phlegmara	Magic	40	72	Upgrade	24289	0	Spell	0	Phlegma
+24308	Eukrasian Dosis II	Eukrasian Dosira	Magic	40	72	Upgrade	24293	0	Spell	0	Eukrasian Dosis
+24309	Rhizomata	Rhizomata	Magic	40	74	Base	0	0	Ability	0	
+24310	Holos	Holos	Magic	40	76	Base	0	0	Ability	0	
+24311	Panhaima	Panhaima	Magic	40	80	Base	0	0	Ability	69608	
+24312	Dosis III	Dosiga	Magic	40	82	Upgrade	24306	0	Spell	0	Dosis
+24313	Phlegma III	Phlegmaga	Magic	40	82	Upgrade	24307	0	Spell	0	Phlegma
+24314	Eukrasian Dosis III	Eukrasian Dosiga	Magic	40	82	Upgrade	24308	0	Spell	0	Eukrasian Dosis
+24315	Dyskrasia II	Dyskrasiara	Magic	40	82	Upgrade	24297	0	Spell	0	Dyskrasia
+24316	Toxikon II	Toxikonra	Magic	40	82	Upgrade	24304	0	Spell	0	Toxikon
+24317	Krasis	Krasis	Magic	40	86	Base	0	0	Ability	0	
+24318	Pneuma	Pneuma	Magic	40	90	Base	0	0	Spell	0	
+24373	Slice	Slice	Attack	39	1	Base	0	0	Weaponskill	0	
+24374	Waxing Slice	Waxing Slice	Attack	39	5	Combo	24373	0	Weaponskill	0	
+24375	Infernal Slice	Infernal Slice	Attack	39	30	Combo	24374	0	Weaponskill	0	
+24376	Spinning Scythe	Spinning Scythe	Attack	39	25	Base	0	0	Weaponskill	0	
+24377	Nightmare Scythe	Nightmare Scythe	Attack	39	45	Combo	24376	0	Weaponskill	0	
+24378	Shadow of Death	Shadow of Death	Attack	39	10	Base	0	0	Weaponskill	0	
+24379	Whorl of Death	Whorl of Death	Attack	39	35	Base	0	0	Weaponskill	0	
+24380	Soul Slice	Soul Slice	Attack	39	60	Base	0	0	Weaponskill	0	
+24381	Soul Scythe	Soul Scythe	Attack	39	65	Base	0	0	Weaponskill	0	
+24382	Gibbet	Gibbet	Attack	39	70	Base	0	0	Weaponskill	0	
+24383	Gallows	Gallows	Attack	39	70	Base	0	0	Weaponskill	0	
+24384	Guillotine	Guillotine	Attack	39	70	Base	0	0	Weaponskill	0	
+24385	Plentiful Harvest	Plentiful Harvest	Limit	39	88	Base	0	0	Weaponskill	0	
+24386	Harpe	Harpe	Magic	39	15	Base	0	0	Spell	0	
+24387	Soulsow	Soulsow	Magic	39	82	Base	0	0	Spell	0	
+24388	Harvest Moon	Harvest Moon	Limit	39	82	FollowUp	24387	0	Spell	0	Soulsow
+24389	Blood Stalk	Blood Stalk	Summon	39	50	Base	0	0	Ability	0	
+24390	Unveiled Gibbet	Unveiled Gibbet	Summon	39	70	Conditional	24389	0	Ability	0	Blood Stalk
+24391	Unveiled Gallows	Unveiled Gallows	Summon	39	70	Conditional	24389	0	Ability	0	Blood Stalk
+24392	Grim Swathe	Grim Swathe	Summon	39	55	Base	0	0	Ability	0	
+24393	Gluttony	Gluttony	Summon	39	76	Base	0	0	Ability	0	
+24394	Enshroud	Enshroud	Drive	39	80	Base	0	0	Ability	69614	
+24395	Void Reaping	Void Reaping	Attack	39	80	Conditional	24382	0	Weaponskill	69614	Enshroud
+24396	Cross Reaping	Cross Reaping	Attack	39	80	Conditional	24383	0	Weaponskill	69614	Enshroud
+24397	Grim Reaping	Grim Reaping	Attack	39	80	Conditional	24384	0	Weaponskill	69614	Enshroud
+24398	Communio	Communio	Limit	39	90	Base	0	0	Spell	0	
+24399	Lemure's Slice	Lemure's Slice	Attack	39	86	Conditional	24389	0	Ability	0	Enshroud
+24400	Lemure's Scythe	Lemure's Scythe	Attack	39	86	Conditional	24392	0	Ability	0	Enshroud
+24401	Hell's Ingress	Hell's Ingress	Attack	39	20	Base	0	0	Ability	0	
+24402	Hell's Egress	Hell's Egress	Attack	39	20	Base	0	0	Ability	0	
+24403	Regress	Regress	Attack	39	74	FollowUp	24401	0	Ability	0	Regress
+24404	Arcane Crest	Arcane Crest	Attack	39	40	Base	0	0	Ability	0	
+24405	Arcane Circle	Arcane Circle	Drive	39	72	Base	0	0	Ability	0	
+24858	the End	the End	Limit	39	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+24859	Techne Makre	Techne Makre	Limit	40	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+25746	Holy Sheltron	Holy Sheltron	Attack	19	82	Upgrade	3542	0	Ability	0	Sheltron
+25747	Expiacion	Expiacion	Limit	19	86	Upgrade	29	0	Ability	0	Spirits Within
+25748	Blade of Faith	Blade of Faith	Magic	19	90	FollowUp	16459	0	Spell	0	Confiteor
+25749	Blade of Truth	Blade of Truth	Magic	19	90	FollowUp	16459	0	Spell	0	Confiteor
+25750	Blade of Valor	Blade of Valor	Magic	19	90	FollowUp	16459	0	Spell	0	Confiteor
+25751	Bloodwhetting	Bloodwhetting	Attack	21	82	Upgrade	3551	0	Ability	0	Raw Intuition
+25752	Orogeny	Orogeny	Limit	21	86	Base	0	0	Ability	0	
+25753	Primal Rend	Primal Rend	Limit	21	90	FollowUp	0	0	Weaponskill	0	Primal Rend
+25754	Oblation	Oblation	Attack	32	82	Base	0	0	Ability	0	
+25755	Salt and Darkness	Salt and Darkness	Limit	32	86	FollowUp	0	0	Ability	67596	Salted Earth
+25757	Shadowbringer	Shadowbringer	Limit	32	90	Base	0	0	Ability	0	
+25758	Heart of Corundum	Heart of Corundum	Attack	37	82	Upgrade	16161	0	Ability	0	Heart of Stone
+25759	Hypervelocity	Hypervelocity	Reaction	37	86	FollowUp	16155	0	Ability	0	Continuation
+25760	Double Down	Double Down	Limit	37	90	Base	0	0	Weaponskill	0	
+25761	Steel Peak	Steel Peak	Limit	2,20	15	Base	0	0	Ability	66094	Steel Peak
+25762	Thunderclap	Thunderclap	Attack	20	35	Base	0	0	Ability	66598	
+25763	Howling Fist	Howling Fist	Limit	20	40	Base	0	0	Ability	66599	Howling Fist
+25764	Masterful Blitz	Masterful Blitz	Limit	20	60	Base	0	0	Weaponskill	67567	
+25765	Celestial Revolution	Celestial Revolution	Limit	20	60	Conditional	25764	0	Weaponskill	67567	Masterful Blitz
+25766	Riddle of Wind	Riddle of Wind	Drive	20	72	Base	0	0	Ability	0	
+25767	Shadow of the Destroyer	Shadow of the Destroyer	Attack	20	82	Upgrade	62	0	Weaponskill	0	Arm of the Destroyer
+25768	Rising Phoenix	Rising Phoenix	Limit	20	86	Upgrade	25882	0	Weaponskill	0	Masterful Blitz
+25769	Phantom Rush	Phantom Rush	Limit	20	90	Upgrade	3543	0	Weaponskill	0	Masterful Blitz
+25770	Draconian Fury	Draconian Fury	Attack	22	82	Conditional	86	0	Weaponskill	0	Doom Spike
+25771	Heavens' Thrust	Heavens' Thrust	Attack	22	86	Upgrade	84	0	Weaponskill	0	Full Thrust
+25772	Chaotic Spring	Chaotic Spring	Attack	22	86	Upgrade	88	0	Weaponskill	0	Chaos Thrust
+25773	Wyrmwind Thrust	Wyrmwind Thrust	Limit	22	90	Base	0	0	Ability	0	
+25774	Phantom Kamaitachi	Phantom Kamaitachi	Summon	30	82	FollowUp	16493	0	Weaponskill	0	Bunshin
+25777	Forked Raiju	Forked Raiju	Limit	30	90	FollowUp	2267	0	Weaponskill	0	Raiju
+25778	Fleeting Raiju	Fleeting Raiju	Limit	30	90	FollowUp	2267	0	Weaponskill	0	Raiju
+25780	Fuko	Fuko	Attack	34	86	Upgrade	7483	0	Weaponskill	0	Fuga
+25781	Ogi Namikiri	Ogi Namikiri	Limit	34	90	FollowUp	16482	0	Weaponskill	0	Ikishoten
+25782	Kaeshi: Namikiri	Kaeshi: Namikiri	Limit	34	90	FollowUp	25781	0	Weaponskill	0	Ogi Namikiri
+25783	Ladonsbite	Ladonsbite	Attack	23	82	Upgrade	106	0	Weaponskill	0	Quick Nock
+25784	Blast Arrow	Blast Arrow	Limit	23	86	FollowUp	16496	0	Weaponskill	0	Apex Arrow
+25785	Radiant Finale	Radiant Finale	Drive	23	90	Base	0	0	Ability	0	
+25786	Scattergun	Scattergun	Attack	31	82	Upgrade	2870	0	Weaponskill	0	Spread Shot
+25788	Chain Saw	Chain Saw	Limit	31	90	Base	0	0	Weaponskill	0	
+25789	Improvised Finish	Improvised Finish	Magic	38	80	FollowUp	16014	0	Ability	0	Improvisation
+25790	Tillana	Tillana	Limit	38	82	FollowUp	15998	0	Weaponskill	0	Technical Step
+25791	Fan Dance IV	Fan Dance IV	Attack	38	86	Conditional	0	0	Ability	0	
+25792	Starfall Dance	Starfall Dance	Limit	38	90	FollowUp	16011	0	Weaponskill	0	Devilment
+25793	Blizzard II	Blizzara	Magic	7,25	12	Base	0	0	Spell	0	Blizzard - area
+25794	High Fire II	High Fira	Magic	25	82	Upgrade	147	0	Spell	0	Fire - area
+25795	High Blizzard II	High Blizzara	Magic	25	82	Upgrade	25793	0	Spell	0	Blizzard - area
+25796	Amplifier	Amplifier	Drive	25	86	Base	0	0	Ability	0	
+25797	Paradox	Paradox	Magic	25	90	Conditional	141	0	Spell	0	Paradox
+25798	Summon Carbuncle	Summon Carbuncle	Summon	26,27	2	Base	0	0	Spell	0	
+25799	Radiant Aegis	Radiant Aegis	Magic	26,27	2	Base	0	0	Ability	0	
+25800	Aethercharge	Aethercharge	Drive	26,27	6	Base	0	0	Spell	0	Trance
+25801	Searing Light	Searing Light	Drive	27	66	Base	0	0	Ability	0	
+25802	Summon Ruby	Summon Ruby	Summon	26,27	6	Base	0	0	Spell	0	Ruby / Ifrit
+25803	Summon Topaz	Summon Topaz	Summon	26,27	15	Base	0	0	Spell	66639	Topaz / Titan
+25804	Summon Emerald	Summon Emerald	Summon	26,27	22	Base	0	0	Spell	0	Emerald / Garuda
+25805	Summon Ifrit	Summon Ifrit	Summon	27	30	Upgrade	25802	0	Spell	66627	Ruby / Ifrit
+25806	Summon Titan	Summon Titan	Summon	27	35	Upgrade	25803	0	Spell	66628	Topaz / Titan
+25807	Summon Garuda	Summon Garuda	Summon	27	45	Upgrade	25804	0	Spell	66631	Emerald / Garuda
+25808	Ruby Ruin	Ruby Ruin	Magic	26,27	6	Conditional	25883	0	Spell	0	Ruby attunement - single
+25809	Topaz Ruin	Topaz Ruin	Magic	26,27	15	Conditional	25883	0	Spell	66639	Topaz attunement - single
+25810	Emerald Ruin	Emerald Ruin	Magic	26,27	22	Conditional	25883	0	Spell	0	Emerald attunement - single
+25811	Ruby Ruin II	Ruby Ruina	Magic	26,27	30	Upgrade	25808	0	Spell	65997	Ruby attunement - single
+25812	Topaz Ruin II	Topaz Ruina	Magic	26,27	30	Upgrade	25809	0	Spell	65997	Topaz attunement - single
+25813	Emerald Ruin II	Emerald Ruina	Magic	26,27	30	Upgrade	25810	0	Spell	65997	Emerald attunement - single
+25814	Ruby Outburst	Ruby Outburst	Magic	26,27	26	Conditional	25884	0	Spell	0	Ruby attunement - area
+25815	Topaz Outburst	Topaz Outburst	Magic	26,27	26	Conditional	25884	0	Spell	0	Topaz attunement - area
+25816	Emerald Outburst	Emerald Outburst	Magic	26,27	26	Conditional	25884	0	Spell	0	Emerald attunement - area
+25817	Ruby Ruin III	Ruby Ruinga	Magic	27	54	Upgrade	25811	0	Spell	67638	Ruby attunement - single
+25818	Topaz Ruin III	Topaz Ruinga	Magic	27	54	Upgrade	25812	0	Spell	67638	Topaz attunement - single
+25819	Emerald Ruin III	Emerald Ruinga	Magic	27	54	Upgrade	25813	0	Spell	67638	Emerald attunement - single
+25820	Astral Impulse	Astral Impulse	Magic	27	58	Conditional	3579	0	Spell	67640	Trance - single
+25821	Astral Flare	Astral Flare	Magic	27	58	Conditional	16511	0	Spell	67640	Trance - area
+25822	Astral Flow	Astral Flow	Magic	27	60	Base	0	0	Spell	67641	
+25823	Ruby Rite	Ruby Rite	Magic	27	72	Upgrade	25817	0	Spell	0	Ruby attunement - single
+25824	Topaz Rite	Topaz Rite	Magic	27	72	Upgrade	25818	0	Spell	0	Topaz attunement - single
+25825	Emerald Rite	Emerald Rite	Magic	27	72	Upgrade	25819	0	Spell	0	Emerald attunement - single
+25826	Tri-disaster	Tri-disaster	Magic	27	74	Upgrade	16511	0	Spell	0	Outburst
+25827	Ruby Disaster	Ruby Disaster	Magic	27	74	Upgrade	25814	0	Spell	0	Ruby attunement - area
+25828	Topaz Disaster	Topaz Disaster	Magic	27	74	Upgrade	25815	0	Spell	0	Topaz attunement - area
+25829	Emerald Disaster	Emerald Disaster	Magic	27	74	Upgrade	25816	0	Spell	0	Emerald attunement - area
+25830	Rekindle	Rekindle	Magic	27	80	Conditional	25822	0	Ability	0	Astral Flow
+25831	Summon Phoenix	Summon Phoenix	Drive	27	80	Conditional	7427	0	Spell	0	Trance
+25832	Ruby Catastrophe	Ruby Catastrophe	Magic	27	82	Upgrade	25827	0	Spell	0	Ruby attunement - area
+25833	Topaz Catastrophe	Topaz Catastrophe	Magic	27	82	Upgrade	25828	0	Spell	0	Topaz attunement - area
+25834	Emerald Catastrophe	Emerald Catastrophe	Magic	27	82	Upgrade	25829	0	Spell	0	Emerald attunement - area
+25835	Crimson Cyclone	Crimson Cyclone	Magic	27	86	Conditional	25822	0	Spell	0	Astral Flow
+25836	Mountain Buster	Mountain Buster	Magic	27	86	Conditional	25822	0	Ability	0	Astral Flow
+25837	Slipstream	Slipstream	Magic	27	86	Conditional	25822	0	Spell	0	Astral Flow
+25838	Summon Ifrit II	Summon Ifrit II	Summon	27	90	Upgrade	25805	0	Spell	0	Ruby / Ifrit
+25839	Summon Titan II	Summon Titan II	Summon	27	90	Upgrade	25806	0	Spell	0	Topaz / Titan
+25840	Summon Garuda II	Summon Garuda II	Summon	27	90	Upgrade	25807	0	Spell	0	Emerald / Garuda
+25855	Verthunder III	Verthundaga	Magic	35	82	Upgrade	7505	0	Spell	0	Verthunder - single
+25856	Veraero III	Veraeroga	Magic	35	82	Upgrade	7507	0	Spell	0	Veraero - single
+25857	Magick Barrier	Magick Barrier	Magic	35	86	Base	0	0	Ability	0	
+25858	Resolution	Resolution	Magic	35	90	FollowUp	16530	0	Spell	0	Resolution
+25859	Glare III	Glarega	Magic	24	82	Upgrade	16533	0	Spell	0	Stone / Glare
+25860	Holy III	Holyga	Magic	24	82	Upgrade	139	0	Spell	0	Holy
+25861	Aquaveil	Aquaveil	Magic	24	86	Base	0	0	Ability	0	
+25862	Liturgy of the Bell	Liturgy of the Bell	Magic	24	90	Base	0	0	Ability	0	
+25865	Broil IV	Broilja	Magic	28	82	Upgrade	16541	0	Spell	0	Ruin / Broil
+25866	Art of War II	Art of War II	Magic	28	82	Upgrade	16539	0	Spell	0	Art of War
+25867	Protraction	Protraction	Magic	28	86	Base	0	0	Ability	0	
+25868	Expedient	Expedient	Magic	28	90	Base	0	0	Ability	0	
+25871	Fall Malefic	Fall Malefic	Magic	33	82	Upgrade	16555	0	Spell	0	Malefic
+25872	Gravity II	Gravira	Magic	33	82	Upgrade	3615	0	Spell	0	Gravity
+25873	Exaltation	Exaltation	Magic	33	86	Base	0	0	Ability	0	
+25874	Macrocosmos	Macrocosmos	Magic	33	90	Base	0	0	Spell	0	
+25875	Microcosmos	Microcosmos	Magic	33	90	FollowUp	25874	0	Ability	0	Macrocosmos
+25880	Sleep	Sleep	Reaction	7,25,26,27,35,36,42	10	RoleAction	0	0	Spell	0	
+25882	Flint Strike	Flint Strike	Limit	20	60	Conditional	25764	0	Weaponskill	67567	Masterful Blitz
+25883	Gemshine	Gemshine	Magic	26,27	6	Base	0	0	Spell	0	
+25884	Precious Brilliance	Precious Brilliance	Magic	26,27	26	Base	0	0	Spell	0	
+25885	Crimson Strike	Crimson Strike	Magic	27	86	FollowUp	25835	0	Spell	0	Crimson Cyclone
+28509	Liturgy of the Bell	Release Bell	Magic	24	90	FollowUp	25862	0	Ability	0	Liturgy of the Bell
+29054	Guard	Guard	Attack	19,20,21,22,23,24,25,27,28,30,31,32,33,34,35,37,38,39,40,41,42	0	Base	0	1	Ability	0	
+29055	Standard-issue Elixir	Standard-issue Elixir	Items	19,20,21,22,23,24,25,27,28,30,31,32,33,34,35,37,38,39,40,41,42	0	Base	0	1	Ability	0	
+29056	Purify	Purify	Attack	19,20,21,22,23,24,25,27,28,30,31,32,33,34,35,37,38,39,40,41,42	0	Base	0	1	Ability	0	
+29057	Sprint	Sprint	Reaction	19,20,21,22,23,24,25,27,28,30,31,32,33,34,35,37,38,39,40,41,42	0	GeneralAction	0	1	Ability	0	
+29058	Fast Blade	Fast Blade	Attack	19	0	Base	0	1	Weaponskill	0	
+29059	Riot Blade	Riot Blade	Attack	19	0	Combo	29058	1	Weaponskill	0	
+29060	Royal Authority	Royal Authority	Attack	19	0	Combo	29059	1	Weaponskill	0	
+29061	Atonement	Atonement	Attack	19	0	FollowUp	29058	1	Weaponskill	0	Royal Authority Combo
+29062	Holy Spirit	Holy Spirit	Magic	19	0	Base	0	1	Spell	0	
+29065	Intervene	Intervene	Attack	19	0	Base	0	1	Ability	0	
+29066	Guardian	Guardian	Attack	19	0	Base	0	1	Ability	0	
+29067	Holy Sheltron	Holy Sheltron	Attack	19	0	Base	0	1	Ability	0	
+29069	Phalanx	Phalanx	Limit	19	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29071	Blade of Faith	Blade of Faith	Magic	19	0	FollowUp	29069	1	Spell	0	Phalanx
+29072	Blade of Truth	Blade of Truth	Magic	19	0	FollowUp	29069	1	Spell	0	Phalanx
+29073	Blade of Valor	Blade of Valor	Magic	19	0	FollowUp	29069	1	Spell	0	Phalanx
+29074	Heavy Swing	Heavy Swing	Attack	21	0	Base	0	1	Weaponskill	0	
+29075	Maim	Maim	Attack	21	0	Combo	29074	1	Weaponskill	0	
+29076	Storm's Path	Storm's Path	Attack	21	0	Combo	29075	1	Weaponskill	0	
+29077	Inner Chaos	Inner Chaos	Limit	21	0	FollowUp	29081	1	Weaponskill	0	Blota
+29078	Fell Cleave	Fell Cleave	Limit	21	0	Conditional	29074	1	Weaponskill	0	Storm's Path Combo
+29079	Onslaught	Onslaught	Attack	21	0	Base	0	1	Ability	0	
+29080	Orogeny	Orogeny	Limit	21	0	Base	0	1	Ability	0	
+29081	Blota	Blota	Attack	21	0	Base	0	1	Ability	0	
+29082	Bloodwhetting	Bloodwhetting	Attack	21	0	Base	0	1	Ability	0	
+29083	Primal Scream	Primal Scream	Limit	21	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29084	Primal Rend	Primal Rend	Limit	21	0	Base	0	1	Weaponskill	0	
+29085	Hard Slash	Hard Slash	Attack	32	0	Base	0	1	Weaponskill	0	
+29086	Syphon Strike	Syphon Strike	Attack	32	0	Combo	29085	1	Weaponskill	0	
+29087	Souleater	Souleater	Attack	32	0	Combo	29086	1	Weaponskill	0	
+29091	Shadowbringer	Shadowbringer	Limit	32	0	Base	0	1	Ability	0	
+29092	Plunge	Plunge	Attack	32	0	Base	0	1	Ability	0	
+29093	the Blackest Night	The Blackest Night	Magic	32	0	Base	0	1	Ability	0	
+29094	Salted Earth	Salted Earth	Magic	32	0	Base	0	1	Ability	0	
+29095	Salt and Darkness	Salt and Darkness	Limit	32	0	FollowUp	29094	1	Ability	0	Salted Earth
+29097	Eventide	Eventide	Limit	32	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29098	Keen Edge	Keen Edge	Attack	37	0	Base	0	1	Weaponskill	0	
+29099	Brutal Shell	Brutal Shell	Attack	37	0	Combo	29098	1	Weaponskill	0	
+29100	Solid Barrel	Solid Barrel	Attack	37	0	Combo	29099	1	Weaponskill	0	
+29101	Burst Strike	Burst Strike	Attack	37	0	Combo	29100	1	Weaponskill	0	
+29102	Gnashing Fang	Gnashing Fang	Limit	37	0	Base	0	1	Weaponskill	0	
+29103	Savage Claw	Savage Claw	Limit	37	0	FollowUp	29102	1	Weaponskill	0	Gnashing Fang
+29104	Wicked Talon	Wicked Talon	Limit	37	0	FollowUp	29102	1	Weaponskill	0	Gnashing Fang
+29106	Continuation	Continuation	Reaction	37	0	Base	0	1	Ability	0	Continuation
+29107	Hypervelocity	Hypervelocity	Reaction	37	0	FollowUp	29106	1	Ability	0	Continuation
+29108	Jugular Rip	Jugular Rip	Reaction	37	0	FollowUp	29106	1	Ability	0	Continuation
+29109	Abdomen Tear	Abdomen Tear	Reaction	37	0	FollowUp	29106	1	Ability	0	Continuation
+29110	Eye Gouge	Eye Gouge	Reaction	37	0	FollowUp	29106	1	Ability	0	Continuation
+29123	Rough Divide	Rough Divide	Attack	37	0	Base	0	1	Ability	0	
+29128	Blasting Zone	Blasting Zone	Limit	37	0	Base	0	1	Ability	0	
+29130	Relentless Rush	Relentless Rush	Limit	37	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29223	Glare III	Glarega	Magic	24	0	Base	0	1	Spell	0	
+29224	Cure II	Cura	Magic	24	0	Base	0	1	Spell	0	
+29225	Cure III	Curaga	Magic	24	0	Conditional	29224	1	Spell	0	PvP 29224
+29226	Afflatus Misery	Afflatus Misery	Limit	24	0	Base	0	1	Spell	0	
+29227	Aquaveil	Aquaveil	Magic	24	0	Base	0	1	Ability	0	
+29228	Miracle of Nature	Miracle of Nature	Magic	24	0	Base	0	1	Ability	0	
+29229	Seraph Strike	Seraph Strike	Limit	24	0	Base	0	1	Ability	0	
+29230	Afflatus Purgation	Afflatus Purgation	Limit	24	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29231	Broil IV	Broilja	Magic	28	0	Base	0	1	Spell	0	
+29232	Adloquium	Adloquium	Magic	28	0	Base	0	1	Spell	0	
+29233	Biolysis	Biolysis	Magic	28	0	Base	0	1	Spell	0	
+29234	Deployment Tactics	Deployment Tactics	Magic	28	0	Base	0	1	Ability	0	
+29236	Expedient	Expedient	Magic	28	0	Base	0	1	Ability	0	
+29237	Summon Seraph	Summon Seraph	Summon	28	0	Base	0	1	Ability	0	
+29242	Fall Malefic	Fall Malefic	Magic	33	0	Base	0	1	Spell	0	
+29243	Aspected Benefic	Aspected Benefic	Magic	33	0	Base	0	1	Spell	0	
+29244	Gravity II	Gravira	Magic	33	0	Base	0	1	Spell	0	
+29245	Double Cast	Double Cast	Drive	33	0	Base	0	1	Ability	0	
+29246	Fall Malefic	Fall Malefic	Magic	33	0	Conditional	29245	1	Ability	0	PvP 29245
+29247	Aspected Benefic	Aspected Benefic	Magic	33	0	Conditional	29245	1	Ability	0	PvP 29245
+29248	Gravity II	Gravira	Magic	33	0	Conditional	29245	1	Ability	0	PvP 29245
+29253	Macrocosmos	Macrocosmos	Magic	33	0	Base	0	1	Spell	0	
+29254	Microcosmos	Microcosmos	Magic	33	0	Conditional	29253	1	Ability	0	PvP 29253
+29255	Celestial River	Celestial River	Limit	33	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29256	Dosis III	Dosiga	Magic	40	0	Base	0	1	Spell	0	
+29257	Eukrasian Dosis III	Eukrasian Dosiga	Magic	40	0	Conditional	29256	1	Spell	0	PvP 29256
+29258	Eukrasia	Eukrasia	Magic	40	0	Base	0	1	Spell	0	
+29259	Phlegma III	Phlegmaga	Magic	40	0	Base	0	1	Spell	0	
+29260	Pneuma	Pneuma	Magic	40	0	Base	0	1	Spell	0	
+29261	Icarus	Icarus	Attack	40	0	Base	0	1	Ability	0	
+29262	Toxikon	Toxikon	Magic	40	0	Base	0	1	Ability	0	
+29263	Toxikon II	Toxikonra	Magic	40	0	Conditional	29262	1	Ability	0	PvP 29262
+29264	Kardia	Kardia	Magic	40	0	Base	0	1	Ability	0	
+29266	Mesotes	Mesotes	Limit	40	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29267	Mesotes	Relocate Mesotes	Limit	40	0	FollowUp	29266	1	Limit Break	0	PvP Mesotes
+29391	Powerful Shot	Powerful Shot	Attack	23	0	Base	0	1	Weaponskill	0	
+29392	Pitch Perfect	Pitch Perfect	Limit	23	0	Conditional	29391	1	Weaponskill	0	PvP 29391
+29393	Apex Arrow	Apex Arrow	Limit	23	0	Base	0	1	Weaponskill	0	
+29394	Blast Arrow	Blast Arrow	Limit	23	0	Conditional	29393	1	Weaponskill	0	PvP 29393
+29395	Silent Nocturne	Silent Nocturne	Magic	23	0	Base	0	1	Ability	0	
+29399	Repelling Shot	Repelling Shot	Attack	23	0	Base	0	1	Ability	0	
+29400	the Warden's Paean	the Warden's Paean	Magic	23	0	Base	0	1	Ability	0	
+29401	Final Fantasia	Final Fantasia	Limit	23	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29402	Blast Charge	Blast Charge	Attack	31	0	Base	0	1	Weaponskill	0	
+29404	Scattergun	Scattergun	Attack	31	0	Base	0	1	Weaponskill	0	
+29405	Drill	Drill	Limit	31	0	Base	0	1	Weaponskill	0	
+29406	Bioblaster	Bioblaster	Limit	31	0	Conditional	29405	1	Weaponskill	0	PvP 29405
+29407	Air Anchor	Air Anchor	Limit	31	0	Conditional	29405	1	Weaponskill	0	PvP 29405
+29408	Chain Saw	Chain Saw	Limit	31	0	Conditional	29405	1	Weaponskill	0	PvP 29405
+29409	Wildfire	Wildfire	Limit	31	0	Base	0	1	Ability	0	
+29412	Bishop Autoturret	Bishop Autoturret	Summon	31	0	Base	0	1	Ability	0	
+29414	Analysis	Analysis	Drive	31	0	Base	0	1	Ability	0	
+29415	Marksman's Spite	Marksman's Spite	Limit	31	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29416	Cascade	Cascade	Attack	38	0	Base	0	1	Weaponskill	0	
+29417	Fountain	Fountain	Attack	38	0	Combo	29416	1	Weaponskill	0	
+29418	Reverse Cascade	Reverse Cascade	Attack	38	0	Conditional	29416	1	Weaponskill	0	PvP 29416
+29419	Fountainfall	Fountainfall	Attack	38	0	Conditional	29417	1	Weaponskill	0	PvP 29417
+29420	Saber Dance	Saber Dance	Limit	38	0	Conditional	29416	1	Weaponskill	0	PvP 29416
+29421	Starfall Dance	Starfall Dance	Limit	38	0	Base	0	1	Weaponskill	0	
+29422	Honing Dance	Honing Dance	Drive	38	0	Base	0	1	Weaponskill	0	
+29423	Honing Ovation	Honing Ovation	Limit	38	0	Conditional	29422	1	Weaponskill	0	PvP 29422
+29424	Honing Ovation	Honing Ovation	Limit	38	0	Conditional	29422	1	Weaponskill	0	PvP 29422
+29425	Honing Ovation	Honing Ovation	Limit	38	0	Conditional	29422	1	Weaponskill	0	PvP 29422
+29426	Honing Ovation	Honing Ovation	Limit	38	0	Conditional	29422	1	Weaponskill	0	PvP 29422
+29427	Honing Ovation	Honing Ovation	Limit	38	0	Conditional	29422	1	Weaponskill	0	PvP 29422
+29428	Fan Dance	Fan Dance	Attack	38	0	Base	0	1	Ability	0	
+29429	Curing Waltz	Curing Waltz	Magic	38	0	Base	0	1	Ability	0	
+29430	En Avant	En Avant	Attack	38	0	Base	0	1	Ability	0	
+29431	Closed Position	Closed Position	Magic	38	0	Base	0	1	Ability	0	
+29432	Contradance	Contradance	Limit	38	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29469	Terminal Trigger	Terminal Trigger	Limit	37	0	LimitBreak	29130	1	Limit Break	0	Relentless Rush
+29470	Honing Ovation	Honing Ovation	Limit	38	0	Conditional	29422	1	Weaponskill	0	PvP 29422
+29475	Dragon Kick	Dragon Kick	Attack	20	0	Base	0	1	Weaponskill	0	
+29476	Twin Snakes	Twin Snakes	Attack	20	0	Combo	29475	1	Weaponskill	0	
+29477	Demolish	Demolish	Attack	20	0	Combo	29476	1	Weaponskill	0	
+29478	Phantom Rush	Phantom Rush	Limit	20	0	Combo	41446	1	Weaponskill	0	
+29481	Rising Phoenix	Rising Phoenix	Limit	20	0	Base	0	1	Ability	0	
+29482	Riddle of Earth	Riddle of Earth	Drive	20	0	Base	0	1	Ability	0	
+29483	Earth's Reply	Earth's Reply	Reaction	20	0	Conditional	29482	1	Ability	0	PvP 29482
+29484	Thunderclap	Thunderclap	Attack	20	0	Base	0	1	Ability	0	
+29485	Meteodrive	Meteodrive	Limit	20	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29486	Raiden Thrust	Raiden Thrust	Attack	22	0	Base	0	1	Weaponskill	0	
+29487	Fang and Claw	Fang and Claw	Attack	22	0	Combo	29486	1	Weaponskill	0	
+29488	Wheeling Thrust	Wheeling Thrust	Attack	22	0	Combo	29487	1	Weaponskill	0	
+29489	Heavens' Thrust	Heavens' Thrust	Attack	22	0	Conditional	29486	1	Weaponskill	0	PvP 29486
+29490	Chaotic Spring	Chaotic Spring	Attack	22	0	Base	0	1	Weaponskill	0	
+29491	Geirskogul	Geirskogul	Limit	22	0	Base	0	1	Ability	0	
+29492	Nastrond	Nastrond	Limit	22	0	Conditional	29491	1	Ability	0	PvP 29491
+29493	High Jump	High Jump	Limit	22	0	Base	0	1	Ability	0	
+29494	Elusive Jump	Elusive Jump	Attack	22	0	Base	0	1	Ability	0	
+29495	Wyrmwind Thrust	Wyrmwind Thrust	Limit	22	0	Conditional	29494	1	Weaponskill	0	PvP 29494
+29496	Horrid Roar	Horrid Roar	Attack	22	0	Base	0	1	Ability	0	
+29497	Sky High	Sky High	Limit	22	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29498	Sky Shatter	Sky Shatter	Limit	22	0	LimitBreak	29497	1	Limit Break	0	PvP Sky High
+29499	Sky Shatter	Sky Shatter	Limit	22	0	LimitBreak	29497	1	Limit Break	0	PvP Sky High
+29500	Spinning Edge	Spinning Edge	Attack	30	0	Base	0	1	Weaponskill	0	
+29501	Gust Slash	Gust Slash	Attack	30	0	Combo	29500	1	Weaponskill	0	
+29502	Aeolian Edge	Aeolian Edge	Attack	30	0	Combo	29501	1	Weaponskill	0	
+29503	Assassinate	Assassinate	Limit	30	0	Conditional	29500	1	Weaponskill	0	PvP 29500
+29504	Goka Mekkyaku	Goka Mekkyaku	Magic	30	0	Conditional	41451	1	Spell	0	PvP 41451
+29505	Fuma Shuriken	Fuma Shuriken	Magic	30	0	Base	0	1	Weaponskill	0	
+29506	Hyosho Ranryu	Hyosho Ranryu	Magic	30	0	Conditional	29505	1	Spell	0	PvP 29505
+29507	Three Mudra	Three Mudra	Drive	30	0	Base	0	1	Ability	0	
+29508	Meisui	Meisui	Magic	30	0	Conditional	29507	1	Spell	0	PvP 29507
+29510	Forked Raiju	Forked Raiju	Limit	30	0	Conditional	29500	1	Weaponskill	0	PvP 29500
+29511	Bunshin	Bunshin	Summon	30	0	Base	0	1	Ability	0	
+29512	Huton	Huton	Magic	30	0	Conditional	29511	1	Spell	0	PvP 29511
+29513	Shukuchi	Shukuchi	Attack	30	0	Base	0	1	Ability	0	
+29514	Doton	Doton	Magic	30	0	Conditional	29513	1	Spell	0	PvP 29513
+29515	Seiton Tenchu	Seiton Tenchu	Limit	30	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29516	Seiton Tenchu	Seiton Tenchu	Limit	30	0	LimitBreak	29515	1	Limit Break	0	PvP Seiton Tenchu
+29523	Yukikaze	Yukikaze	Attack	34	0	Base	0	1	Weaponskill	0	
+29524	Gekko	Gekko	Attack	34	0	Combo	29523	1	Weaponskill	0	
+29525	Kasha	Kasha	Attack	34	0	Combo	29524	1	Weaponskill	0	
+29526	Hyosetsu	Hyosetsu	Attack	34	0	Conditional	29523	1	Weaponskill	0	PvP 29523
+29527	Mangetsu	Mangetsu	Attack	34	0	Conditional	29524	1	Weaponskill	0	PvP 29524
+29528	Oka	Oka	Attack	34	0	Conditional	29525	1	Weaponskill	0	PvP 29525
+29530	Ogi Namikiri	Ogi Namikiri	Limit	34	0	Base	0	1	Weaponskill	0	
+29531	Kaeshi: Namikiri	Kaeshi: Namikiri	Limit	34	0	Conditional	29530	1	Weaponskill	0	PvP 29530
+29532	Hissatsu: Soten	Hissatsu: Soten	Attack	34	0	Base	0	1	Ability	0	
+29533	Hissatsu: Chiten	Hissatsu: Chiten	Attack	34	0	Base	0	1	Ability	0	
+29535	Mineuchi	Mineuchi	Attack	34	0	Base	0	1	Ability	0	
+29536	Meikyo Shisui	Meikyo Shisui	Drive	34	0	Base	0	1	Ability	0	
+29537	Zantetsuken	Zantetsuken	Limit	34	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29538	Slice	Slice	Attack	39	0	Base	0	1	Weaponskill	0	
+29539	Waxing Slice	Waxing Slice	Attack	39	0	Combo	29538	1	Weaponskill	0	
+29540	Infernal Slice	Infernal Slice	Attack	39	0	Combo	29539	1	Weaponskill	0	
+29543	Void Reaping	Void Reaping	Attack	39	0	Conditional	29538	1	Weaponskill	0	PvP 29538
+29544	Cross Reaping	Cross Reaping	Attack	39	0	Conditional	29538	1	Weaponskill	0	PvP 29538
+29545	Harvest Moon	Harvest Moon	Limit	39	0	Base	0	1	Spell	0	
+29546	Plentiful Harvest	Plentiful Harvest	Limit	39	0	Base	0	1	Weaponskill	0	
+29547	Grim Swathe	Grim Swathe	Summon	39	0	Base	0	1	Ability	0	
+29548	Lemure's Slice	Lemure's Slice	Attack	39	0	Conditional	29547	1	Ability	0	PvP 29547
+29549	Death Warrant	Death Warrant	Limit	39	0	Base	0	1	Ability	0	
+29550	Hell's Ingress	Hell's Ingress	Attack	39	0	Base	0	1	Ability	0	
+29551	Regress	Regress	Reaction	39	0	Conditional	29550	1	Ability	0	PvP 29550
+29552	Arcane Crest	Arcane Crest	Attack	39	0	Base	0	1	Ability	0	
+29553	Tenebrae Lemurum	Tenebrae Lemurum	Limit	39	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29554	Communio	Communio	Limit	39	0	Conditional	29553	1	Spell	0	PvP 29553
+29649	Fire	Fire	Magic	25	0	Base	0	1	Spell	0	
+29650	Fire IV	Firaja	Magic	25	0	Conditional	29649	1	Spell	0	PvP 29649
+29651	Flare	Flare	Magic	25	0	Conditional	29649	1	Spell	0	PvP 29649
+29653	Blizzard	Blizzard	Magic	25	0	Base	0	1	Spell	0	
+29654	Blizzard IV	Blizzaja	Magic	25	0	Conditional	29653	1	Spell	0	PvP 29653
+29655	Freeze	Freeze	Magic	25	0	Conditional	29653	1	Spell	0	PvP 29653
+29657	Burst	Burst	Magic	25	0	Base	0	1	Spell	0	
+29658	Xenoglossy	Xenoglossy	Limit	25	0	Base	0	1	Spell	0	
+29660	Aetherial Manipulation	Aetherial Manipulation	Attack	25	0	Base	0	1	Ability	0	
+29662	Soul Resonance	Soul Resonance	Limit	25	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29663	Paradox	Paradox	Magic	25	0	Base	0	1	Spell	0	
+29664	Ruin III	Ruinga	Magic	27	0	Base	0	1	Spell	0	
+29665	Astral Impulse	Astral Impulse	Magic	27	0	Conditional	29664	1	Spell	0	PvP 29664
+29666	Fountain of Fire	Fountain of Fire	Magic	27	0	Conditional	29664	1	Spell	0	PvP 29664
+29667	Crimson Cyclone	Crimson Cyclone	Magic	27	0	Base	0	1	Ability	0	
+29668	Crimson Strike	Crimson Strike	Magic	27	0	Conditional	29667	1	Spell	0	PvP 29667
+29669	Slipstream	Slipstream	Magic	27	0	Base	0	1	Spell	0	
+29670	Radiant Aegis	Radiant Aegis	Magic	27	0	Base	0	1	Ability	0	
+29671	Mountain Buster	Mountain Buster	Magic	27	0	Base	0	1	Spell	0	
+29673	Summon Bahamut	Summon Bahamut	Limit	27	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29678	Summon Phoenix	Summon Phoenix	Limit	27	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+29699	Corps-a-corps	Corps-a-corps	Attack	35	0	Base	0	1	Ability	0	
+29700	Displacement	Displacement	Attack	35	0	Base	0	1	Ability	0	
+29707	Fleeting Raiju	Fleeting Raiju	Limit	30	0	Conditional	29500	1	Weaponskill	0	PvP 29500
+29711	Recuperate	Recuperate	Magic	19,20,21,22,23,24,25,27,28,30,31,32,33,34,35,37,38,39,40,41,42	0	Base	0	1	Ability	0	
+29716	Chain Stratagem	Chain Stratagem	Magic	28	0	Base	0	1	Ability	0	
+29736	Chaotic Cyclone	Chaotic Cyclone	Limit	21	0	FollowUp	29082	1	Weaponskill	0	Bloodwhetting
+30896	Fire III	Firaga	Magic	25	0	Conditional	29649	1	Spell	0	PvP 29649
+30897	Blizzard III	Blizzaga	Magic	25	0	Conditional	29653	1	Spell	0	PvP 29653
+32065	Release Iron Will	Release Iron Will	Attack	1,19	10	Conditional	28	0	Ability	0	Iron Will
+32066	Release Defiance	Release Defiance	Attack	3,21	10	Conditional	48	0	Ability	0	Defiance
+32067	Release Grit	Release Grit	Attack	32	10	Conditional	3629	0	Ability	0	Grit
+32068	Release Royal Guard	Release Royal Guard	Attack	37	10	Conditional	16142	0	Ability	0	Royal Guard
+34563	Goblin Punch	Goblin Punch	Magic	36	1	Learned	0	0	Spell	206	
+34564	Right Round	Right Round	Magic	36	1	Learned	0	0	Spell	207	
+34565	Schiltron	Schiltron	Magic	36	1	Learned	0	0	Spell	208	
+34566	Rehydration	Rehydration	Magic	36	1	Learned	0	0	Spell	209	
+34567	Breath of Magic	Breath of Magic	Magic	36	1	Learned	0	0	Spell	210	
+34568	Wild Rage	Wild Rage	Magic	36	1	Learned	0	0	Spell	211	
+34569	Peat Pelt	Peat Pelt	Magic	36	1	Learned	0	0	Spell	212	
+34570	Deep Clean	Deep Clean	Magic	36	1	Learned	0	0	Spell	213	
+34571	Ruby Dynamics	Ruby Dynamics	Magic	36	1	Learned	0	0	Spell	214	
+34572	Divination Rune	Divination Rune	Magic	36	1	Learned	0	0	Spell	215	
+34573	Dimensional Shift	Dimensional Shift	Magic	36	1	Learned	0	0	Spell	216	
+34574	Conviction Marcato	Conviction Marcato	Magic	36	1	Learned	0	0	Spell	217	
+34575	Force Field	Force Field	Magic	36	1	Learned	0	0	Spell	218	
+34576	Winged Reprobation	Winged Reprobation	Magic	36	1	Learned	0	0	Spell	219	
+34577	Laser Eye	Laser Eye	Magic	36	1	Learned	0	0	Spell	220	
+34578	Candy Cane	Candy Cane	Magic	36	1	Learned	0	0	Spell	221	
+34579	Mortal Flame	Mortal Flame	Magic	36	1	Learned	0	0	Spell	222	
+34580	Sea Shanty	Sea Shanty	Limit	36	1	Learned	0	0	Ability	223	
+34581	Apokalypsis	Apokalypsis	Limit	36	1	Learned	0	0	Ability	224	
+34582	Being Mortal	Being Mortal	Limit	36	1	Learned	0	0	Ability	461	
+34606	Steel Fangs	Steel Fangs	Attack	41	1	Base	0	0	Weaponskill	0	
+34607	Reaving Fangs	Reaving Fangs	Attack	41	10	Base	0	0	Weaponskill	0	
+34608	Hunter's Sting	Hunter's Sting	Attack	41	5	Combo	34606	0	Weaponskill	0	Viper combo
+34609	Swiftskin's Sting	Swiftskin's Sting	Attack	41	20	Combo	34607	0	Weaponskill	0	Viper combo
+34610	Flanksting Strike	Flanksting Strike	Attack	41	30	Combo	34606	0	Weaponskill	0	Viper combo
+34611	Flanksbane Fang	Flanksbane Fang	Attack	41	30	Combo	34607	0	Weaponskill	0	Viper combo
+34612	Hindsting Strike	Hindsting Strike	Attack	41	30	Combo	34606	0	Weaponskill	0	Viper combo
+34613	Hindsbane Fang	Hindsbane Fang	Attack	41	30	Combo	34607	0	Weaponskill	0	Viper combo
+34614	Steel Maw	Steel Maw	Attack	41	25	Base	0	0	Weaponskill	0	
+34615	Reaving Maw	Reaving Maw	Attack	41	35	Base	0	0	Weaponskill	0	
+34616	Hunter's Bite	Hunter's Bite	Attack	41	40	Combo	34614	0	Weaponskill	0	Viper combo
+34617	Swiftskin's Bite	Swiftskin's Bite	Attack	41	45	Combo	34615	0	Weaponskill	0	Viper combo
+34618	Jagged Maw	Jagged Maw	Attack	41	50	Combo	34614	0	Weaponskill	0	Viper combo
+34619	Bloodied Maw	Bloodied Maw	Attack	41	50	Combo	34615	0	Weaponskill	0	Viper combo
+34620	Vicewinder	Vicewinder	Attack	41	65	Base	0	0	Weaponskill	0	
+34621	Hunter's Coil	Hunter's Coil	Attack	41	65	Combo	34620	0	Weaponskill	0	
+34622	Swiftskin's Coil	Swiftskin's Coil	Attack	41	65	Combo	34620	0	Weaponskill	0	
+34623	Vicepit	Vicepit	Attack	41	70	Base	0	0	Weaponskill	0	
+34624	Hunter's Den	Hunter's Den	Attack	41	70	Combo	34623	0	Weaponskill	0	
+34625	Swiftskin's Den	Swiftskin's Den	Attack	41	70	Combo	34623	0	Weaponskill	0	
+34626	Reawaken	Reawaken	Drive	41	90	Base	0	0	Weaponskill	0	
+34627	First Generation	First Generation	Attack	41	90	Conditional	34606	0	Weaponskill	0	Reawaken
+34628	Second Generation	Second Generation	Attack	41	90	Conditional	34607	0	Weaponskill	0	Reawaken
+34629	Third Generation	Third Generation	Attack	41	90	Conditional	34621	0	Weaponskill	0	Reawaken
+34630	Fourth Generation	Fourth Generation	Attack	41	90	Conditional	34622	0	Weaponskill	0	Reawaken
+34631	Ouroboros	Ouroboros	Limit	41	96	FollowUp	34626	0	Weaponskill	0	Reawaken
+34632	Writhing Snap	Writhing Snap	Attack	41	15	Base	0	0	Weaponskill	0	
+34633	Uncoiled Fury	Uncoiled Fury	Limit	41	82	Base	0	0	Weaponskill	0	
+34634	Death Rattle	Death Rattle	Reaction	41	55	FollowUp	35920	0	Ability	0	Serpent's Tail
+34635	Last Lash	Last Lash	Reaction	41	60	FollowUp	35920	0	Ability	0	Serpent's Tail
+34636	Twinfang Bite	Twinfang Bite	Attack	41	75	FollowUp	35921	0	Ability	0	Twinfang
+34637	Twinblood Bite	Twinblood Bite	Attack	41	75	FollowUp	35922	0	Ability	0	Twinblood
+34638	Twinfang Thresh	Twinfang Thresh	Attack	41	80	FollowUp	35921	0	Ability	0	Twinfang
+34639	Twinblood Thresh	Twinblood Thresh	Attack	41	80	FollowUp	35922	0	Ability	0	Twinblood
+34640	First Legacy	First Legacy	Reaction	41	100	FollowUp	35920	0	Ability	0	Serpent's Tail
+34641	Second Legacy	Second Legacy	Reaction	41	100	FollowUp	35920	0	Ability	0	Serpent's Tail
+34642	Third Legacy	Third Legacy	Reaction	41	100	FollowUp	35920	0	Ability	0	Serpent's Tail
+34643	Fourth Legacy	Fourth Legacy	Reaction	41	100	FollowUp	35920	0	Ability	0	Serpent's Tail
+34644	Uncoiled Twinfang	Uncoiled Twinfang	Attack	41	92	FollowUp	35921	0	Ability	0	Twinfang
+34645	Uncoiled Twinblood	Uncoiled Twinblood	Attack	41	92	FollowUp	35922	0	Ability	0	Twinblood
+34646	Slither	Slither	Attack	41	40	Base	0	0	Ability	0	
+34647	Serpent's Ire	Serpent's Ire	Drive	41	86	Base	0	0	Ability	0	
+34650	Fire in Red	Fire in Red	Magic	42	1	Base	0	0	Spell	0	
+34651	Aero in Green	Aero in Green	Magic	42	5	Conditional	34650	0	Spell	0	Additive - single
+34652	Water in Blue	Water in Blue	Magic	42	15	Conditional	34650	0	Spell	0	Additive - single
+34653	Blizzard in Cyan	Blizzard in Cyan	Magic	42	60	Base	0	0	Spell	0	
+34654	Stone in Yellow	Stone in Yellow	Magic	42	60	Conditional	34653	0	Spell	0	Subtractive - single
+34655	Thunder in Magenta	Thunder in Magenta	Magic	42	60	Conditional	34653	0	Spell	0	Subtractive - single
+34656	Fire II in Red	Fira in Red	Magic	42	25	Base	0	0	Spell	0	
+34657	Aero II in Green	Aerora in Green	Magic	42	35	Conditional	34656	0	Spell	0	Additive - area
+34658	Water II in Blue	Watera in Blue	Magic	42	45	Conditional	34656	0	Spell	0	Additive - area
+34659	Blizzard II in Cyan	Blizzara in Cyan	Magic	42	60	Base	0	0	Spell	0	
+34660	Stone II in Yellow	Stonera in Yellow	Magic	42	60	Conditional	34659	0	Spell	0	Subtractive - area
+34661	Thunder II in Magenta	Thundara in Magenta	Magic	42	60	Conditional	34659	0	Spell	0	Subtractive - area
+34662	Holy in White	Holy in White	Magic	42	80	Base	0	0	Spell	0	
+34663	Comet in Black	Comet in Black	Magic	42	90	Base	0	0	Spell	0	
+34664	Pom Motif	Pom Motif	Magic	42	30	Conditional	34689	0	Spell	0	Creature Canvas
+34665	Wing Motif	Wing Motif	Magic	42	30	Conditional	34689	0	Spell	0	Creature Canvas
+34666	Claw Motif	Claw Motif	Magic	42	96	Conditional	34689	0	Spell	0	Creature Canvas
+34667	Maw Motif	Maw Motif	Magic	42	96	Conditional	34689	0	Spell	0	Creature Canvas
+34668	Hammer Motif	Hammer Motif	Magic	42	50	Conditional	34690	0	Spell	0	Weapon Canvas
+34669	Starry Sky Motif	Starry Sky Motif	Magic	42	70	Conditional	34691	0	Spell	0	Landscape Canvas
+34670	Pom Muse	Pom Muse	Summon	42	30	Conditional	35347	0	Ability	0	Living Muse
+34671	Winged Muse	Winged Muse	Summon	42	30	Conditional	35347	0	Ability	0	Living Muse
+34672	Clawed Muse	Clawed Muse	Summon	42	96	Conditional	35347	0	Ability	0	Living Muse
+34673	Fanged Muse	Fanged Muse	Summon	42	96	Conditional	35347	0	Ability	0	Living Muse
+34674	Striking Muse	Striking Muse	Drive	42	50	Conditional	35348	0	Ability	0	Steel Muse
+34675	Starry Muse	Starry Muse	Drive	42	70	Conditional	35349	0	Ability	0	Scenic Muse
+34676	Mog of the Ages	Mog of the Ages	Limit	42	30	Base	0	0	Ability	0	
+34677	Retribution of the Madeen	Retribution of the Madeen	Limit	42	96	Conditional	34676	0	Ability	0	Portrait
+34678	Hammer Stamp	Hammer Stamp	Attack	42	50	Base	0	0	Spell	0	
+34679	Hammer Brush	Hammer Brush	Attack	42	86	Conditional	34678	0	Spell	0	Hammer Time
+34680	Polishing Hammer	Polishing Hammer	Attack	42	86	Conditional	34678	0	Spell	0	Hammer Time
+34681	Star Prism	Star Prism	Limit	42	100	Conditional	0	0	Spell	0	Starstruck
+34683	Subtractive Palette	Subtractive Palette	Drive	42	60	Base	0	0	Ability	0	
+34684	Smudge	Smudge	Attack	42	20	Base	0	0	Ability	0	
+34685	Tempera Coat	Tempera Coat	Magic	42	10	Base	0	0	Ability	0	
+34686	Tempera Grassa	Tempera Grassa	Magic	42	88	FollowUp	34685	0	Ability	0	Tempera Coat
+34688	Rainbow Drip	Rainbow Drip	Magic	42	92	Base	0	0	Spell	0	
+34689	Creature Motif	Creature Motif	Magic	42	30	Base	0	0	Spell	0	
+34690	Weapon Motif	Weapon Motif	Magic	42	50	Base	0	0	Spell	0	
+34691	Landscape Motif	Landscape Motif	Magic	42	70	Base	0	0	Spell	0	
+34866	World-swallower	World-swallower	Limit	41	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+34867	Chromatic Fantasy	Chromatic Fantasy	Limit	42	0	LimitBreak	0	0	Limit Break	0	Party Limit Break
+35347	Living Muse	Living Muse	Summon	42	30	Base	0	0	Ability	0	
+35348	Steel Muse	Steel Muse	Drive	42	50	Base	0	0	Ability	0	
+35349	Scenic Muse	Scenic Muse	Drive	42	70	Base	0	0	Ability	0	
+35920	Serpent's Tail	Serpent's Tail	Reaction	41	55	Base	0	0	Ability	0	
+35921	Twinfang	Twinfang	Attack	41	75	Base	0	0	Ability	0	
+35922	Twinblood	Twinblood	Attack	41	75	Base	0	0	Ability	0	
+36918	Supplication	Supplication	Attack	19	76	FollowUp	16460	0	Weaponskill	0	Atonement
+36919	Sepulchre	Sepulchre	Attack	19	76	FollowUp	16460	0	Weaponskill	0	Atonement
+36920	Guardian	Guardian	Attack	19	92	Upgrade	17	0	Ability	0	Sentinel
+36921	Imperator	Imperator	Drive	19	96	Upgrade	7383	0	Ability	0	Requiescat
+36922	Blade of Honor	Blade of Honor	Limit	19	100	FollowUp	36921	0	Ability	0	Requiescat
+36923	Damnation	Damnation	Attack	21	92	Upgrade	44	0	Ability	0	Vengeance
+36924	Primal Wrath	Primal Wrath	Limit	21	96	FollowUp	7389	0	Ability	0	Berserk
+36925	Primal Ruination	Primal Ruination	Limit	21	100	FollowUp	25753	0	Weaponskill	0	Primal Rend
+36926	Shadowstride	Shadowstride	Attack	32	54	Base	0	0	Ability	67597	
+36927	Shadowed Vigil	Shadowed Vigil	Attack	32	92	Upgrade	3636	0	Ability	0	Shadow Wall
+36928	Scarlet Delirium	Scarlet Delirium	Limit	32	96	Conditional	7392	0	Weaponskill	0	Bloodspiller
+36929	Comeuppance	Comeuppance	Limit	32	96	FollowUp	7392	0	Weaponskill	0	Bloodspiller
+36930	Torcleaver	Torcleaver	Limit	32	96	FollowUp	7392	0	Weaponskill	0	Bloodspiller
+36931	Impalement	Impalement	Limit	32	96	Conditional	7391	0	Weaponskill	0	Quietus
+36932	Disesteem	Disesteem	Limit	32	100	FollowUp	0	0	Weaponskill	0	Living Shadow
+36934	Trajectory	Trajectory	Attack	37	56	Base	0	0	Ability	0	
+36935	Great Nebula	Great Nebula	Attack	37	92	Upgrade	16148	0	Ability	0	Nebula
+36936	Fated Brand	Fated Brand	Reaction	37	96	FollowUp	16155	0	Ability	0	Continuation
+36937	Reign of Beasts	Reign of Beasts	Limit	37	100	FollowUp	0	0	Weaponskill	0	Reign of Beasts
+36938	Noble Blood	Noble Blood	Limit	37	100	FollowUp	36937	0	Weaponskill	0	Reign of Beasts
+36939	Lion Heart	Lion Heart	Limit	37	100	FollowUp	36937	0	Weaponskill	0	Reign of Beasts
+36940	Steeled Meditation	Steeled Meditation	Drive	2,20	15	Base	0	0	Ability	66094	Steeled Meditation
+36941	Inspirited Meditation	Inspirited Meditation	Drive	20	40	Base	0	0	Ability	66599	Inspirited Meditation
+36942	Forbidden Meditation	Forbidden Meditation	Drive	20	54	Upgrade	36940	0	Ability	67564	Steeled Meditation
+36943	Enlightened Meditation	Enlightened Meditation	Drive	20	74	Upgrade	36941	0	Ability	0	Inspirited Meditation
+36944	Earth's Reply	Earth's Reply	Reaction	20	64	FollowUp	7394	0	Ability	0	Riddle of Earth
+36945	Leaping Opo	Leaping Opo	Attack	20	92	Upgrade	53	0	Weaponskill	0	Bootshine
+36946	Rising Raptor	Rising Raptor	Attack	20	92	Upgrade	54	0	Weaponskill	0	True Strike
+36947	Pouncing Coeurl	Pouncing Coeurl	Attack	20	92	Upgrade	56	0	Weaponskill	0	Snap Punch
+36948	Elixir Burst	Elixir Burst	Limit	20	92	Upgrade	3545	0	Weaponskill	0	Masterful Blitz
+36949	Wind's Reply	Wind's Reply	Limit	20	96	FollowUp	25766	0	Weaponskill	0	Riddle of Wind
+36950	Fire's Reply	Fire's Reply	Limit	20	100	FollowUp	7395	0	Weaponskill	0	Riddle of Fire
+36951	Winged Glide	Winged Glide	Attack	22	45	Base	0	0	Ability	66607	
+36952	Drakesbane	Drakesbane	Attack	22	64	Combo	3554	0	Weaponskill	0	
+36953	Rise of the Dragon	Rise of the Dragon	Reaction	22	92	FollowUp	96	0	Ability	66608	Dragonfire Dive
+36954	Lance Barrage	Lance Barrage	Attack	22	96	Upgrade	78	0	Weaponskill	0	Vorpal Thrust
+36955	Spiral Blow	Spiral Blow	Attack	22	96	Upgrade	87	0	Weaponskill	0	Disembowel
+36956	Starcross	Starcross	Reaction	22	100	FollowUp	16480	0	Ability	0	Stardiver
+36957	Dokumori	Dokumori	Drive	30	66	Upgrade	2248	0	Ability	0	Mug
+36958	Kunai's Bane	Kunai's Bane	Limit	30	92	Upgrade	2258	0	Ability	0	Trick Attack
+36959	Deathfrog Medium	Deathfrog Medium	Summon	30	96	Conditional	7401	0	Ability	0	Hellfrog Medium
+36960	Zesho Meppo	Zesho Meppo	Limit	30	96	Conditional	7402	0	Ability	0	Bhavacakra
+36961	Tenri Jindo	Tenri Jindo	Limit	30	100	FollowUp	7403	0	Ability	0	Ten Chi Jin
+36962	Tengentsu	Tengentsu	Attack	34	82	Upgrade	7498	0	Ability	0	Third Eye
+36963	Gyofu	Gyofu	Attack	34	92	Upgrade	7477	0	Weaponskill	0	Hakaze
+36964	Zanshin	Zanshin	Limit	34	96	FollowUp	16482	0	Ability	0	Ikishoten
+36965	Tendo Goken	Tendo Goken	Limit	34	100	Conditional	7867	0	Weaponskill	0	Iaijutsu
+36966	Tendo Setsugekka	Tendo Setsugekka	Limit	34	100	Conditional	7867	0	Weaponskill	0	Iaijutsu
+36967	Tendo Kaeshi Goken	Tendo Kaeshi Goken	Limit	34	100	FollowUp	16483	0	Weaponskill	0	Tsubame-gaeshi
+36968	Tendo Kaeshi Setsugekka	Tendo Kaeshi Setsugekka	Limit	34	100	FollowUp	16483	0	Weaponskill	0	Tsubame-gaeshi
+36969	Sacrificium	Sacrificium	Limit	39	92	FollowUp	24393	0	Ability	0	Gluttony
+36970	Executioner's Gibbet	Executioner's Gibbet	Attack	39	96	Conditional	24382	0	Weaponskill	0	Executioner
+36971	Executioner's Gallows	Executioner's Gallows	Attack	39	96	Conditional	24383	0	Weaponskill	0	Executioner
+36972	Executioner's Guillotine	Executioner's Guillotine	Attack	39	96	Conditional	24384	0	Weaponskill	0	Executioner
+36973	Perfectio	Perfectio	Limit	39	100	FollowUp	24398	0	Weaponskill	0	Communio
+36974	Wide Volley	Wide Volley	Attack	5,23	25	Base	0	0	Weaponskill	0	Wide Volley
+36975	Heartbreak Shot	Heartbreak Shot	Attack	23	92	Upgrade	110	0	Ability	0	Bloodletter
+36976	Resonant Arrow	Resonant Arrow	Limit	23	96	FollowUp	107	0	Weaponskill	0	Barrage
+36977	Radiant Encore	Radiant Encore	Limit	23	100	FollowUp	25785	0	Weaponskill	0	Radiant Finale
+36978	Blazing Shot	Blazing Shot	Attack	31	68	Upgrade	7410	0	Weaponskill	0	Heat Blast
+36979	Double Check	Double Check	Attack	31	92	Upgrade	2874	0	Ability	0	Gauss Round
+36980	Checkmate	Checkmate	Attack	31	92	Upgrade	2890	0	Ability	0	Ricochet
+36981	Excavator	Excavator	Limit	31	96	FollowUp	25788	0	Weaponskill	0	Chain Saw
+36982	Full Metal Field	Full Metal Field	Limit	31	100	FollowUp	7414	0	Weaponskill	0	Barrel Stabilizer
+36983	Last Dance	Last Dance	Limit	38	92	FollowUp	15997	0	Weaponskill	0	Standard Step
+36984	Finishing Move	Finishing Move	Limit	38	96	FollowUp	15997	0	Weaponskill	0	Standard Step
+36985	Dance of the Dawn	Dance of the Dawn	Limit	38	100	FollowUp	16005	0	Weaponskill	0	Saber Dance
+36986	High Thunder	High Thunder	Magic	25	92	Upgrade	153	0	Spell	0	Thunder - single
+36987	High Thunder II	High Thundara	Magic	25	92	Upgrade	7420	0	Spell	0	Thunder - area
+36988	Retrace	Retrace	Attack	25	96	FollowUp	3573	0	Ability	67215	Ley Lines
+36989	Flare Star	Flare Star	Limit	25	100	Base	0	0	Spell	0	
+36990	Necrotize	Necrotize	Limit	27	92	Upgrade	181	0	Ability	0	Fester
+36991	Searing Flash	Searing Flash	Limit	27	96	FollowUp	25801	0	Ability	0	Searing Light
+36992	Summon Solar Bahamut	Summon Solar Bahamut	Drive	27	100	Conditional	7427	0	Spell	0	Trance
+36994	Umbral Impulse	Umbral Impulse	Magic	27	100	Conditional	3579	0	Spell	0	Trance - single
+36995	Umbral Flare	Umbral Flare	Magic	27	100	Conditional	16511	0	Spell	0	Trance - area
+36996	Sunflare	Sunflare	Limit	27	100	Conditional	25822	0	Ability	0	Astral Flow
+36997	Lux Solaris	Lux Solaris	Magic	27	100	FollowUp	36992	0	Ability	0	Refulgent Lux
+36998	Enkindle Solar Bahamut	Enkindle Solar Bahamut	Limit	27	100	Conditional	7429	0	Ability	0	Enkindle
+37002	Enchanted Moulinet Deux	Enchanted Moulinet Deux	Attack	35	52	FollowUp	7530	0	Weaponskill	0	Enchanted Moulinet
+37003	Enchanted Moulinet Trois	Enchanted Moulinet Trois	Attack	35	52	FollowUp	37002	0	Weaponskill	0	Enchanted Moulinet
+37004	Jolt III	Joltga	Magic	35	84	Upgrade	7524	0	Spell	0	Jolt
+37005	Vice of Thorns	Vice of Thorns	Limit	35	92	FollowUp	7520	0	Ability	0	Embolden
+37006	Grand Impact	Grand Impact	Magic	35	96	FollowUp	7503	0	Spell	0	Acceleration
+37007	Prefulgence	Prefulgence	Limit	35	100	FollowUp	7521	0	Ability	0	Manafication
+37008	Aetherial Shift	Aetherial Shift	Attack	24	40	Base	0	0	Ability	0	
+37009	Glare IV	Glareja	Limit	24	92	FollowUp	136	0	Spell	0	Sacred Sight
+37010	Medica III	Medicaga	Magic	24	96	Upgrade	133	0	Spell	0	Medica II
+37011	Divine Caress	Divine Caress	Magic	24	100	FollowUp	16536	0	Ability	0	Divine Grace
+37012	Baneful Impaction	Baneful Impaction	Limit	28	92	FollowUp	7436	0	Ability	0	Chain Stratagem
+37013	Concitation	Concitation	Magic	28	96	Upgrade	186	0	Spell	0	Succor / Concitation
+37014	Seraphism	Seraphism	Drive	28	100	Base	0	0	Ability	0	
+37015	Manifestation	Manifestation	Magic	28	100	Conditional	185	0	Spell	0	Seraphism - single
+37016	Accession	Accession	Magic	28	100	Conditional	37013	0	Spell	0	Seraphism - party
+37017	Astral Draw	Astral Draw	Magic	33	30	Base	0	0	Ability	0	
+37018	Umbral Draw	Umbral Draw	Magic	33	30	Conditional	37017	0	Ability	0	Draw
+37019	Play I	Play I	Magic	33	30	Base	0	0	Ability	0	
+37020	Play II	Play II	Magic	33	30	Base	0	0	Ability	0	
+37021	Play III	Play III	Magic	33	30	Base	0	0	Ability	0	
+37022	Minor Arcana	Minor Arcana	Magic	33	70	Base	0	0	Ability	0	
+37023	the Balance	the Balance	Magic	33	30	Conditional	37019	0	Ability	0	Play I
+37024	the Arrow	the Arrow	Magic	33	30	Conditional	37020	0	Ability	0	Play II
+37025	the Spire	the Spire	Magic	33	30	Conditional	37021	0	Ability	0	Play III
+37026	the Spear	the Spear	Magic	33	30	Conditional	37019	0	Ability	0	Play I
+37027	the Bole	the Bole	Magic	33	30	Conditional	37020	0	Ability	0	Play II
+37028	the Ewer	the Ewer	Magic	33	30	Conditional	37021	0	Ability	0	Play III
+37029	Oracle	Oracle	Limit	33	92	FollowUp	16552	0	Ability	0	Divination
+37030	Helios Conjunction	Helios Conjunction	Magic	33	96	Upgrade	3601	0	Spell	0	Aspected Helios
+37031	Sun Sign	Sun Sign	Magic	33	100	FollowUp	16559	0	Ability	0	Neutral Sect
+37032	Eukrasian Dyskrasia	Eukrasian Dyskrasia	Magic	40	82	Conditional	24315	0	Spell	0	Eukrasian Dyskrasia
+37033	Psyche	Psyche	Limit	40	92	Base	0	0	Ability	0	
+37034	Eukrasian Prognosis II	Eukrasian Prognosira	Magic	40	96	Upgrade	24292	0	Spell	0	Eukrasian Prognosis
+37035	Philosophia	Philosophia	Drive	40	100	Base	0	0	Ability	0	
+37037	Emergency Tactics	Seraphic Tactics	Magic	28	100	Conditional	3586	0	Ability	67211	Seraphism - tactics
+39157	Steel Fangs	Steel Fangs	Attack	41	0	Base	0	1	Weaponskill	0	
+39158	Piercing Fangs	Piercing Fangs	Attack	41	0	Combo	39161	1	Weaponskill	0	
+39159	Hunter's Sting	Hunter's Sting	Attack	41	0	Combo	39157	1	Weaponskill	0	
+39160	Swiftskin's Sting	Swiftskin's Sting	Attack	41	0	Combo	39158	1	Weaponskill	0	
+39161	Barbarous Bite	Barbarous Bite	Attack	41	0	Combo	39159	1	Weaponskill	0	
+39163	Ravenous Bite	Ravenous Bite	Attack	41	0	Combo	39160	1	Weaponskill	0	
+39166	Bloodcoil	Bloodcoil	Attack	41	0	Base	0	1	Weaponskill	0	
+39167	Sanguine Feast	Sanguine Feast	Reaction	41	0	Combo	39166	1	Weaponskill	0	
+39168	Uncoiled Fury	Uncoiled Fury	Limit	41	0	Base	0	1	Weaponskill	0	
+39169	First Generation	First Generation	Attack	41	0	Conditional	39157	1	Weaponskill	0	PvP 39157
+39170	Second Generation	Second Generation	Attack	41	0	Conditional	39157	1	Weaponskill	0	PvP 39157
+39171	Third Generation	Third Generation	Attack	41	0	Conditional	39157	1	Weaponskill	0	PvP 39157
+39172	Fourth Generation	Fourth Generation	Attack	41	0	Conditional	39157	1	Weaponskill	0	PvP 39157
+39173	Ouroboros	Ouroboros	Limit	41	0	Conditional	39166	1	Weaponskill	0	PvP 39166
+39174	Death Rattle	Death Rattle	Reaction	41	0	Conditional	39183	1	Ability	0	PvP 39183
+39175	Twinfang Bite	Twinfang Bite	Attack	41	0	Conditional	39183	1	Ability	0	PvP 39183
+39176	Twinblood Bite	Twinblood Bite	Attack	41	0	Conditional	39183	1	Ability	0	PvP 39183
+39177	Uncoiled Twinfang	Uncoiled Twinfang	Attack	41	0	Conditional	39183	1	Ability	0	PvP 39183
+39178	Uncoiled Twinblood	Uncoiled Twinblood	Attack	41	0	Conditional	39183	1	Ability	0	PvP 39183
+39179	First Legacy	First Legacy	Reaction	41	0	Conditional	39183	1	Ability	0	PvP 39183
+39180	Second Legacy	Second Legacy	Reaction	41	0	Conditional	39183	1	Ability	0	PvP 39183
+39181	Third Legacy	Third Legacy	Reaction	41	0	Conditional	39183	1	Ability	0	PvP 39183
+39182	Fourth Legacy	Fourth Legacy	Reaction	41	0	Conditional	39183	1	Ability	0	PvP 39183
+39183	Serpent's Tail	Serpent's Tail	Reaction	41	0	Base	0	1	Ability	0	
+39184	Slither	Slither	Attack	41	0	Base	0	1	Ability	0	
+39185	Snake Scales	Snake Scales	Drive	41	0	Base	0	1	Ability	0	
+39186	Backlash	Backlash	Attack	41	0	Conditional	39185	1	Ability	0	PvP 39185
+39189	Rattling Coil	Rattling Coil	Drive	41	0	Base	0	1	Ability	0	
+39190	World-swallower	World-swallower	Limit	41	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+39191	Fire in Red	Fire in Red	Magic	42	0	Base	0	1	Spell	0	
+39192	Aero in Green	Aero in Green	Magic	42	0	Conditional	39191	1	Spell	0	PvP 39191
+39193	Water in Blue	Water in Blue	Magic	42	0	Conditional	39191	1	Spell	0	PvP 39191
+39194	Blizzard in Cyan	Blizzard in Cyan	Magic	42	0	Conditional	39191	1	Spell	0	PvP 39191
+39195	Stone in Yellow	Stone in Yellow	Magic	42	0	Conditional	39191	1	Spell	0	PvP 39191
+39196	Thunder in Magenta	Thunder in Magenta	Magic	42	0	Conditional	39191	1	Spell	0	PvP 39191
+39198	Holy in White	Holy in White	Magic	42	0	Base	0	1	Spell	0	
+39199	Comet in Black	Comet in Black	Magic	42	0	Conditional	39198	1	Spell	0	PvP 39198
+39200	Pom Motif	Pom Motif	Magic	42	0	Conditional	39204	1	Spell	0	PvP 39204
+39201	Wing Motif	Wing Motif	Magic	42	0	Conditional	39204	1	Spell	0	PvP 39204
+39202	Claw Motif	Claw Motif	Magic	42	0	Conditional	39204	1	Spell	0	PvP 39204
+39203	Maw Motif	Maw Motif	Magic	42	0	Conditional	39204	1	Spell	0	PvP 39204
+39204	Creature Motif	Creature Motif	Magic	42	0	Base	0	1	Spell	0	
+39205	Pom Muse	Pom Muse	Summon	42	0	Conditional	39209	1	Ability	0	PvP 39209
+39206	Winged Muse	Winged Muse	Summon	42	0	Conditional	39209	1	Ability	0	PvP 39209
+39207	Clawed Muse	Clawed Muse	Summon	42	0	Conditional	39209	1	Ability	0	PvP 39209
+39208	Fanged Muse	Fanged Muse	Summon	42	0	Conditional	39209	1	Ability	0	PvP 39209
+39209	Living Muse	Living Muse	Summon	42	0	Base	0	1	Ability	0	
+39210	Smudge	Smudge	Attack	42	0	Base	0	1	Ability	0	
+39211	Tempera Coat	Tempera Coat	Magic	42	0	Base	0	1	Ability	0	
+39212	Tempera Grassa	Tempera Grassa	Magic	42	0	Conditional	39211	1	Ability	0	PvP 39211
+39213	Subtractive Palette	Subtractive Palette	Drive	42	0	Base	0	1	Ability	0	
+39214	Release Subtractive Palette	Release Subtractive Palette	Drive	42	0	Conditional	39213	1	Ability	0	PvP 39213
+39215	Advent of Chocobastion	Advent of Chocobastion	Limit	42	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+39216	Star Prism	Star Prism	Limit	42	0	Conditional	39215	1	Spell	0	PvP 39215
+39782	Mog of the Ages	Mog of the Ages	Limit	42	0	Base	0	1	Spell	0	
+39783	Retribution of the Madeen	Retribution of the Madeen	Limit	42	0	Conditional	39782	1	Spell	0	PvP 39782
+41428	Supplication	Supplication	Attack	19	0	FollowUp	29058	1	Weaponskill	0	Royal Authority Combo
+41429	Sepulchre	Sepulchre	Attack	19	0	FollowUp	29058	1	Weaponskill	0	Royal Authority Combo
+41430	Shield Smite	Shield Smite	Attack	19	0	Base	0	1	Weaponskill	0	
+41431	Imperator	Imperator	Drive	19	0	Base	0	1	Ability	0	
+41432	Primal Ruination	Primal Ruination	Limit	21	0	FollowUp	29084	1	Weaponskill	0	Primal Rend
+41433	Primal Wrath	Primal Wrath	Limit	21	0	FollowUp	29083	1	Ability	0	Primal Scream
+41434	Scarlet Delirium	Scarlet Delirium	Limit	32	0	FollowUp	29085	1	Weaponskill	0	Souleater Combo
+41435	Comeuppance	Comeuppance	Limit	32	0	FollowUp	29085	1	Weaponskill	0	Souleater Combo
+41436	Torcleaver	Torcleaver	Limit	32	0	FollowUp	29085	1	Weaponskill	0	Souleater Combo
+41437	Disesteem	Disesteem	Limit	32	0	FollowUp	29097	1	Weaponskill	0	Eventide
+41438	Impalement	Impalement	Limit	32	0	Base	0	1	Weaponskill	0	
+41442	Fated Brand	Fated Brand	Reaction	37	0	FollowUp	29106	1	Ability	0	Continuation
+41443	Heart of Corundum	Heart of Corundum	Attack	37	0	Base	0	1	Ability	0	
+41444	Leaping Opo	Leaping Opo	Attack	20	0	Combo	29477	1	Weaponskill	0	
+41445	Rising Raptor	Rising Raptor	Attack	20	0	Combo	41444	1	Weaponskill	0	
+41446	Pouncing Coeurl	Pouncing Coeurl	Attack	20	0	Combo	41445	1	Weaponskill	0	
+41448	Fire's Reply	Fire's Reply	Limit	20	0	Base	0	1	Weaponskill	0	
+41449	Drakesbane	Drakesbane	Attack	22	0	Combo	29488	1	Weaponskill	0	
+41450	Starcross	Starcross	Limit	22	0	Conditional	29486	1	Weaponskill	0	PvP 29486
+41451	Dokumori	Dokumori	Drive	30	0	Base	0	1	Ability	0	
+41452	Zesho Meppo	Zesho Meppo	Limit	30	0	Conditional	29500	1	Weaponskill	0	PvP 29500
+41454	Tendo Setsugekka	Tendo Setsugekka	Limit	34	0	Conditional	29536	1	Weaponskill	0	PvP 29536
+41455	Tendo Kaeshi Setsugekka	Tendo Kaeshi Setsugekka	Limit	34	0	Conditional	29536	1	Weaponskill	0	PvP 29536
+41456	Executioner's Guillotine	Executioner's Guillotine	Attack	39	0	Conditional	29538	1	Weaponskill	0	PvP 29538
+41457	Fate Sealed	Fate Sealed	Limit	39	0	Conditional	29549	1	Ability	0	PvP 29549
+41458	Perfectio	Perfectio	Limit	39	0	Conditional	29553	1	Weaponskill	0	PvP 29553
+41464	Harmonic Arrow	Harmonic Arrow	Limit	23	0	Base	0	1	Weaponskill	0	
+41465	Harmonic Arrow	Harmonic Arrow	Limit	23	0	Conditional	41464	1	Weaponskill	0	PvP 41464
+41466	Harmonic Arrow	Harmonic Arrow	Limit	23	0	Conditional	41464	1	Weaponskill	0	PvP 41464
+41467	Encore of Light	Encore of Light	Limit	23	0	Conditional	29401	1	Ability	0	PvP 29401
+41468	Blazing Shot	Blazing Shot	Attack	31	0	Conditional	29402	1	Weaponskill	0	PvP 29402
+41469	Full Metal Field	Full Metal Field	Limit	31	0	Base	0	1	Weaponskill	0	
+41470	Detonator	Detonator	Limit	31	0	Conditional	29409	1	Ability	0	PvP 29409
+41472	Dance of the Dawn	Dance of the Dawn	Limit	38	0	Conditional	29416	1	Weaponskill	0	PvP 29416
+41473	High Fire II	High Fira	Magic	25	0	Conditional	29649	1	Spell	0	PvP 29649
+41474	High Blizzard II	High Blizzara	Magic	25	0	Conditional	29653	1	Spell	0	PvP 29653
+41475	Elemental Weave	Elemental Weave	Magic	25	0	Base	0	1	Ability	0	
+41476	Wreath of Fire	Wreath of Fire	Magic	25	0	Conditional	41475	1	Ability	0	PvP 41475
+41478	Wreath of Ice	Wreath of Ice	Magic	25	0	Conditional	41475	1	Ability	0	PvP 41475
+41480	Flare Star	Flare Star	Limit	25	0	Conditional	29662	1	Spell	0	PvP 29662
+41481	Frost Star	Frost Star	Limit	25	0	Conditional	29662	1	Spell	0	PvP 29662
+41482	Ruin IV	Ruinja	Magic	27	0	Conditional	29664	1	Spell	0	PvP 29664
+41483	Necrotize	Necrotize	Limit	27	0	Base	0	1	Ability	0	
+41484	Deathflare	Deathflare	Limit	27	0	Conditional	29673	1	Ability	0	PvP 29673
+41485	Brand of Purgatory	Brand of Purgatory	Magic	27	0	Conditional	29678	1	Ability	0	PvP 29678
+41486	Jolt III	Joltga	Magic	35	0	Base	0	1	Spell	0	
+41487	Grand Impact	Grand Impact	Magic	35	0	Conditional	41486	1	Spell	0	PvP 41486
+41488	Enchanted Riposte	Enchanted Riposte	Attack	35	0	Base	0	1	Weaponskill	0	
+41489	Enchanted Zwerchhau	Enchanted Zwerchhau	Attack	35	0	Conditional	41488	1	Weaponskill	0	PvP 41488
+41490	Enchanted Redoublement	Enchanted Redoublement	Attack	35	0	Conditional	41488	1	Weaponskill	0	PvP 41488
+41491	Scorch	Scorch	Magic	35	0	Conditional	41488	1	Spell	0	PvP 41488
+41492	Resolution	Resolution	Magic	35	0	Base	0	1	Spell	0	
+41493	Vice of Thorns	Vice of Thorns	Limit	35	0	Conditional	41496	1	Ability	0	PvP 41496
+41494	Embolden	Embolden	Drive	35	0	Base	0	1	Ability	0	
+41495	Prefulgence	Prefulgence	Limit	35	0	Conditional	41494	1	Spell	0	PvP 41494
+41496	Forte	Forte	Magic	35	0	Base	0	1	Ability	0	
+41498	Southern Cross	Southern Cross	Limit	35	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+41499	Glare IV	Glareja	Limit	24	0	Conditional	29223	1	Spell	0	PvP 29223
+41500	Seraphic Halo	Seraphic Halo	Magic	28	0	Conditional	29231	1	Spell	0	PvP 29231
+41501	Accession	Accession	Magic	28	0	Conditional	41502	1	Spell	0	PvP 41502
+41502	Seraphism	Seraphism	Limit	28	0	LimitBreak	0	1	Limit Break	0	PvP Limit Break
+41503	Minor Arcana	Minor Arcana	Magic	33	0	Base	0	1	Ability	0	
+41504	Lady of Crowns	Lady of Crowns	Magic	33	0	Conditional	41503	1	Ability	0	PvP 41503
+41505	Lord of Crowns	Lord of Crowns	Limit	33	0	Conditional	41503	1	Ability	0	PvP 41503
+41506	Epicycle	Epicycle	Attack	33	0	Base	0	1	Ability	0	
+41507	Retrograde	Retrograde	Attack	33	0	Conditional	41506	1	Ability	0	PvP 41506
+41508	Oracle	Oracle	Limit	33	0	Conditional	29255	1	Ability	0	PvP 29255
+41509	Wind's Reply	Wind's Reply	Limit	20	0	Base	0	1	Weaponskill	0	
+41510	Lethargy	Lethargy	Magic	25	0	Base	0	1	Ability	0	
+41511	Fated Circle	Fated Circle	Attack	37	0	Base	0	1	Weaponskill	0	
+41577	Zanshin	Zanshin	Limit	34	0	Conditional	29533	1	Ability	0	PvP 29533
+41658	Psyche	Psyche	Limit	40	0	Conditional	29259	1	Spell	0	PvP 29259
+41964	Harmonic Arrow	Harmonic Arrow	Limit	23	0	Conditional	41464	1	Weaponskill	0	PvP 41464
+42194	Confiteor	Confiteor	Magic	19	0	FollowUp	41431	1	Spell	0	Imperator
+43243	Rampage	Rampage	Reaction	19,21,32,37	0	RoleAction	0	1	Ability	0	
+43244	Rampart	Rampart	Reaction	19,21,32,37	0	RoleAction	0	1	Ability	0	
+43245	Full Swing	Full Swing	Reaction	19,21,32,37	0	RoleAction	0	1	Ability	0	
+43246	Bloodbath	Bloodbath	Reaction	20,22,30,34,39,41	0	RoleAction	0	1	Ability	0	
+43247	Swift	Swift	Reaction	20,22,30,34,39,41	0	RoleAction	0	1	Ability	0	
+43248	Smite	Smite	Reaction	20,22,30,34,39,41	0	RoleAction	0	1	Ability	0	
+43249	Dervish	Dervish	Reaction	23,31,38	0	RoleAction	0	1	Ability	0	
+43250	Bravery	Bravery	Reaction	23,31,38	0	RoleAction	0	1	Ability	0	
+43251	Eagle Eye Shot	Eagle Eye Shot	Reaction	23,31,38	0	RoleAction	0	1	Ability	0	
+43252	Comet	Comet	Reaction	25,27,35,42	0	RoleAction	0	1	Spell	0	
+43254	Rust	Rust	Reaction	25,27,35,42	0	RoleAction	0	1	Ability	0	
+43255	Haelan	Haelan	Reaction	24,28,33,40	0	RoleAction	0	1	Spell	0	
+43256	Stoneskin II	Stoneskinra	Reaction	24,28,33,40	0	RoleAction	0	1	Spell	0	
+43257	Diabrosis	Diabrosis	Reaction	24,28,33,40	0	RoleAction	0	1	Ability	0	
+43291	Phantom Dart	Phantom Dart	Reaction	25,27,35,42	0	RoleAction	0	1	Ability	0	
+44879	Smash Axe	Smash Axe	Attack	43	1	Base	0	0	Weaponskill	0	
+44880	Capture	Capture	Attack	43	1	Base	0	0	Ability	0	
+44881	First Battlehorn	First Battlehorn	Summon	43	1	Base	0	0	Ability	0	Battlehorn
+44882	Gauge	Gauge	Attack	43	1	Base	0	0	Ability	0	
+44883	Axeblade Bite	Axeblade Bite	Attack	43	2	Combo	44879	0	Weaponskill	0	
+44884	Avalanche Axe	Avalanche Axe	Limit	43	4	Base	0	0	Weaponskill	0	Avalanche Axe
+44885	Shieldsplitter	Shieldsplitter	Attack	43	12	Combo	44883	0	Weaponskill	0	
+44886	Beast Mode	Beast Mode	Drive	43	22	Base	0	0	Ability	0	Beast Mode
+44887	Mistral Axe	Mistral Axe	Limit	43	8	Base	0	0	Weaponskill	0	Mistral Axe
+44888	Spinning Axe	Spinning Axe	Limit	43	14	Base	0	0	Weaponskill	0	Spinning Axe
+44889	Gale Axe	Gale Axe	Limit	43	16	Base	0	0	Weaponskill	0	Gale Axe
+44890	Tempered Release	Tempered Release	Summon	43	18	Base	0	0	Ability	0	
+44891	Parting Blow	Parting Blow	Summon	43	6	Base	0	0	Ability	0	
+44892	Second Battlehorn	Second Battlehorn	Summon	43	10	Base	0	0	Ability	0	Battlehorn
+44893	Shield Charge	Shield Charge	Attack	43	24	Base	0	0	Ability	0	
+44894	Third Battlehorn	Third Battlehorn	Summon	43	20	Base	0	0	Ability	0	Battlehorn
+44895	Borrow	Borrow	Drive	43	22	Base	0	0	Ability	0	
+44896	Beastskin	Beastskin	Drive	43	22	Conditional	44886	0	Ability	0	Beast Mode
+44897	Vileskin	Vileskin	Drive	43	22	Conditional	44886	0	Ability	0	Beast Mode
+44898	Cloud Skim	Cloud Skim	Attack	43	22	Conditional	44886	0	Ability	0	Beast Mode
+44899	Seedsower	Seedsower	Magic	43	22	Conditional	44886	0	Ability	0	Beast Mode
+44900	Quelling Wave	Quelling Wave	Magic	43	22	Conditional	44886	0	Spell	0	Beast Mode
+44901	Scaleskin	Scaleskin	Drive	43	22	Conditional	44886	0	Ability	0	Beast Mode
+44902	Soul Crush	Soul Crush	Attack	43	22	Conditional	44886	0	Ability	0	Beast Mode
+44903	Scouring Ash	Scouring Ash	Magic	43	22	Conditional	44886	0	Ability	0	Beast Mode
+44904	Rallying Cheer	Rallying Cheer	Drive	43	40	Base	0	0	Ability	0	
+44905	Rally	Rally	Drive	43	28	Base	0	0	Ability	0	
+44930	Brutal Rage	Brutal Rage	Limit	43	50	Conditional	44884	0	Weaponskill	0	Avalanche Axe
+44931	Hawkish Talons	Hawkish Talons	Limit	43	50	Conditional	44887	0	Weaponskill	0	Mistral Axe
+44932	Risen Fall	Risen Fall	Limit	43	50	Conditional	44888	0	Weaponskill	0	Spinning Axe
+44933	Calamity	Calamity	Limit	43	50	Conditional	44889	0	Weaponskill	0	Gale Axe
+45960	Enchanted Riposte	Enchanted Riposte	Attack	35	1	Conditional	7504	0	Weaponskill	0	Enchanted Riposte
+45961	Enchanted Zwerchhau	Enchanted Zwerchhau	Attack	35	35	Conditional	7512	0	Weaponskill	0	Enchanted Zwerchhau
+45962	Enchanted Redoublement	Enchanted Redoublement	Attack	35	50	Conditional	7516	0	Weaponskill	0	Enchanted Redoublement
+46750	Challenge	Challenge	Attack	43	0	Base	0	0	Ability	0	Crucible
+46751	Snarl	Snarl	Attack	43	0	Base	0	0	Ability	0	Crucible
+46959	G1 Beast Potion	G1 Beast Potion	Items	43	0	Base	0	0	Ability	0	Crucible
+46960	G2 Beast Potion	G2 Beast Potion	Items	43	0	Base	0	0	Ability	0	Crucible
+46961	G3 Beast Potion	G3 Beast Potion	Items	43	0	Base	0	0	Ability	0	Crucible
+46962	G4 Beast Potion	G4 Beast Potion	Items	43	0	Base	0	0	Ability	0	Crucible
+46963	G1 Crucible Ash	G1 Crucible Ash	Items	43	0	Base	0	0	Ability	0	Crucible
+46964	G2 Crucible Ash	G2 Crucible Ash	Items	43	0	Base	0	0	Ability	0	Crucible
+46965	G3 Crucible Ash	G3 Crucible Ash	Items	43	0	Base	0	0	Ability	0	Crucible
+46966	Crucible Antidote	Crucible Antidote	Items	43	0	Base	0	0	Ability	0	Crucible
+46967	Crucible Needle	Crucible Needle	Items	43	0	Base	0	0	Ability	0	Crucible
+46968	Crucible Eye Drops	Crucible Eye Drops	Items	43	0	Base	0	0	Ability	0	Crucible
+46969	G1 Antipoison Soul Serum	G1 Antipoison Soul Serum	Items	43	0	Base	0	0	Ability	0	Crucible
+46970	G2 Antipoison Soul Serum	G2 Antipoison Soul Serum	Items	43	0	Base	0	0	Ability	0	Crucible
+46971	G1 Antiparalysis Soul Serum	G1 Antiparalysis Soul Serum	Items	43	0	Base	0	0	Ability	0	Crucible
+46972	G2 Antiparalysis Soul Serum	G2 Antiparalysis Soul Serum	Items	43	0	Base	0	0	Ability	0	Crucible
+46973	G1 Antiblind Soul Serum	G1 Antiblind Soul Serum	Items	43	0	Base	0	0	Ability	0	Crucible
+46974	G2 Antiblind Soul Serum	G2 Antiblind Soul Serum	Items	43	0	Base	0	0	Ability	0	Crucible
+46975	G1 Antipetrification Soul Serum	G1 Antipetrification Soul Serum	Items	43	0	Base	0	0	Ability	0	Crucible
+46976	G2 Antipetrification Soul Serum	G2 Antipetrification Soul Serum	Items	43	0	Base	0	0	Ability	0	Crucible
+46977	G1 Antisleep Soul Serum	G1 Antisleep Soul Serum	Items	43	0	Base	0	0	Ability	0	Crucible
+46978	G2 Antisleep Soul Serum	G2 Antisleep Soul Serum	Items	43	0	Base	0	0	Ability	0	Crucible
+46979	Blessed Horn	Blessed Horn	Items	43	0	Base	0	0	Ability	0	Crucible
+46980	Beastly Smokebomb	Beastly Smokebomb	Items	43	0	Base	0	0	Ability	0	Crucible
+46981	G1 Beastmaster Reraiser	G1 Beastmaster Reraiser	Items	43	0	Base	0	0	Ability	0	Crucible
+46982	G2 Beastmaster Reraiser	G2 Beastmaster Reraiser	Items	43	0	Base	0	0	Ability	0	Crucible
+46983	Thief's Eye	Thief's Eye	Items	43	0	Base	0	0	Ability	0	Crucible
+46984	Merchant's Eye	Merchant's Eye	Items	43	0	Base	0	0	Ability	0	Crucible
+46985	Crucible Tannin	Crucible Tannin	Items	43	0	Base	0	0	Ability	0	Crucible
+46986	Crucible Stimulant	Crucible Stimulant	Items	43	0	Base	0	0	Ability	0	Crucible
+46987	Potion of Tempered Strength	Potion of Tempered Strength	Items	43	0	Base	0	0	Ability	0	Crucible
+46988	Potion of Tempered Magic	Potion of Tempered Magic	Items	43	0	Base	0	0	Ability	0	Crucible
+46989	Potion of Tempered Intensity	Potion of Tempered Intensity	Items	43	0	Base	0	0	Ability	0	Crucible
+46990	Potion of Tempered Evasion	Potion of Tempered Evasion	Items	43	0	Base	0	0	Ability	0	Crucible
+46991	Potion of Tempered Constitution	Potion of Tempered Constitution	Items	43	0	Base	0	0	Ability	0	Crucible
+46992	Potion of Breathtaking Swiftness	Potion of Breathtaking Swiftness	Items	43	0	Base	0	0	Ability	0	Crucible
+46993	Crucible Feather	Crucible Feather	Items	43	0	Base	0	0	Ability	0	Crucible
+46994	G1 Wildfire Weakener	G1 Wildfire Weakener	Items	43	0	Base	0	0	Ability	0	Crucible
+46995	G2 Wildfire Weakener	G2 Wildfire Weakener	Items	43	0	Base	0	0	Ability	0	Crucible
+46996	G1 Wildwave Weakener	G1 Wildwave Weakener	Items	43	0	Base	0	0	Ability	0	Crucible
+46997	G2 Wildwave Weakener	G2 Wildwave Weakener	Items	43	0	Base	0	0	Ability	0	Crucible
+46998	G1 Wildearth Weakener	G1 Wildearth Weakener	Items	43	0	Base	0	0	Ability	0	Crucible
+46999	G2 Wildearth Weakener	G2 Wildearth Weakener	Items	43	0	Base	0	0	Ability	0	Crucible
+47000	G1 Wildthunder Weakener	G1 Wildthunder Weakener	Items	43	0	Base	0	0	Ability	0	Crucible
+47001	G2 Wildthunder Weakener	G2 Wildthunder Weakener	Items	43	0	Base	0	0	Ability	0	Crucible
+47002	G1 Wildgale Weakener	G1 Wildgale Weakener	Items	43	0	Base	0	0	Ability	0	Crucible
+47003	G2 Wildgale Weakener	G2 Wildgale Weakener	Items	43	0	Base	0	0	Ability	0	Crucible
+47004	G1 Wildfreeze Weakener	G1 Wildfreeze Weakener	Items	43	0	Base	0	0	Ability	0	Crucible
+47005	G2 Wildfreeze Weakener	G2 Wildfreeze Weakener	Items	43	0	Base	0	0	Ability	0	Crucible
+47006	Fang of Fire	Fang of Fire	Items	43	0	Base	0	0	Ability	0	Crucible
+47007	Fang of Ice	Fang of Ice	Items	43	0	Base	0	0	Ability	0	Crucible
+47008	Fang of Water	Fang of Water	Items	43	0	Base	0	0	Ability	0	Crucible
+47009	Fang of Lightning	Fang of Lightning	Items	43	0	Base	0	0	Ability	0	Crucible
+47010	Fang of Earth	Fang of Earth	Items	43	0	Base	0	0	Ability	0	Crucible
+47011	Fang of Wind	Fang of Wind	Items	43	0	Base	0	0	Ability	0	Crucible
+47012	Vampiric Fang	Vampiric Fang	Items	43	0	Base	0	0	Ability	0	Crucible
+47013	Vampiric Essence	Vampiric Essence	Items	43	0	Base	0	0	Ability	0	Crucible
+47014	Tome of Reflection	Tome of Reflection	Items	43	0	Base	0	0	Ability	0	Crucible
+47015	Tome of the Impervious	Tome of the Impervious	Items	43	0	Base	0	0	Ability	0	Crucible
+47016	Temporal Sand	Temporal Sand	Items	43	0	Base	0	0	Ability	0	Crucible
+47017	Starstorm	Starstorm	Items	43	0	Base	0	0	Ability	0	Crucible
+47018	Beast Potion Kit	Beast Potion Kit	Items	43	0	Base	0	0	Ability	0	Crucible
+47019	Beast Remedy Kit	Beast Remedy Kit	Items	43	0	Base	0	0	Ability	0	Crucible
+47092	Tempered Release	Tempered Technique	Summon	43	18	Conditional	44890	0	Ability	0	Tempered Release
+47093	Trick	Trick	Summon	43	8	Base	0	0	Ability	0	
+47238	Borrow	Borrow Beast	Drive	43	22	Conditional	44895	0	Ability	0	Borrow
+47239	Borrow	Borrow Vile	Drive	43	22	Conditional	44895	0	Ability	0	Borrow
+47240	Borrow	Borrow Cloud	Drive	43	22	Conditional	44895	0	Ability	0	Borrow
+47241	Borrow	Borrow Seed	Drive	43	22	Conditional	44895	0	Ability	0	Borrow
+47242	Borrow	Borrow Wave	Drive	43	22	Conditional	44895	0	Ability	0	Borrow
+47243	Borrow	Borrow Scale	Drive	43	22	Conditional	44895	0	Ability	0	Borrow
+47244	Borrow	Borrow Soul	Drive	43	22	Conditional	44895	0	Ability	0	Borrow
+47245	Borrow	Borrow Ash	Drive	43	22	Conditional	44895	0	Ability	0	Borrow
+48376	Potion of Feral Strength	Potion of Feral Strength	Items	43	0	Base	0	0	Ability	0	Crucible
+48377	Potion of Feral Magic	Potion of Feral Magic	Items	43	0	Base	0	0	Ability	0	Crucible
+48378	Potion of Feral Intensity	Potion of Feral Intensity	Items	43	0	Base	0	0	Ability	0	Crucible
+48379	Potion of Feral Evasion	Potion of Feral Evasion	Items	43	0	Base	0	0	Ability	0	Crucible
+48380	Potion of Feral Constitution	Potion of Feral Constitution	Items	43	0	Base	0	0	Ability	0	Crucible
+48381	Spellforge Tome	Spellforge Tome	Items	43	0	Base	0	0	Ability	0	Crucible
+48382	Steelsting Tome	Steelsting Tome	Items	43	0	Base	0	0	Ability	0	Crucible

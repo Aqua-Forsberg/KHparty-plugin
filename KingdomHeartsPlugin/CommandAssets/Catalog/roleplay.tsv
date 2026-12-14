@@ -1,0 +1,182 @@
+Transform	Character	Slot	Route	Step	Id	Name	DisplayName	Category	LimitBreak
+85	Alphinaud	1	0	1	11191	Ruin III	Ruinga	Magic	0
+85	Alphinaud	2	0	1	11192	Physick	Physick	Magic	0
+85	Alphinaud	3	0	1	11482	Tri-shackle	Tri-shackle	Magic	0
+85	Alphinaud	4	0	1	11193	Starstorm	Starstorm	Limit	1
+95	Hardiboiled	1	66	1	46406	Shoot Hard	Shoot Hard	Attack	0
+95	Hardiboiled	1	66	2	46407	Shoot Harder	Shoot Harder	Attack	0
+95	Hardiboiled	1	66	3	46408	Smoking Gun	Smoking Gun	Attack	0
+95	Hardiboiled	2	0	1	46409	Pulp Fission	Pulp Fission	Attack	0
+95	Hardiboiled	3	0	1	46410	Molting Python	Molting Python	Attack	0
+95	Hardiboiled	4	0	1	46411	Night Stallion	Night Stallion	Attack	0
+95	Hardiboiled	5	0	1	46412	Thick Skin	Thick Skin	Attack	0
+95	Hardiboiled	6	0	1	46413	The Short Good-bye	The Short Good-bye	Limit	1
+96	Y'shtola	1	0	1	13423	Stone IV of the Seventh Dawn	Stoneja	Magic	0
+96	Y'shtola	2	0	1	13424	Aero II of the Seventh Dawn	Aerora	Magic	0
+96	Y'shtola	3	0	1	13425	Cure II of the Seventh Dawn	Cura	Magic	0
+96	Y'shtola	4	0	1	13426	Aetherwell	Aetherwell	Magic	0
+282	Hien	1	37	1	14840	Kyokufu	Kyokufu	Attack	0
+282	Hien	1	37	2	19046	Gofu	Gofu	Attack	0
+282	Hien	1	37	3	19047	Yagetsu	Yagetsu	Attack	0
+282	Hien	2	0	1	14841	Ajisai	Ajisai	Attack	0
+282	Hien	3	0	1	14842	Hissatsu: Gyoten	Hissatsu: Gyoten	Attack	0
+282	Hien	4	0	1	15375	Second Wind	Second Wind	Attack	0
+297	Lamitt	1	0	1	17003	Ronkan Stone II	Ronkan Stonera	Magic	0
+297	Lamitt	2	0	1	17000	Ronkan Cure II	Ronkan Cura	Magic	0
+297	Lamitt	3	0	1	17001	Ronkan Medica	Ronkan Medica	Magic	0
+297	Lamitt	4	0	1	17002	Ronkan Esuna	Ronkan Esuna	Magic	0
+297	Lamitt	5	0	1	17004	Ronkan Renew	Ronkan Renew	Magic	0
+345	Thancred	0	0	1	16437	Shining Blade	Shining Blade	Reaction	0
+345	Thancred	0	0	1	16438	Perfect Deception	Perfect Deception	Reaction	0
+345	Thancred	0	0	1	16439	Leap of Faith	Leap of Faith	Reaction	0
+345	Thancred	0	0	1	17291	Souldeep Invisibility	Souldeep Invisibility	Reaction	0
+345	Thancred	1	25	1	16434	Keen Edge	Keen Edge	Attack	0
+345	Thancred	1	25	2	16418	Brutal Shell	Brutal Shell	Attack	0
+345	Thancred	1	25	3	16435	Solid Barrel	Solid Barrel	Attack	0
+345	Thancred	2	0	1	16804	Rough Divide	Rough Divide	Attack	0
+345	Thancred	3	0	1	17839	Nebula	Nebula	Attack	0
+345	Thancred	4	0	1	16436	Soothing Potion	Soothing Potion	Items	0
+345	Thancred	5	0	1	17901	Smackdown	Smackdown	Attack	0
+346	Nyelbert	1	0	1	16574	Ronkan Fire III	Ronkan Firaga	Magic	0
+346	Nyelbert	2	0	1	16575	Ronkan Blizzard III	Ronkan Blizzaga	Magic	0
+346	Nyelbert	3	0	1	16576	Ronkan Thunder III	Ronkan Thundaga	Magic	0
+346	Nyelbert	4	0	1	16577	Ronkan Flare	Ronkan Flare	Magic	0
+346	Nyelbert	5	0	1	16578	Falling Star	Falling Star	Limit	1
+347	Branden	1	23	1	16788	Fast Blade	Fast Blade	Attack	0
+347	Branden	1	23	2	16269	Rightful Sword	Rightful Sword	Attack	0
+347	Branden	1	23	3	16984	Swashbuckler	Swashbuckler	Attack	0
+347	Branden	2	24	1	16789	Sunshadow	Sunshadow	Attack	0
+347	Branden	2	24	2	16985	Greatest Eclipse	Greatest Eclipse	Attack	0
+347	Branden	3	0	1	15870	Fight or Flight	Fight or Flight	Drive	0
+347	Branden	4	0	1	17236	Chivalrous Spirit	Chivalrous Spirit	Magic	0
+347	Branden	5	0	1	15537	Interject	Interject	Attack	0
+348	Renda-Rae	1	0	1	17123	Heavy Shot	Heavy Shot	Attack	0
+348	Renda-Rae	2	0	1	17122	Acidic Bite	Acidic Bite	Attack	0
+348	Renda-Rae	3	0	1	17124	Radiant Arrow	Radiant Arrow	Attack	0
+348	Renda-Rae	4	0	1	17596	Hunter's Prudence	Hunter's Prudence	Attack	0
+348	Renda-Rae	5	0	1	17125	Dulling Arrow	Dulling Arrow	Attack	0
+367	Estinien Wyrmblood	1	26	1	18772	Doom Spike	Doom Spike	Attack	0
+367	Estinien Wyrmblood	1	26	2	18773	Sonic Thrust	Sonic Thrust	Attack	0
+367	Estinien Wyrmblood	1	26	3	18774	Coerthan Torment	Coerthan Torment	Attack	0
+367	Estinien Wyrmblood	2	0	1	18775	Skydragon Dive	Skydragon Dive	Attack	0
+367	Estinien Wyrmblood	3	0	1	19218	Aqua Vitae	Aqua Vitae	Items	0
+368	Estinien Wyrmblood	1	0	1	18776	Ala Morn	Ala Morn	Attack	0
+368	Estinien Wyrmblood	2	0	1	18777	Drachenlance	Drachenlance	Attack	0
+368	Estinien Wyrmblood	3	0	1	18778	Horrid Roar	Horrid Roar	Attack	0
+368	Estinien Wyrmblood	4	0	1	18780	Stardiver	Stardiver	Limit	0
+368	Estinien Wyrmblood	5	0	1	18781	Dragonshadow Dive	Dragonshadow Dive	Limit	1
+374	G-Warrior	1	0	1	20489	Aether Cannon	Aether Cannon	Attack	0
+374	G-Warrior	2	38	1	20490	Aethersaber	Aethersaber	Attack	0
+374	G-Warrior	2	38	2	20491	Aethercut	Aethercut	Attack	0
+374	G-Warrior	2	38	3	20492	Final Flourish	Final Flourish	Attack	0
+374	G-Warrior	3	0	1	20493	Ultima Buster	Ultima Buster	Attack	0
+374	G-Warrior	4	0	1	20496	Aether Mine	Aether Mine	Attack	0
+374	G-Warrior	5	0	1	20940	Auto Restoration	Auto Restoration	Attack	0
+374	G-Warrior	6	0	1	20494	Pyretic Booster	Pyretic Booster	Drive	0
+374	G-Warrior	7	0	1	20495	Aetherial Aegis	Aetherial Aegis	Attack	0
+413	Alisaie	1	39	1	20529	Verfire	Verfire	Magic	0
+413	Alisaie	1	39	2	20530	Veraero	Veraero	Magic	0
+413	Alisaie	1	39	3	20531	Verstone	Verstone	Magic	0
+413	Alisaie	1	39	4	20532	Verflare	Verflare	Magic	0
+413	Alisaie	2	43	1	24917	Corps-a-corps	Corps-a-corps	Attack	0
+413	Alisaie	2	43	2	24918	Enchanted Riposte	Enchanted Riposte	Attack	0
+413	Alisaie	2	43	3	24919	Enchanted Zwerchhau	Enchanted Zwerchhau	Attack	0
+413	Alisaie	2	43	4	24920	Enchanted Redoublement	Enchanted Redoublement	Attack	0
+413	Alisaie	2	43	5	21496	Displacement	Displacement	Attack	0
+413	Alisaie	2	43	6	21923	Verholy	Verholy	Magic	0
+413	Alisaie	2	43	7	24831	Scorch	Scorch	Magic	0
+413	Alisaie	3	0	1	20533	Crimson Savior	Crimson Savior	Attack	0
+413	Alisaie	4	0	1	21494	Fleche	Fleche	Limit	0
+413	Alisaie	5	0	1	21495	Contre Sixte	Contre Sixte	Limit	0
+413	Alisaie	6	0	1	21497	Vercure	Vercure	Magic	0
+414	Urianger	1	0	1	21498	Malefic III	Malefiga	Magic	0
+414	Urianger	2	41	1	21499	Destiny Drawn	Destiny Drawn	Magic	0
+414	Urianger	2	41	2	21607	Lord of Crowns	Lord of Crowns	Limit	0
+414	Urianger	3	42	1	24066	Destiny's Sleeve	Destiny's Sleeve	Magic	0
+414	Urianger	3	42	2	21610	the Scroll	the Scroll	Magic	0
+414	Urianger	4	0	1	21608	Benefic	Benefic	Magic	0
+414	Urianger	5	0	1	21609	Aspected Helios	Aspected Helios	Magic	0
+414	Urianger	6	0	1	21611	Fixed Sign	Fixed Sign	Magic	0
+415	G'raha Tia	1	40	1	21612	Fire IV	Firaja	Magic	0
+415	G'raha Tia	1	40	2	22502	Fire IV	Firaja	Magic	0
+415	G'raha Tia	1	40	3	22817	Fire IV	Firaja	Magic	0
+415	G'raha Tia	1	40	4	21613	Foul	Foul	Limit	0
+415	G'raha Tia	2	0	1	21852	Allagan Blizzard IV	Allagan Blizzaja	Magic	0
+415	G'raha Tia	3	0	1	21884	Thunder IV	Thundaja	Magic	0
+415	G'raha Tia	4	0	1	21886	Cure II	Cura	Magic	0
+415	G'raha Tia	5	0	1	21888	Medica II	Medica II	Magic	0
+415	G'raha Tia	6	0	1	21921	Break	Break	Magic	0
+434	unknown imperial	1	44	1	26249	Fast Blade	Fast Blade	Attack	0
+434	unknown imperial	1	44	2	26250	Riot Blade	Riot Blade	Attack	0
+434	unknown imperial	1	44	3	26251	Rage of Halone	Rage of Halone	Attack	0
+434	unknown imperial	2	0	1	26252	Fight or Flight	Fight or Flight	Drive	0
+434	unknown imperial	3	0	1	26253	Rampart	Rampart	Attack	0
+435	unknown imperial	1	44	1	26249	Fast Blade	Fast Blade	Attack	0
+435	unknown imperial	1	44	2	26250	Riot Blade	Riot Blade	Attack	0
+435	unknown imperial	1	44	3	26251	Rage of Halone	Rage of Halone	Attack	0
+435	unknown imperial	2	0	1	26252	Fight or Flight	Fight or Flight	Drive	0
+435	unknown imperial	3	0	1	26253	Rampart	Rampart	Attack	0
+447	Alphinaud	1	0	1	26224	Diagnosis	Diagnosis	Magic	0
+447	Alphinaud	2	0	1	27043	Prognosis	Prognosis	Magic	0
+447	Alphinaud	3	0	1	27042	Leveilleur Diagnosis	Leveilleur Diagnosis	Magic	0
+447	Alphinaud	4	0	1	27044	Leveilleur Druochole	Leveilleur Druochole	Magic	0
+447	Alphinaud	5	0	1	27045	Dosis III	Dosiga	Magic	0
+447	Alphinaud	6	0	1	28439	Leveilleur Dosis III	Leveilleur Dosiga	Magic	0
+447	Alphinaud	7	0	1	27047	Leveilleur Toxikon	Leveilleur Toxikon	Magic	0
+448	Alisaie	1	45	1	27048	Verfire	Verfire	Magic	0
+448	Alisaie	1	45	2	27049	Veraero	Veraero	Magic	0
+448	Alisaie	1	45	3	27050	Verstone	Verstone	Magic	0
+448	Alisaie	1	45	4	27051	Verthunder	Verthunder	Magic	0
+448	Alisaie	1	45	5	27052	Verflare	Verflare	Magic	0
+448	Alisaie	2	46	1	27054	Corps-a-corps	Corps-a-corps	Attack	0
+448	Alisaie	2	46	2	27055	Enchanted Riposte	Enchanted Riposte	Attack	0
+448	Alisaie	2	46	3	27056	Enchanted Zwerchhau	Enchanted Zwerchhau	Attack	0
+448	Alisaie	2	46	4	27057	Enchanted Redoublement	Enchanted Redoublement	Attack	0
+448	Alisaie	2	46	5	27058	Engagement	Engagement	Attack	0
+448	Alisaie	2	46	6	27059	Verholy	Verholy	Magic	0
+448	Alisaie	2	46	7	24898	Scorch	Scorch	Magic	0
+448	Alisaie	3	0	1	27053	Crimson Savior	Crimson Savior	Attack	0
+448	Alisaie	4	0	1	27060	Contre Sixte	Contre Sixte	Limit	0
+448	Alisaie	5	0	1	27061	Vercure	Vercure	Magic	0
+448	Alisaie	6	0	1	26225	Embolden	Embolden	Drive	0
+448	Alisaie	7	0	1	27062	Vermilion Pledge	Vermilion Pledge	Limit	1
+449	Thancred	1	47	1	27427	Keen Edge	Keen Edge	Attack	0
+449	Thancred	1	47	2	27428	Brutal Shell	Brutal Shell	Attack	0
+449	Thancred	1	47	3	27429	Solid Barrel	Solid Barrel	Attack	0
+449	Thancred	2	0	1	27430	Nebula	Nebula	Attack	0
+449	Thancred	3	0	1	27432	Swift Deception	Swift Deception	Drive	0
+449	Thancred	4	0	1	27433	Silent Takedown	Silent Takedown	Attack	0
+449	Thancred	5	0	1	27434	Bewilderment Bomb	Bewilderment Bomb	Attack	0
+494	Godbert	1	60	1	31393	Gentlemanly Smash	Gentlemanly Smash	Attack	0
+494	Godbert	1	60	2	31394	Gentlemanly Thrust	Gentlemanly Thrust	Attack	0
+494	Godbert	1	60	3	31395	Rage of the Gentleman	Rage of the Gentleman	Attack	0
+494	Godbert	2	0	1	31397	Manderville Dropkick	Manderville Dropkick	Attack	0
+494	Godbert	3	0	1	31396	Manderdouble Lariat	Manderdouble Lariat	Attack	0
+494	Godbert	4	0	1	31398	Manderville Sprint	Manderville Sprint	Attack	0
+494	Godbert	5	0	1	31399	Limit Break	Limit Break	Limit	1
+495	Zero	1	61	1	31786	Slice	Slice	Attack	0
+495	Zero	1	61	2	31787	Waxing Slice	Waxing Slice	Attack	0
+495	Zero	1	61	3	31788	Infernal Slice	Infernal Slice	Attack	0
+495	Zero	2	62	1	31789	Spinning Scythe	Spinning Scythe	Attack	0
+495	Zero	2	62	2	31790	Nightmare Scythe	Nightmare Scythe	Attack	0
+495	Zero	3	0	1	33013	Bloodbath	Bloodbath	Attack	0
+495	Zero	4	0	1	31785	Engravement	Engravement	Attack	0
+495	Zero	5	0	1	31794	Communio	Communio	Limit	0
+525	Wuk Lamat	1	63	1	37120	Claw of the Br'aax	Claw of the Br'aax	Attack	0
+525	Wuk Lamat	1	63	2	37121	Fangs of the Br'aax	Fangs of the Br'aax	Attack	0
+525	Wuk Lamat	1	63	3	37122	Tail of the Br'aax	Tail of the Br'aax	Attack	0
+525	Wuk Lamat	2	64	1	37127	Trials of Tural	Trials of Tural	Attack	0
+525	Wuk Lamat	2	64	2	37128	Turali Fervor	Turali Fervor	Attack	0
+525	Wuk Lamat	2	64	3	37126	Turali Judgment	Turali Judgment	Attack	0
+525	Wuk Lamat	3	0	1	37124	Luwatena Pulse	Luwatena Pulse	Attack	0
+525	Wuk Lamat	4	0	1	37125	Beak of the Luwatena	Beak of the Luwatena	Attack	0
+525	Wuk Lamat	5	0	1	37123	Run of the Rroneek	Run of the Rroneek	Attack	0
+525	Wuk Lamat	6	0	1	37129	Dawnlit Conviction	Dawnlit Conviction	Limit	1
+543	Krile	1	67	1	46756	Fire in Red	Fire in Red	Magic	0
+543	Krile	1	67	2	46757	Aero in Green	Aero in Green	Magic	0
+543	Krile	1	67	3	46758	Water in Blue	Water in Blue	Magic	0
+543	Krile	2	68	1	46759	Fire II in Red	Fira in Red	Magic	0
+543	Krile	2	68	2	46760	Aero II in Green	Aerora in Green	Magic	0
+543	Krile	2	68	3	46761	Water II in Blue	Watera in Blue	Magic	0
+543	Krile	3	0	1	46763	Butterfly Motif	Butterfly Motif	Magic	0
+543	Krile	4	0	1	46762	Aqua Vitae	Aqua Vitae	Items	0

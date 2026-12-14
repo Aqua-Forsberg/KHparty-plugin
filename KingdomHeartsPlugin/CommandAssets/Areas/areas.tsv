@@ -1,0 +1,1053 @@
+scope	id	theme	location	reason
+default	0	zz0	Unmapped location	Neutral default KH2 command plate
+duty	1	nm0	the Thousand Maws of Toto-Rak	Haunted spaces and crypts
+duty	2	nm0	the Tam-Tara Deepcroft	Haunted spaces and crypts
+duty	3	dc1	Copperbell Mines	Dark ore shafts, mine lifts and timber supports
+duty	4	ca0	Sastasha	Sea lanes, coastal towns and privateers
+duty	5	dc1	the Aurum Vale	Twisted bronze and aged stone
+duty	6	bb0	Haukke Manor	Gothic arches and dark manor ornament
+duty	7	he0	Halatali	Arenas, athletic trials and sacred competition
+duty	8	po0	Brayflox's Longstop	Raincatcher Gully jungle and woodland paths
+duty	9	al0	the Sunken Temple of Qarn	Desert roads, bazaars and gilded sandstone
+duty	10	hb0	the Wanderer's Palace	Gears, industrial structures and ruined towers
+duty	11	bb0	the Stone Vigil	Gothic arches and dark manor ornament
+duty	12	al0	Cutter's Cry	Sand-filled caverns beneath the Thanalan desert
+duty	13	bb0	Dzemael Darkhold	Gothic arches and dark manor ornament
+duty	14	bb0	Amdapor Keep	Gothic arches and dark manor ornament
+duty	15	tr0	Castrum Meridianum	Allagan, imperial and electrope machinery
+duty	16	tr0	the Praetorium	Allagan, imperial and electrope machinery
+duty	17	ca0	Pharos Sirius	Sea lanes, coastal towns and privateers
+duty	18	dc1	Copperbell Mines (Hard)	Dark ore shafts, mine lifts and timber supports
+duty	19	bb0	Haukke Manor (Hard)	Gothic arches and dark manor ornament
+duty	20	po0	Brayflox's Longstop (Hard)	Raincatcher Gully jungle and woodland paths
+duty	21	he0	Halatali (Hard)	Arenas, athletic trials and sacred competition
+duty	22	bb0	the Lost City of Amdapor	Gothic arches and dark manor ornament
+duty	23	ca0	Hullbreaker Isle	Sea lanes, coastal towns and privateers
+duty	24	nm0	the Tam-Tara Deepcroft (Hard)	Haunted spaces and crypts
+duty	25	bb0	the Stone Vigil (Hard)	Gothic arches and dark manor ornament
+duty	26	al0	the Sunken Temple of Qarn (Hard)	Desert roads, bazaars and gilded sandstone
+duty	27	hb1	Snowcloak	Pale classical architecture, frost and crystal
+duty	28	ca0	Sastasha (Hard)	Sea lanes, coastal towns and privateers
+duty	29	bb0	Amdapor Keep (Hard)	Gothic arches and dark manor ornament
+duty	30	hb0	the Wanderer's Palace (Hard)	Gears, industrial structures and ruined towers
+duty	31	tt2	the Great Gubal Library	Arcane books and magic
+duty	32	hb0	the Keeper of the Lake	Rusted decks and twisted metal of the crashed Agrius
+duty	33	hb1	Neverreap	Pale classical architecture, frost and crystal
+duty	34	bb0	the Vault	Gothic arches and dark manor ornament
+duty	35	tr0	the Fractal Continuum	Allagan, imperial and electrope machinery
+duty	36	bb0	the Dusk Vigil	Gothic arches and dark manor ornament
+duty	37	hb1	Sohm Al	Crystal veins and the high mountain summit
+duty	38	tr0	the Aetherochemical Research Facility	Allagan, imperial and electrope machinery
+duty	39	hb2	the Aery	Storm-dark cliffs and the broken spires of a dragon lair
+duty	40	ca0	Pharos Sirius (Hard)	Sea lanes, coastal towns and privateers
+duty	41	po0	Saint Mocianne's Arboretum	Woodland, enchanted gardens and storybook nature
+duty	42	lk0	Basic Training: Enemy Parties	Open grass and sunlit rock ledges in Middle La Noscea
+duty	43	nm0	Under the Armor	Shadowy stone shelter at the edge of the Tam-Tara burial grounds
+duty	44	po0	Basic Training: Enemy Strongholds	Green cave pools, tall reeds and mushroom caps
+duty	45	al0	Hero on the Half Shell	Desert roads, bazaars and gilded sandstone
+duty	46	po0	Pulling Poison Posies	Woodland, enchanted gardens and storybook nature
+duty	47	po0	Stinging Back	Woodland, enchanted gardens and storybook nature
+duty	48	po0	All's Well that Ends in the Well	Woodland, enchanted gardens and storybook nature
+duty	49	po0	Flicking Sticks and Taking Names	Woodland, enchanted gardens and storybook nature
+duty	50	lm0	More than a Feeler	The waterfall, bright pool and flowering banks of Fool Falls
+duty	51	he1	Annoy the Void	Blue fire lights the dark rock of an enclosed mine shaft
+duty	52	hb1	Shadow and Claw	The pale, snowy cliffs east of Dragonhead
+duty	53	hb1	Long Live the Queen	A narrow snowfield between the rock walls of the Nail
+duty	54	eh0	Ward Up	Black and violet crystal spires at the Singing Shards
+duty	56	he1	the Bowl of Embers	Volcanic stone, subterranean arenas and netherworlds
+duty	57	he1	the Navel	Volcanic stone, subterranean arenas and netherworlds
+duty	58	hb1	the Howling Eye	Pale classical architecture, frost and crystal
+duty	59	he1	the Bowl of Embers (Hard)	Volcanic stone, subterranean arenas and netherworlds
+duty	60	he1	the Navel (Hard)	Volcanic stone, subterranean arenas and netherworlds
+duty	61	hb1	the Howling Eye (Hard)	Pale classical architecture, frost and crystal
+duty	63	he1	the Bowl of Embers (Extreme)	Volcanic stone, subterranean arenas and netherworlds
+duty	64	he1	the Navel (Extreme)	Volcanic stone, subterranean arenas and netherworlds
+duty	65	hb1	the Howling Eye (Extreme)	Pale classical architecture, frost and crystal
+duty	66	po0	Thornmarch (Hard)	Woodland, enchanted gardens and storybook nature
+duty	67	po0	Thornmarch (Extreme)	Woodland, enchanted gardens and storybook nature
+duty	68	tr0	the Minstrel's Ballad: Ultima's Bane	Allagan, imperial and electrope machinery
+duty	70	mu0	Special Event I	Far Eastern architectural details
+duty	71	tt2	Special Event II	Starry entertainments and enchanted toys
+duty	72	ca0	the Whorleater (Hard)	Sea lanes, coastal towns and privateers
+duty	73	ca0	the Whorleater (Extreme)	Sea lanes, coastal towns and privateers
+duty	74	hb1	A Relic Reborn: the Chimera	Pale classical architecture, frost and crystal
+duty	75	he0	A Relic Reborn: the Hydra	Arenas, athletic trials and sacred competition
+duty	77	po0	the Striking Tree (Hard)	Wooded clearing and shallow pool in the Black Shroud
+duty	78	po0	the Striking Tree (Extreme)	Wooded clearing and shallow pool in the Black Shroud
+duty	79	hb1	the Akh Afah Amphitheatre (Hard)	Pale classical architecture, frost and crystal
+duty	80	hb1	the Akh Afah Amphitheatre (Extreme)	Pale classical architecture, frost and crystal
+duty	81	he0	the Dragon's Neck	Arenas, athletic trials and sacred competition
+duty	82	po0	Urth's Fount	Woodland, enchanted gardens and storybook nature
+duty	84	eh0	the Chrysalis	Abstract worlds, silver-black chains and lost cities
+duty	85	bb0	Battle in the Big Keep	Gothic arches and dark manor ornament
+duty	86	he1	Thok ast Thok (Hard)	A fiery underground arena inside the hive
+duty	87	he1	Thok ast Thok (Extreme)	A fiery underground arena inside the hive
+duty	88	hb1	the Limitless Blue (Hard)	A floating island above the pale Sea of Clouds
+duty	89	hb1	the Limitless Blue (Extreme)	A floating island above the pale Sea of Clouds
+duty	90	tr0	the Singularity Reactor	Allagan, imperial and electrope machinery
+duty	91	tr0	the Minstrel's Ballad: Thordan's Reign	Allagan, imperial and electrope machinery
+duty	92	tr0	the Labyrinth of the Ancients	Allagan, imperial and electrope machinery
+duty	93	tr0	the Binding Coil of Bahamut - Turn 1	Allagan, imperial and electrope machinery
+duty	94	tr0	the Binding Coil of Bahamut - Turn 2	Allagan, imperial and electrope machinery
+duty	95	tr0	the Binding Coil of Bahamut - Turn 3	Allagan, imperial and electrope machinery
+duty	96	tr0	the Binding Coil of Bahamut - Turn 4	Allagan, imperial and electrope machinery
+duty	97	tr0	the Binding Coil of Bahamut - Turn 5	Allagan, imperial and electrope machinery
+duty	98	lk0	the Second Coil of Bahamut - Turn 1	Rocky paths and boulders suspended above the mountains
+duty	99	tr0	the Second Coil of Bahamut - Turn 2	Allagan, imperial and electrope machinery
+duty	100	tr0	the Second Coil of Bahamut - Turn 3	Allagan, imperial and electrope machinery
+duty	101	eh0	the Second Coil of Bahamut - Turn 4	Fractured islands under a crimson moon
+duty	102	hb1	Syrcus Tower	Crystal spires
+duty	103	lk0	the Second Coil of Bahamut (Savage) - Turn 1	Rocky paths and boulders suspended above the mountains
+duty	104	tr0	the Second Coil of Bahamut (Savage) - Turn 2	Allagan, imperial and electrope machinery
+duty	105	tr0	the Second Coil of Bahamut (Savage) - Turn 3	Allagan, imperial and electrope machinery
+duty	106	eh0	the Second Coil of Bahamut (Savage) - Turn 4	Fractured islands under a crimson moon
+duty	107	tr0	the Final Coil of Bahamut - Turn 1	Allagan, imperial and electrope machinery
+duty	108	tr0	the Final Coil of Bahamut - Turn 2	Allagan, imperial and electrope machinery
+duty	109	tt3	the Final Coil of Bahamut - Turn 3	Instrument panels and computer control rooms
+duty	110	he1	the Final Coil of Bahamut - Turn 4	Volcanic stone, subterranean arenas and netherworlds
+duty	111	hb2	the World of Darkness	Gothic ruins, shadow and void stone
+duty	112	hb0	Alexander - The Fist of the Father	Gears, industrial structures and ruined towers
+duty	113	hb0	Alexander - The Cuff of the Father	Gears, industrial structures and ruined towers
+duty	114	hb0	Alexander - The Arm of the Father	Gears, industrial structures and ruined towers
+duty	115	hb0	Alexander - The Burden of the Father	Gears, industrial structures and ruined towers
+duty	116	hb0	Alexander - The Fist of the Father (Savage)	Gears, industrial structures and ruined towers
+duty	117	hb0	Alexander - The Cuff of the Father (Savage)	Gears, industrial structures and ruined towers
+duty	118	hb0	Alexander - The Arm of the Father (Savage)	Gears, industrial structures and ruined towers
+duty	119	hb0	Alexander - The Burden of the Father (Savage)	Gears, industrial structures and ruined towers
+duty	120	hb2	the Void Ark	Gothic ruins, shadow and void stone
+duty	130	ca0	Seal Rock (Seize)	Rocky island, open sea and a coastal watchtower
+duty	131	hb1	the Diadem (Easy)	Floating stone islands and crystal spires above the clouds
+duty	132	hb1	the Diadem	Floating stone islands and crystal spires above the clouds
+duty	133	hb1	the Diadem (Hard)	Floating stone islands and crystal spires above the clouds
+duty	134	tr0	Containment Bay S1T7	Allagan, imperial and electrope machinery
+duty	135	tr0	Containment Bay S1T7 (Extreme)	Allagan, imperial and electrope machinery
+duty	136	hb0	Alexander - The Fist of the Son	Gears, industrial structures and ruined towers
+duty	137	hb0	Alexander - The Cuff of the Son	Gears, industrial structures and ruined towers
+duty	138	hb0	Alexander - The Arm of the Son	Gears, industrial structures and ruined towers
+duty	139	hb0	Alexander - The Burden of the Son	Gears, industrial structures and ruined towers
+duty	140	bb0	the Lost City of Amdapor (Hard)	Gothic arches and dark manor ornament
+duty	141	tt2	the Antitower	Starry entertainments and enchanted toys
+duty	147	hb0	Alexander - The Fist of the Son (Savage)	Gears, industrial structures and ruined towers
+duty	148	hb0	Alexander - The Cuff of the Son (Savage)	Gears, industrial structures and ruined towers
+duty	149	hb0	Alexander - The Arm of the Son (Savage)	Gears, industrial structures and ruined towers
+duty	150	hb0	Alexander - The Burden of the Son (Savage)	Gears, industrial structures and ruined towers
+duty	151	he0	Avoid Area of Effect Attacks	Arenas, athletic trials and sacred competition
+duty	152	he0	Execute a Combo to Increase Enmity	Arenas, athletic trials and sacred competition
+duty	153	he0	Execute a Combo in Battle	Arenas, athletic trials and sacred competition
+duty	154	he0	Accrue Enmity from Multiple Targets	Arenas, athletic trials and sacred competition
+duty	155	he0	Engage Multiple Targets	Arenas, athletic trials and sacred competition
+duty	156	he0	Execute a Ranged Attack to Increase Enmity	Arenas, athletic trials and sacred competition
+duty	157	he0	Engage Enemy Reinforcements	Arenas, athletic trials and sacred competition
+duty	158	he0	Assist Allies in Defeating a Target	Arenas, athletic trials and sacred competition
+duty	159	he0	Defeat an Occupied Target	Arenas, athletic trials and sacred competition
+duty	160	he0	Avoid Engaged Targets	Arenas, athletic trials and sacred competition
+duty	161	he0	Engage Enemy Reinforcements	Arenas, athletic trials and sacred competition
+duty	162	he0	Interact with the Battlefield	Arenas, athletic trials and sacred competition
+duty	163	he0	Heal an Ally	Arenas, athletic trials and sacred competition
+duty	164	he0	Heal Multiple Allies	Arenas, athletic trials and sacred competition
+duty	165	he0	Avoid Engaged Targets	Arenas, athletic trials and sacred competition
+duty	166	ca0	Final Exercise	Sea lanes, coastal towns and privateers
+duty	167	lk0	a Spectacle for the Ages	Open ground ringed by rocky hills in the Coerthas highlands
+duty	168	hb2	the Weeping City of Mhach	Gothic ruins, shadow and void stone
+duty	171	hb1	Sohr Khai	Pale classical architecture, frost and crystal
+duty	172	ca0	Hullbreaker Isle (Hard)	Sea lanes, coastal towns and privateers
+duty	173	tr0	a Bloody Reunion	Allagan, imperial and electrope machinery
+duty	174	hb2	the Palace of the Dead (Floors 1-10)	Gothic ruins, shadow and void stone
+duty	175	he1	the Palace of the Dead (Floors 11-20)	Dark caverns lit by clusters of coloured crystals
+duty	176	he1	the Palace of the Dead (Floors 21-30)	Dark caverns lit by clusters of coloured crystals
+duty	177	hb2	the Palace of the Dead (Floors 31-40)	Gothic ruins, shadow and void stone
+duty	178	hb2	the Palace of the Dead (Floors 41-50)	Gothic ruins, shadow and void stone
+duty	179	lm0	the Aquapolis	Submerged ruins, ocean and glittering waters
+duty	180	hb1	the Fields of Glory (Shatter)	Snowfields, icy ledges and frost-covered stone ruins
+duty	181	nm0	the Haunted Manor	Haunted spaces and crypts
+duty	182	lk0	Xelphatol	Open plains, geometric carved motifs and rugged trails
+duty	183	tr0	Containment Bay P1T6	Allagan, imperial and electrope machinery
+duty	184	tr0	Containment Bay P1T6 (Extreme)	Allagan, imperial and electrope machinery
+duty	186	hb0	Alexander - The Eyes of the Creator	Gears, industrial structures and ruined towers
+duty	187	hb0	Alexander - The Breath of the Creator	Gears, industrial structures and ruined towers
+duty	188	hb0	Alexander - The Heart of the Creator	Gears, industrial structures and ruined towers
+duty	189	hb0	Alexander - The Soul of the Creator	Gears, industrial structures and ruined towers
+duty	190	hb0	Alexander - The Eyes of the Creator (Savage)	Gears, industrial structures and ruined towers
+duty	191	hb0	Alexander - The Breath of the Creator (Savage)	Gears, industrial structures and ruined towers
+duty	192	hb0	Alexander - The Heart of the Creator (Savage)	Gears, industrial structures and ruined towers
+duty	193	hb0	Alexander - The Soul of the Creator (Savage)	Gears, industrial structures and ruined towers
+duty	194	he1	One Life for One World	Volcanic stone, subterranean arenas and netherworlds
+duty	195	tt2	The Triple Triad Battlehall	Starry entertainments and enchanted toys
+duty	196	tt2	the Great Gubal Library (Hard)	Arcane books and magic
+duty	197	tt2	LoVM: Player Battle (RP)	Starry entertainments and enchanted toys
+duty	198	tt2	LoVM: Tournament	Starry entertainments and enchanted toys
+duty	199	tt2	LoVM: Player Battle (Non-RP)	Starry entertainments and enchanted toys
+duty	202	hb1	the Diadem Hunting Grounds (Easy)	Floating stone islands and crystal spires above the clouds
+duty	203	hb1	the Diadem Hunting Grounds	Floating stone islands and crystal spires above the clouds
+duty	204	hb2	the Palace of the Dead (Floors 51-60)	Gothic ruins, shadow and void stone
+duty	205	hb2	the Palace of the Dead (Floors 61-70)	Gothic ruins, shadow and void stone
+duty	206	hb2	the Palace of the Dead (Floors 71-80)	Gothic ruins, shadow and void stone
+duty	207	he1	the Palace of the Dead (Floors 81-90)	Rough rock and lava-lit passages deep underground
+duty	208	he1	the Palace of the Dead (Floors 91-100)	Rough rock and lava-lit passages deep underground
+duty	209	he1	the Palace of the Dead (Floors 101-110)	Rough rock and lava-lit passages deep underground
+duty	210	dc1	the Palace of the Dead (Floors 111-120)	Golden-lit caverns with rough, weathered stone walls
+duty	211	dc1	the Palace of the Dead (Floors 121-130)	Golden-lit caverns with rough, weathered stone walls
+duty	212	hb1	the Palace of the Dead (Floors 131-140)	White crystals and luminous stone suspended above the abyss
+duty	213	hb1	the Palace of the Dead (Floors 141-150)	White crystals and luminous stone suspended above the abyss
+duty	214	hb1	the Palace of the Dead (Floors 151-160)	White crystals and luminous stone suspended above the abyss
+duty	215	hb1	the Palace of the Dead (Floors 161-170)	White crystals and luminous stone suspended above the abyss
+duty	216	hb1	the Palace of the Dead (Floors 171-180)	White crystals and luminous stone suspended above the abyss
+duty	217	hb1	the Palace of the Dead (Floors 181-190)	White crystals and luminous stone suspended above the abyss
+duty	218	hb1	the Palace of the Dead (Floors 191-200)	White crystals and luminous stone suspended above the abyss
+duty	219	tr0	Baelsar's Wall	Allagan, imperial and electrope machinery
+duty	220	hb2	Dun Scaith	Gothic ruins, shadow and void stone
+duty	221	he1	Sohm Al (Hard)	Dark volcanic passages descending to a molten core
+duty	223	tr0	Containment Bay Z1T9	Allagan, imperial and electrope machinery
+duty	224	tr0	Containment Bay Z1T9 (Extreme)	Allagan, imperial and electrope machinery
+duty	234	hb1	the Diadem - Trials of the Matron	Floating stone islands and crystal spires above the clouds
+duty	235	lm0	Shisui of the Violet Tides	Submerged ruins, ocean and glittering waters
+duty	236	he0	the Temple of the Fist	Arenas, athletic trials and sacred competition
+duty	237	mu0	It's Probably a Trap	Far Eastern architectural details
+duty	238	ca0	the Sirensong Sea	Sea lanes, coastal towns and privateers
+duty	239	hb1	the Royal Menagerie	Floating tiles and a stormy sky above Ala Mhigo
+duty	240	lk0	Bardam's Mettle	Open plains, geometric carved motifs and rugged trails
+duty	241	mu0	Doma Castle	Far Eastern architectural details
+duty	242	tr0	Castrum Abania	Allagan, imperial and electrope machinery
+duty	243	mu0	the Pool of Tribute	Far Eastern architectural details
+duty	244	mu0	the Pool of Tribute (Extreme)	Far Eastern architectural details
+duty	245	hb2	With Heart and Steel	Gothic ruins, shadow and void stone
+duty	246	lk0	Naadam	Open plains, geometric carved motifs and rugged trails
+duty	247	al0	Ala Mhigo	Warm palace city and sandstone arches
+duty	248	ca0	Blood on the Deck	Sea lanes, coastal towns and privateers
+duty	249	bb0	The Face of True Evil	Ishgardian stone and rose accents
+duty	250	mu0	Matsuba Mayhem	Far Eastern architectural details
+duty	251	lm0	The Battle on Bekko	Submerged ruins, ocean and glittering waters
+duty	252	bb0	Deltascape V1.0	A castle courtyard framed by greenery and stone walls
+duty	253	dc1	Deltascape V2.0	A torchlit dungeon with circular stonework and bronze trim
+duty	254	dc0	Deltascape V3.0	A royal audience chamber with tall windows and chandeliers
+duty	255	hb2	Deltascape V4.0	Gothic spires and a dark rift above the castle parapet
+duty	256	bb0	Deltascape V1.0 (Savage)	A castle courtyard framed by greenery and stone walls
+duty	257	dc1	Deltascape V2.0 (Savage)	A torchlit dungeon with circular stonework and bronze trim
+duty	258	dc0	Deltascape V3.0 (Savage)	A royal audience chamber with tall windows and chandeliers
+duty	259	hb2	Deltascape V4.0 (Savage)	Gothic spires and a dark rift above the castle parapet
+duty	260	he0	Curious Gorge Meets His Match	Arenas, athletic trials and sacred competition
+duty	261	he0	In Thal's Name	The sand and stone of the Ul'dah Coliseum
+duty	262	mu0	Kugane Castle	Far Eastern architectural details
+duty	263	dc0	Emanation	Blue and gold mosaic floor and elaborate gilded trim
+duty	264	dc0	Emanation (Extreme)	Blue and gold mosaic floor and elaborate gilded trim
+duty	265	bb0	Our Unsung Heroes	Gothic arches and dark manor ornament
+duty	266	lk0	The Heart of the Problem	Open plains, geometric carved motifs and rugged trails
+duty	267	lk0	Dark as the Night Sky	Open plains, geometric carved motifs and rugged trails
+duty	268	lm0	the Lost Canals of Uznair	Submerged ruins, ocean and glittering waters
+duty	269	tt3	The Resonant	The Resonatorium's imperial laboratory inside the Ala Mhigan Quarter
+duty	270	he0	Raising the Sword	The tiered stands and stone arena of the Ul'dah Coliseum
+duty	271	hb0	The Orphans and the Broken Blade	Ruined towers and airship machinery
+duty	272	lk0	Our Compromise	Open plains, geometric carved motifs and rugged trails
+duty	273	lk0	Dragon Sound	Open plains, geometric carved motifs and rugged trails
+duty	274	lk0	When Clans Collide	Open plains, geometric carved motifs and rugged trails
+duty	275	tt3	Interdimensional Rift	Instrument panels and computer control rooms
+duty	276	lm0	the Hidden Canals of Uznair	Submerged ruins, ocean and glittering waters
+duty	277	hb0	Astragalos	Gears, industrial structures and ruined towers
+duty	278	hb1	the Minstrel's Ballad: Shinryu's Domain	Luminous blue tiles suspended in the sky
+duty	279	lm0	the Drowned City of Skalla	Flooded ruins
+duty	280	he1	the Unending Coil of Bahamut (Ultimate)	Dark cavern walls and jagged, lava-lit stone
+duty	281	al0	the Royal City of Rabanastre	Desert citadel
+duty	282	dc0	Return of the Bull	The Hall of the Griffin inside Ala Mhigo's royal palace
+duty	283	po0	the Forbidden Land, Eureka Anemos	Woodland, enchanted gardens and storybook nature
+duty	284	he1	Hells' Lid	Volcanic stone
+duty	285	tr0	the Fractal Continuum (Hard)	Allagan, imperial and electrope machinery
+duty	286	nm0	Sigmascape V1.0	A ghost train running through a moonlit forest
+duty	287	bb0	Sigmascape V2.0	Framed paintings and red carpets in a haunted mansion gallery
+duty	288	hb0	Sigmascape V3.0	Industrial towers and machinery against a fiery sky
+duty	289	eh0	Sigmascape V4.0	A lone silver platform suspended in a stormy void
+duty	290	mu0	the Jade Stoa	Far Eastern architectural details
+duty	291	mu0	the Jade Stoa (Extreme)	Far Eastern architectural details
+duty	292	nm0	Sigmascape V1.0 (Savage)	A ghost train running through a moonlit forest
+duty	293	bb0	Sigmascape V2.0 (Savage)	Framed paintings and red carpets in a haunted mansion gallery
+duty	294	hb0	Sigmascape V3.0 (Savage)	Industrial towers and machinery against a fiery sky
+duty	295	eh0	Sigmascape V4.0 (Savage)	A lone silver platform suspended in a stormy void
+duty	473	dc0	the Valentione's Ceremony	Rich courtly decoration and bright palace halls
+duty	474	lk0	the Great Hunt	Open hunting grounds on the Azim Steppe
+duty	475	lk0	the Great Hunt (Extreme)	Open hunting grounds on the Azim Steppe
+duty	536	mu0	the Swallow's Compass	Far Eastern architectural details
+duty	537	mu0	Castrum Fluminis	Far Eastern architectural details
+duty	538	mu0	the Minstrel's Ballad: Tsukuyomi's Pain	Far Eastern architectural details
+duty	539	eh0	the Weapon's Refrain (Ultimate)	A shifting blue vortex above a suspended platform
+duty	550	hb0	the Ridorana Lighthouse	Giant gears, a stepped lighthouse and the Clockwork City of Goug
+duty	581	hb1	the Forbidden Land, Eureka Pagos	Pale classical architecture, frost and crystal
+duty	582	al0	Emissary of the Dawn	The white sands and bare desert ridges of the Burn
+duty	583	al0	the Calamity Retold	Desert roads, bazaars and gilded sandstone
+duty	584	po0	Saint Mocianne's Arboretum (Hard)	Woodland, enchanted gardens and storybook nature
+duty	585	al0	the Burn	Pale dunes and barren desert stretches in western Othard
+duty	586	lm0	the Shifting Altars of Uznair	Submerged ruins, ocean and glittering waters
+duty	587	hb1	Alphascape V1.0	A pale stone shrine with ornate arches above the abyss
+duty	588	he1	Alphascape V2.0	Jagged black ridges above a luminous green expanse
+duty	589	tr0	Alphascape V3.0	Cyan light traces the edges of a dark geometric platform
+duty	590	eh0	Alphascape V4.0	A circular platform adrift among galaxies and stars
+duty	591	hb1	Alphascape V1.0 (Savage)	A pale stone shrine with ornate arches above the abyss
+duty	592	he1	Alphascape V2.0 (Savage)	Jagged black ridges above a luminous green expanse
+duty	593	tr0	Alphascape V3.0 (Savage)	Cyan light traces the edges of a dark geometric platform
+duty	594	eh0	Alphascape V4.0 (Savage)	A circular platform adrift among galaxies and stars
+duty	595	mu0	Kugane Ohashi	Far Eastern architectural details
+duty	596	mu0	Hells' Kier	Far Eastern architectural details
+duty	597	mu0	Hells' Kier (Extreme)	Far Eastern architectural details
+duty	598	he1	the Forbidden Land, Eureka Pyros	Volcanic crags and glowing lava pools
+duty	599	hb0	Hidden Gorge	Gears, industrial structures and ruined towers
+duty	600	al0	Leap of Faith	Sandstone statues and cliffside ruins in a sunlit desert
+duty	609	lk0	The Will of the Moon	Open plains, geometric carved motifs and rugged trails
+duty	610	he0	All's Well That Starts Well	Tiered spectator stands surrounding the sandy floor of the Coliseum
+duty	611	hb0	the Ghimlyt Dark	Dark trenches, metal barricades and battlefield wreckage
+duty	636	bb0	the Orbonne Monastery	Gothic arches and dark manor ornament
+duty	637	mu0	the Wreath of Snakes	Far Eastern architectural details
+duty	638	mu0	the Wreath of Snakes (Extreme)	Far Eastern architectural details
+duty	639	lm0	the Forbidden Land, Eureka Hydatos	Submerged ruins, ocean and glittering waters
+duty	646	hb1	Messenger of the Winds	Pale classical architecture, frost and crystal
+duty	648	hb0	a Requiem for Heroes	The trenches and industrial wreckage of the Ghimlyt Dark
+duty	649	tt2	Dohn Mheg	Starry entertainments and enchanted toys
+duty	651	dc1	the Qitana Ravel	Twisted bronze and aged stone
+duty	652	eh0	Amaurot	Abstract worlds, silver-black chains and lost cities
+duty	653	tt3	Eden's Gate: Resurrection	Instrument panels and computer control rooms
+duty	654	tt3	Eden's Gate: Resurrection (Savage)	Instrument panels and computer control rooms
+duty	655	tt3	the Twinning	Instrument panels and computer control rooms
+duty	656	al0	Malikah's Well	Desert roads, bazaars and gilded sandstone
+duty	657	tt2	the Dancing Plague	Starry entertainments and enchanted toys
+duty	658	tt2	the Dancing Plague (Extreme)	Starry entertainments and enchanted toys
+duty	659	hb1	Mt. Gulg	A pale floating citadel and white stone stairs above the mountain
+duty	661	eh0	Akadaemia Anyder	Abstract worlds, silver-black chains and lost cities
+duty	666	hb1	the Crown of the Immaculate	Pale classical architecture, frost and crystal
+duty	667	hb1	the Crown of the Immaculate (Extreme)	Pale classical architecture, frost and crystal
+duty	676	po0	Holminster Switch	Woodland, enchanted gardens and storybook nature
+duty	678	tt2	The Hardened Heart	Starry entertainments and enchanted toys
+duty	679	po0	The Lost and the Found	Woodland, enchanted gardens and storybook nature
+duty	680	al0	Coming Clean	Desert roads, bazaars and gilded sandstone
+duty	681	dc1	Legend of the Not-so-hidden Temple	Carved stonework inside Toupasa's ancient Ronkan chapel
+duty	682	lm0	Eden's Gate: Inundation	Abyssal waters
+duty	683	lm0	Eden's Gate: Inundation (Savage)	Abyssal waters
+duty	684	tt4	Eden's Gate: Descent	Silver ornament on a winged platform above pale clouds
+duty	685	tt4	Eden's Gate: Descent (Savage)	Silver ornament on a winged platform above pale clouds
+duty	686	dc1	Nyelbert's Lament	Twisted bronze and aged stone
+duty	687	hb2	the Dying Gasp	Gothic ruins, shadow and void stone
+duty	688	tt2	The Dungeons of Lyhe Ghiah	Starry entertainments and enchanted toys
+duty	689	lk0	Eden's Gate: Sepulture	Sheer rock pillars and a windswept mountain plateau
+duty	690	lk0	Eden's Gate: Sepulture (Savage)	Sheer rock pillars and a windswept mountain plateau
+duty	691	po0	The Hunter's Legacy	Woodland, enchanted gardens and storybook nature
+duty	692	bb0	the Grand Cosmos	Gothic arches and dark manor ornament
+duty	693	hb2	the Minstrel's Ballad: Hades's Elegy	Gothic ruins, shadow and void stone
+duty	694	hb0	the Epic of Alexander (Ultimate)	Clockwork platforms and giant suspended gears
+duty	700	wi0	the Copied Factory	Monochrome YoRHa automation
+duty	701	lk0	Onsal Hakair (Danshig Naadam)	Broad grasslands and exposed outcrops on the Azim Steppe
+duty	702	dc0	Vows of Virtue, Deeds of Cruelty	Rich courtly decoration and bright palace halls
+duty	703	tt2	As the Heart Bids	Pixie playground
+duty	705	hb1	Leap of Faith	Pale stone ruins suspended among the floating islands of Nym
+duty	714	eh0	Anamnesis Anyder	Abstract worlds, silver-black chains and lost cities
+duty	715	lk0	Eden's Verse: Fulmination	Open storm plains with scattered rocky outcrops and towers
+duty	716	lk0	Eden's Verse: Fulmination (Savage)	Open storm plains with scattered rocky outcrops and towers
+duty	717	he1	Cinder Drift	Volcanic stone, subterranean arenas and netherworlds
+duty	718	he1	Cinder Drift (Extreme)	Volcanic stone, subterranean arenas and netherworlds
+duty	719	he1	Eden's Verse: Furor	Volcanic stone, subterranean arenas and netherworlds
+duty	720	he1	Eden's Verse: Furor (Savage)	Volcanic stone, subterranean arenas and netherworlds
+duty	721	ca0	Ocean Fishing	Sea lanes, coastal towns and privateers
+duty	722	hb1	the Diadem	Floating stone islands and crystal spires above the clouds
+duty	723	hb0	the Bozja Incident	Gears, industrial structures and ruined towers
+duty	724	dc1	A Sleep Disturbed	Mural walls and ancient stone chambers in the Ronkan ruins of Qitana
+duty	725	tt3	Memoria Misera (Extreme)	Instrument panels and computer control rooms
+duty	726	tt5	Eden's Verse: Iconoclasm	A winged platform against golden skies
+duty	727	tt5	Eden's Verse: Iconoclasm (Savage)	A winged platform against golden skies
+duty	728	hb1	Eden's Verse: Refulgence	Pale classical architecture, frost and crystal
+duty	729	hb1	Eden's Verse: Refulgence (Savage)	Pale classical architecture, frost and crystal
+duty	735	hb0	the Bozjan Southern Front	Gears, industrial structures and ruined towers
+duty	736	wi0	the Puppets' Bunker	Monochrome YoRHa palette
+duty	737	tt4	the Heroes' Gauntlet	Pale civic architecture
+duty	738	hb1	the Seat of Sacrifice	Luminous pillars on the summit of the Crystal Tower
+duty	739	hb1	the Seat of Sacrifice (Extreme)	Luminous pillars on the summit of the Crystal Tower
+duty	740	ca0	Sleep Now in Sapphire	Sea lanes, coastal towns and privateers
+duty	741	ca0	Sleep Now in Sapphire	Sea lanes, coastal towns and privateers
+duty	742	hb1	the Diadem	Floating stone islands and crystal spires above the clouds
+duty	743	eh0	Faded Memories	The dark towers of Amaurot along the approach to the Capitol
+duty	745	tt2	the Shifting Oubliettes of Lyhe Ghiah	Starry entertainments and enchanted toys
+duty	746	tt2	Matoya's Relict	Enchanted workshop with a giant cauldron and magical portals
+duty	747	bb0	Eden's Promise: Litany	A ruined stone hall with Gothic tracery and violet light
+duty	748	bb0	Eden's Promise: Litany (Savage)	A ruined stone hall with Gothic tracery and violet light
+duty	749	eh0	Eden's Promise: Umbra	Abstract worlds, silver-black chains and lost cities
+duty	750	eh0	Eden's Promise: Umbra (Savage)	Abstract worlds, silver-black chains and lost cities
+duty	751	eh0	Eden's Promise: Anamorphosis	A circular platform suspended by dark cables in a blue abyss
+duty	752	eh0	Eden's Promise: Anamorphosis (Savage)	A circular platform suspended by dark cables in a blue abyss
+duty	753	hb1	the Diadem	Floating stone islands and crystal spires above the clouds
+duty	755	tt2	Triple Triad Open Tournament	Starry entertainments and enchanted toys
+duty	756	tt2	Triple Triad Invitational Parlor	Starry entertainments and enchanted toys
+duty	758	eh0	Eden's Promise: Eternity	Abstract worlds, silver-black chains and lost cities
+duty	759	eh0	Eden's Promise: Eternity (Savage)	Abstract worlds, silver-black chains and lost cities
+duty	760	hb0	Delubrum Reginae	Gears, industrial structures and ruined towers
+duty	761	hb0	Delubrum Reginae (Savage)	Gears, industrial structures and ruined towers
+duty	762	tr0	Castrum Marinum	Allagan, imperial and electrope machinery
+duty	763	tr0	Castrum Marinum (Extreme)	Allagan, imperial and electrope machinery
+duty	764	he1	The Great Ship Vylbrand	Volcanic stone, subterranean arenas and netherworlds
+duty	765	hb0	Fit for a Queen	Ruined underground halls on the approach to Delubrum Reginae
+duty	777	lk0	Paglth'an	Open plains, geometric carved motifs and rugged trails
+duty	778	hb0	Zadnor	Gears, industrial structures and ruined towers
+duty	779	wi0	the Tower at Paradigm's Breach	White and black YoRHa finale
+duty	781	hb0	the Cloud Deck	Exposed steel airship decks and thrusters above the clouds
+duty	782	hb0	the Cloud Deck (Extreme)	Exposed steel airship decks and thrusters above the clouds
+duty	783	hb2	the Tower of Zot	Twisted Gothic tower
+duty	784	tt3	the Stigma Dreamscape	Instrument panels and computer control rooms
+duty	785	tr0	the Tower of Babil	Allagan, imperial and electrope machinery
+duty	786	eh0	the Aitiascope	Abstract worlds, silver-black chains and lost cities
+duty	787	hb1	Ktisis Hyperboreia	Pale classical architecture, frost and crystal
+duty	789	po0	Vanaspati	Woodland, enchanted gardens and storybook nature
+duty	790	hb1	the Mothercrystal	Pale classical architecture, frost and crystal
+duty	791	hb1	the Minstrel's Ballad: Hydaelyn's Call	Pale classical architecture, frost and crystal
+duty	792	eh0	the Dead Ends	Abstract worlds, silver-black chains and lost cities
+duty	793	hb0	In from the Cold	Gears, industrial structures and ruined towers
+duty	794	tt0	Smileton	Town skyline, warm streets and lived-in spaces
+duty	795	hb1	Worthy of His Back	Pale classical architecture, frost and crystal
+duty	796	eh0	the Final Day	A dark platform among the stars and planets
+duty	797	nm0	The Phantoms' Feast	Haunted spaces and crypts
+duty	798	eh0	Endwalker	A dark expanse of open sky and starlight in the Sea of Stars
+duty	799	ca0	To Calmer Seas	Sea lanes, coastal towns and privateers
+duty	800	bb0	Asphodelos: The Fourth Circle	Chandeliers and stained glass in a dark Gothic hall
+duty	801	bb0	Asphodelos: The Fourth Circle (Savage)	Chandeliers and stained glass in a dark Gothic hall
+duty	802	he1	the Dark Inside	Volcanic stone, subterranean arenas and netherworlds
+duty	803	he1	the Minstrel's Ballad: Zodiark's Fall	Volcanic stone, subterranean arenas and netherworlds
+duty	804	hb0	As the Heavens Burn	Gears, industrial structures and ruined towers
+duty	805	po0	A Path Unveiled	Woodland, enchanted gardens and storybook nature
+duty	806	he1	Asphodelos: The Third Circle	Volcanic stone, subterranean arenas and netherworlds
+duty	807	he1	Asphodelos: The Third Circle (Savage)	Volcanic stone, subterranean arenas and netherworlds
+duty	808	hb2	Asphodelos: The First Circle	Gothic ruins, shadow and void stone
+duty	809	hb2	Asphodelos: The First Circle (Savage)	Gothic ruins, shadow and void stone
+duty	810	nm0	Asphodelos: The Second Circle	Haunted spaces and crypts
+duty	811	nm0	Asphodelos: The Second Circle (Savage)	Haunted spaces and crypts
+duty	812	hb0	A Frosty Reception	Gears, industrial structures and ruined towers
+duty	813	po0	Sage's Focus	Woodland, enchanted gardens and storybook nature
+duty	814	al0	The Harvest Begins	The sandy cavern floor of the Dry Sands in Cutter's Cry
+duty	815	bb0	Ever March Heavensward	Gothic arches and dark manor ornament
+duty	816	bb0	The Killing Art	Gothic arches and dark manor ornament
+duty	817	po0	Life Ephemeral, Path Eternal	Woodland, enchanted gardens and storybook nature
+duty	818	mu0	Laid to Rest	Far Eastern architectural details
+duty	819	tt2	the Excitatron 6000	Starry entertainments and enchanted toys
+duty	820	lk0	The Gift of Mercy	Open plains, geometric carved motifs and rugged trails
+duty	822	hb1	the Aetherfont	Bright ice floes and pale cliffs on the Isle of Haam
+duty	823	he1	the Lunar Subterrane	Volcanic stone, subterranean arenas and netherworlds
+duty	824	hb1	Worqor Zormor	Snowy mountain ridges and a summit high above the clouds
+duty	825	tr0	Origenics	Allagan, imperial and electrope machinery
+duty	826	ca0	Ihuykatumu	Sea lanes, coastal towns and privateers
+duty	827	tt0	Alexandria	Town skyline, warm streets and lived-in spaces
+duty	828	dc0	A Father First	Rich courtly decoration and bright palace halls
+duty	829	lm0	the Skydeep Cenote	Submerged ruins, ocean and glittering waters
+duty	830	tr0	the Porta Decumana	Allagan, imperial and electrope machinery
+duty	831	tr0	Vanguard	Allagan, imperial and electrope machinery
+duty	832	he0	Worqor Lar Dor	Arenas, athletic trials and sacred competition
+duty	833	he0	Worqor Lar Dor (Extreme)	Arenas, athletic trials and sacred competition
+duty	834	al0	Tender Valley	Cactus-filled desert gorge leading into ancient stone ruins
+duty	844	lm0	Alzadaal's Legacy	Submerged ruins, ocean and glittering waters
+duty	845	tr0	Forlorn Glory	Allagan, imperial and electrope machinery
+duty	846	eh0	the Minstrel's Ballad: Endsinger's Aria	A dark platform among the stars and planets
+duty	865	al0	Cape Westwind	Desert roads, bazaars and gilded sandstone
+duty	866	he0	Aglaia	Arenas, athletic trials and sacred competition
+duty	867	tr0	Devastation	Allagan, imperial and electrope machinery
+duty	868	al0	the Sil'dihn Subterrane	Desert roads, bazaars and gilded sandstone
+duty	869	hb2	the Fell Court of Troia	Gothic ruins, shadow and void stone
+duty	870	hb2	Storm's Crown	Gothic ruins, shadow and void stone
+duty	871	hb2	Storm's Crown (Extreme)	Gothic ruins, shadow and void stone
+duty	872	he1	Abyssos: The Fifth Circle	Volcanic stone, subterranean arenas and netherworlds
+duty	873	he1	Abyssos: The Fifth Circle (Savage)	Volcanic stone, subterranean arenas and netherworlds
+duty	874	hb2	Where Everything Begins	Gothic ruins, shadow and void stone
+duty	876	he1	Abyssos: The Seventh Circle	Volcanic stone, subterranean arenas and netherworlds
+duty	877	he1	Abyssos: The Seventh Circle (Savage)	Volcanic stone, subterranean arenas and netherworlds
+duty	878	al0	Another Sil'dihn Subterrane	Desert roads, bazaars and gilded sandstone
+duty	879	al0	Another Sil'dihn Subterrane (Savage)	Desert roads, bazaars and gilded sandstone
+duty	880	he1	Abyssos: The Sixth Circle	Volcanic stone, subterranean arenas and netherworlds
+duty	881	he1	Abyssos: The Sixth Circle (Savage)	Volcanic stone, subterranean arenas and netherworlds
+duty	883	hb0	Abyssos: The Eighth Circle	Massive pipes flank a chamber of suspended iron cages
+duty	884	hb0	Abyssos: The Eighth Circle (Savage)	Massive pipes flank a chamber of suspended iron cages
+duty	886	he1	Mount Ordeals	Volcanic stone, subterranean arenas and netherworlds
+duty	896	hb2	Lapis Manalis	Gothic ruins, shadow and void stone
+duty	897	hb2	Eureka Orthos (Floors 1-10)	Shadowed stone corridors with blue-lit alcoves
+duty	898	dc1	Eureka Orthos (Floors 11-20)	Overgrown ruins and moss-covered stone floors
+duty	899	tr0	Eureka Orthos (Floors 21-30)	Allagan, imperial and electrope machinery
+duty	900	tr0	Eureka Orthos (Floors 31-40)	Allagan, imperial and electrope machinery
+duty	901	he1	Eureka Orthos (Floors 41-50)	Dark caves glowing with exposed crystal formations
+duty	902	he1	Eureka Orthos (Floors 51-60)	Dark caves glowing with exposed crystal formations
+duty	903	he1	Eureka Orthos (Floors 61-70)	Dark caves glowing with exposed crystal formations
+duty	904	he1	Eureka Orthos (Floors 71-80)	Dark caves glowing with exposed crystal formations
+duty	905	eh0	Eureka Orthos (Floors 81-90)	Black skeletal walkways and cold blue lights in the depths
+duty	906	eh0	Eureka Orthos (Floors 91-100)	Black skeletal walkways and cold blue lights in the depths
+duty	907	tr0	Generational Bonding	Allagan, imperial and electrope machinery
+duty	908	tr0	the Omega Protocol (Ultimate)	Glowing cyan geometry inside the Interdimensional Rift
+duty	909	he0	the Shifting Gymnasion Agonon	Arenas, athletic trials and sacred competition
+duty	910	hb0	An Unforeseen Bargain	Gears, industrial structures and ruined towers
+duty	911	he0	Euphrosyne	Arenas, athletic trials and sacred competition
+duty	924	he1	Mount Ordeals (Extreme)	Volcanic stone, subterranean arenas and netherworlds
+duty	925	al0	Fangs of the Viper	Desert roads, bazaars and gilded sandstone
+duty	927	po0	Leap of Faith	Woodland, enchanted gardens and storybook nature
+duty	936	eh0	Anabaseios: The Ninth Circle	Abstract worlds, silver-black chains and lost cities
+duty	937	eh0	Anabaseios: The Ninth Circle (Savage)	Abstract worlds, silver-black chains and lost cities
+duty	938	hb2	Anabaseios: The Tenth Circle	Gothic ruins, shadow and void stone
+duty	939	hb2	Anabaseios: The Tenth Circle (Savage)	Gothic ruins, shadow and void stone
+duty	940	tt5	Anabaseios: The Eleventh Circle	Gilded arches and radiant gold ornament in the council chamber
+duty	941	tt5	Anabaseios: The Eleventh Circle (Savage)	Gilded arches and radiant gold ornament in the council chamber
+duty	942	hb1	Anabaseios: The Twelfth Circle	Pale classical architecture, frost and crystal
+duty	943	hb1	Anabaseios: The Twelfth Circle (Savage)	Pale classical architecture, frost and crystal
+duty	944	tt5	the Gilded Araya	Gilded frames and ornate gold filigree in the treasure hall
+duty	945	mu0	Mount Rokkon	Far Eastern architectural details
+duty	946	mu0	Another Mount Rokkon	Far Eastern architectural details
+duty	947	mu0	Another Mount Rokkon (Savage)	Far Eastern architectural details
+duty	949	hb2	the Voidcast Dais	Gothic ruins, shadow and void stone
+duty	950	hb2	the Voidcast Dais (Extreme)	Gothic ruins, shadow and void stone
+duty	952	ca0	Ocean Fishing	Sea lanes, coastal towns and privateers
+duty	958	tt2	Blunderville	Starry entertainments and enchanted toys
+duty	959	dc1	Memory of Embers	Twisted bronze and aged stone
+duty	960	hb1	The Game Is Afoot	The Aetherfont's pale ice field and frozen rock formations
+duty	961	ca0	Aloalo Island	Sea lanes, coastal towns and privateers
+duty	962	he0	Thaleia	Arenas, athletic trials and sacred competition
+duty	964	hb2	the Abyssal Fracture	Gothic ruins, shadow and void stone
+duty	965	hb2	the Abyssal Fracture (Extreme)	Gothic ruins, shadow and void stone
+duty	966	tt2	Somewhere Only She Knows	Starry entertainments and enchanted toys
+duty	979	ca0	Another Aloalo Island	Sea lanes, coastal towns and privateers
+duty	980	ca0	Another Aloalo Island (Savage)	Sea lanes, coastal towns and privateers
+duty	981	nm0	The Strayborough Deadwalk	Haunted spaces and crypts
+duty	982	po0	The Feat of the Brotherhood	Woodland, enchanted gardens and storybook nature
+duty	983	lk0	Taking a Stand	The ashen open ground and old earthworks of the Xobr'it Cinderfield
+duty	984	tr0	the Interphos	Allagan, imperial and electrope machinery
+duty	985	he0	AAC Light-heavyweight M1	Arenas, athletic trials and sacred competition
+duty	986	he0	AAC Light-heavyweight M1 (Savage)	Arenas, athletic trials and sacred competition
+duty	987	tt2	AAC Light-heavyweight M2	A bright pink stage with playful cartoon decorations
+duty	988	tt2	AAC Light-heavyweight M2 (Savage)	A bright pink stage with playful cartoon decorations
+duty	989	he0	AAC Light-heavyweight M3	Arenas, athletic trials and sacred competition
+duty	990	he0	AAC Light-heavyweight M3 (Savage)	Arenas, athletic trials and sacred competition
+duty	991	tr0	AAC Light-heavyweight M4	Illuminated towers and electrical pylons above a neon city
+duty	992	tr0	AAC Light-heavyweight M4 (Savage)	Illuminated towers and electrical pylons above a neon city
+duty	993	lm0	Cenote Ja Ja Gural	Submerged ruins, ocean and glittering waters
+duty	994	po0	An Antidote for Anarchy	Lush jungle and thick undergrowth at Brayflox's Longstop
+duty	995	tr0	Everkeep	Allagan, imperial and electrope machinery
+duty	996	tr0	Everkeep (Extreme)	Allagan, imperial and electrope machinery
+duty	997	lk0	A Hunter True	Open plains, geometric carved motifs and rugged trails
+duty	998	tr0	The Protector and the Destroyer	Allagan, imperial and electrope machinery
+duty	999	dc0	The Mightiest Shield	The royal palace interior and grand Hall of the Griffin in Ala Mhigo
+duty	1000	nm0	Mind over Manor	Haunted spaces and crypts
+duty	1001	al0	Heroes and Pretenders	Desert roads, bazaars and gilded sandstone
+duty	1002	al0	Vengeance of the Viper	Desert roads, bazaars and gilded sandstone
+duty	1003	hb1	Dreams of a New Day	Pale skyscapes and floating towers
+duty	1006	hb1	Futures Rewritten (Ultimate)	Ice and tall, luminous crystal spires
+duty	1008	tr0	Yuweyawata Field Station	Allagan, imperial and electrope machinery
+duty	1009	lk0	The Warmth of Family	Open plains, geometric carved motifs and rugged trails
+duty	1010	eh0	the Cloud of Darkness (Chaotic)	Abstract worlds, silver-black chains and lost cities
+duty	1011	hb0	the Clyteum	Vast Garlean factory halls and derelict machinery
+duty	1012	he0	React to Attack Markers	Arenas, athletic trials and sacred competition
+duty	1013	he0	React to Floor Markers	Arenas, athletic trials and sacred competition
+duty	1014	he0	React to Advanced Visual Indicators	Arenas, athletic trials and sacred competition
+duty	1015	tt0	Jeuno: The First Walk	Town skyline, warm streets and lived-in spaces
+duty	1016	lk0	Bar the Passage	Open plains, geometric carved motifs and rugged trails
+duty	1017	tr0	the Minstrel's Ballad: Sphene's Burden	Allagan, imperial and electrope machinery
+duty	1018	po0	the Occult Crescent: South Horn	Woodland, enchanted gardens and storybook nature
+duty	1019	tt2	AAC Cruiserweight M1	A colourful dance floor beneath mirrors and glowing stars
+duty	1020	tt2	AAC Cruiserweight M1 (Savage)	A colourful dance floor beneath mirrors and glowing stars
+duty	1021	tt2	AAC Cruiserweight M2	Bright splashes of paint and playful illustrations
+duty	1022	tt2	AAC Cruiserweight M2 (Savage)	Bright splashes of paint and playful illustrations
+duty	1023	hb0	AAC Cruiserweight M3	Cranes, exposed girders and unfinished city towers
+duty	1024	hb0	AAC Cruiserweight M3 (Savage)	Cranes, exposed girders and unfinished city towers
+duty	1025	hb1	AAC Cruiserweight M4	Pale circular terraces suspended above the clouds
+duty	1026	hb1	AAC Cruiserweight M4 (Savage)	Pale circular terraces suspended above the clouds
+duty	1027	bb0	the Underkeep	Gothic arches and dark manor ornament
+duty	1028	tt3	the Meso Terminal	Instrument panels and computer control rooms
+duty	1030	bb0	Recollection	Stained glass and vaulted halls of the Alexandrian castle
+duty	1031	bb0	Recollection (Extreme)	Stained glass and vaulted halls of the Alexandrian castle
+duty	1032	hb1	Pilgrim's Traverse (Stones 1-10)	Bright terraces and pale towers rising above the gardens
+duty	1033	dc1	Pilgrim's Traverse (Stones 11-20)	Weathered stone courtyards and overgrown ancient ruins
+duty	1034	hb1	Pilgrim's Traverse (Stones 21-30)	High stone columns around a pale tiled chamber
+duty	1035	hb1	Pilgrim's Traverse (Stones 31-40)	High stone columns around a pale tiled chamber
+duty	1036	al0	Pilgrim's Traverse (Stones 41-50)	Red desert canyons, arid ruins and sunlit sandstone
+duty	1037	al0	Pilgrim's Traverse (Stones 51-60)	Red desert canyons, arid ruins and sunlit sandstone
+duty	1038	al0	Pilgrim's Traverse (Stones 61-70)	Red desert canyons, arid ruins and sunlit sandstone
+duty	1039	al0	Pilgrim's Traverse (Stones 71-80)	Red desert canyons, arid ruins and sunlit sandstone
+duty	1040	hb2	Pilgrim's Traverse (Stones 81-90)	Shadowed vaulted chambers lit by spectral blue and violet light
+duty	1041	hb2	Pilgrim's Traverse (Stones 91-100)	Shadowed vaulted chambers lit by spectral blue and violet light
+duty	1043	lk0	the Windward Wilds	Open, rocky hunting grounds on the plains of Shaaloani
+duty	1044	lk0	the Windward Wilds (Extreme)	Open, rocky hunting grounds on the plains of Shaaloani
+duty	1045	dc0	the Pâtisserie	Tall arched windows, polished stone columns and a red carpet in the garden hall
+duty	1058	bb0	San d'Oria: The Second Walk	Gothic arches and dark manor ornament
+duty	1060	tt5	Vault Oneiron	Ornate golden wings in opulent interiors
+duty	1061	hb2	the Ageless Necropolis	Gothic ruins, shadow and void stone
+duty	1062	hb2	the Minstrel's Ballad: Necron's Embrace	Gothic ruins, shadow and void stone
+duty	1063	hb2	the Final Verse (Quantum)	Shadowed vaulted chambers lit by spectral blue and violet light
+duty	1065	hb2	the Final Verse	Shadowed vaulted chambers lit by spectral blue and violet light
+duty	1066	al0	The Merchant's Tale	Desert roads, bazaars and gilded sandstone
+duty	1068	he0	AAC Heavyweight M1	Arenas, athletic trials and sacred competition
+duty	1069	he0	AAC Heavyweight M1 (Savage)	Arenas, athletic trials and sacred competition
+duty	1070	lm0	AAC Heavyweight M2	Blue water and tropical decorations around a surf stage
+duty	1071	lm0	AAC Heavyweight M2 (Savage)	Blue water and tropical decorations around a surf stage
+duty	1072	he0	AAC Heavyweight M3	Arenas, athletic trials and sacred competition
+duty	1073	he0	AAC Heavyweight M3 (Savage)	Arenas, athletic trials and sacred competition
+duty	1074	he0	AAC Heavyweight M4	Arenas, athletic trials and sacred competition
+duty	1075	he0	AAC Heavyweight M4 (Savage)	Arenas, athletic trials and sacred competition
+duty	1076	hb0	Hell on Rails	Gears, industrial structures and ruined towers
+duty	1077	hb0	Hell on Rails (Extreme)	Gears, industrial structures and ruined towers
+duty	1079	es0	Another Merchant's Tale	Alternate gold arch variant for the merchant trial
+duty	1080	lk0	Worqor Chirteh (Triumph)	Rugged open plateaus and rocky hills below distant peaks
+duty	1084	al0	The Merchant's Tale (Advanced)	Desert roads, bazaars and gilded sandstone
+duty	1085	tt0	Where We Call Home	Town skyline, warm streets and lived-in spaces
+duty	1087	tr0	Clotted Crime	Allagan, imperial and electrope machinery
+duty	1093	al0	the Occult Crescent: North Horn	Pale sand, a dry basin and eroded stone ruins around the tower
+duty	1094	eh0	Dancing Mad (Ultimate)	The silver tower suspended in the dark void of Sigmascape
+duty	1101	hb1	A Rush of Cold Wind	The pale floating island above the clouds of the Fourth
+duty	1115	he1	the Unmaking	Volcanic stone, subterranean arenas and netherworlds
+duty	1116	he1	the Unmaking (Extreme)	Volcanic stone, subterranean arenas and netherworlds
+duty	1117	po0	Windurst: The Third Walk	Woodland, enchanted gardens and storybook nature
+duty	1118	hb1	Shinryu's Domain (Unreal)	Luminous blue tiles suspended in the sky
+region	22	ca0	La Noscea	Weathered scroll, pirate crest and crossed weapons
+region	23	po0	The Black Shroud	Honey pot, foliage and wood plank rows
+region	24	al0	Thanalan	Gold arches, purple inlay and blue minarets
+region	25	bb0	Coerthas	Silver filigree and curling rose vines
+region	26	hb0	Mor Dhona	Copper gears, chains and a tower
+region	497	hb1	Abalathia's Spine	Pale stone tower and silver ornament
+region	498	hb0	Dravania	Copper gears, chains and a tower
+region	2400	lk0	Gyr Abania	Earth-toned sun and geometric tribal patterns
+region	2401	mu0	Othard	Mirrored dragons, glazed tiles and scrollwork
+region	2402	mu0	Hingashi	Mirrored dragons, glazed tiles and scrollwork
+region	2950	tt4	Norvrandt	White silver arch and polished rows
+region	3443	ca0	The High Seas	Weathered scroll, pirate crest and crossed weapons
+region	3702	tt4	The Northern Empty	White silver arch and polished rows
+region	3703	al0	Ilsabard	Gold arches, purple inlay and blue minarets
+region	3704	eh0	The Sea of Stars	Black and silver spikes and chains
+region	3705	hb1	The World Unsundered	Pale stone tower and silver ornament
+region	4500	lk0	Yok Tural	Earth-toned sun and geometric tribal patterns
+region	4501	tr0	Xak Tural	Cyan circuit paths and luminous blue lines
+region	4502	tt0	Unlost World	Amber town skyline and clockwork trim
+scene	149	he0	The Feasting Grounds	Competitive PvP venue
+scene	177	ca0	Mizzenmast Inn	Sea lanes, coastal towns and privateers
+scene	178	tt5	The Hourglass	Ornate golden wings in opulent interiors
+scene	179	po0	The Roost	Woodland, enchanted gardens and storybook nature
+scene	205	po0	Lotus Stand	Woodland, enchanted gardens and storybook nature
+scene	210	he1	Heart of the Sworn	Volcanic stone, subterranean arenas and netherworlds
+scene	212	al0	The Waking Sands	Desert roads, bazaars and gilded sandstone
+scene	246	tt3	IC-04 Main Bridge	Instrument panels and computer control rooms
+scene	247	tt3	Ragnarok Main Bridge	Instrument panels and computer control rooms
+scene	282	ca0	Private Cottage - Mist	Sea lanes, coastal towns and privateers
+scene	283	ca0	Private House - Mist	Sea lanes, coastal towns and privateers
+scene	284	ca0	Private Mansion - Mist	Sea lanes, coastal towns and privateers
+scene	329	hb0	The Wanderer's Palace	Gears, industrial structures and ruined towers
+scene	331	hb1	The Howling Eye	Pale classical architecture, frost and crystal
+scene	338	tr0	Eorzean Subterrane	Allagan, imperial and electrope machinery
+scene	342	po0	Private Cottage - The Lavender Beds	Woodland, enchanted gardens and storybook nature
+scene	343	po0	Private House - The Lavender Beds	Woodland, enchanted gardens and storybook nature
+scene	344	po0	Private Mansion - The Lavender Beds	Woodland, enchanted gardens and storybook nature
+scene	345	al0	Private Cottage - The Goblet	Desert roads, bazaars and gilded sandstone
+scene	346	al0	Private House - The Goblet	Desert roads, bazaars and gilded sandstone
+scene	347	al0	Private Mansion - The Goblet	Desert roads, bazaars and gilded sandstone
+scene	351	dc0	The Rising Stones	Rich courtly decoration and bright palace halls
+scene	370	tt3	Main Bridge	Instrument panels and computer control rooms
+scene	384	ca0	Private Chambers - Mist	Sea lanes, coastal towns and privateers
+scene	385	po0	Private Chambers - The Lavender Beds	Woodland, enchanted gardens and storybook nature
+scene	386	al0	Private Chambers - The Goblet	Desert roads, bazaars and gilded sandstone
+scene	423	ca0	Company Workshop - Mist	Sea lanes, coastal towns and privateers
+scene	424	hb0	Company Workshop - The Goblet	Gears, industrial structures and ruined towers
+scene	425	hb0	Company Workshop - The Lavender Beds	Gears, industrial structures and ruined towers
+scene	427	bb0	Saint Endalim's Scholasticate	Gothic arches and dark manor ornament
+scene	429	tt4	Cloud Nine	Silver arches and pale civic architecture
+scene	433	bb0	Fortemps Manor	Gothic arches and dark manor ornament
+scene	439	he0	The Lightfeather Proving Grounds	Arenas, athletic trials and sacred competition
+scene	440	dc0	Ruling Chamber	Rich courtly decoration and bright palace halls
+scene	463	po0	Matoya's Cave	Woodland, enchanted gardens and storybook nature
+scene	505	hb0	Alexander	Gears, industrial structures and ruined towers
+scene	507	tr0	Central Azys Lla	Allagan, imperial and electrope machinery
+scene	553	hb0	Alexander	Gears, industrial structures and ruined towers
+scene	567	ca0	The Parrock	Sea lanes, coastal towns and privateers
+scene	568	ca0	Leofard's Chambers	Sea lanes, coastal towns and privateers
+scene	570	hb2	The Palace of the Dead	Gothic ruins, shadow and void stone
+scene	573	ca0	Topmast Apartment Lobby	Sea lanes, coastal towns and privateers
+scene	574	po0	Lily Hills Apartment Lobby	Woodland, enchanted gardens and storybook nature
+scene	575	al0	Sultana's Breath Apartment Lobby	Desert roads, bazaars and gilded sandstone
+scene	588	hb0	Heart of the Creator	Gears, industrial structures and ruined towers
+scene	608	ca0	Topmast Apartment	Sea lanes, coastal towns and privateers
+scene	609	po0	Lily Hills Apartment	Woodland, enchanted gardens and storybook nature
+scene	610	al0	Sultana's Breath Apartment	Desert roads, bazaars and gilded sandstone
+scene	629	mu0	Bokairo Inn	Far Eastern architectural details
+scene	636	tt3	Omega Control	Instrument panels and computer control rooms
+scene	639	mu0	Ruby Bazaar Offices	Far Eastern architectural details
+scene	649	mu0	Private Cottage - Shirogane	Far Eastern architectural details
+scene	650	mu0	Private House - Shirogane	Far Eastern architectural details
+scene	651	mu0	Private Mansion - Shirogane	Far Eastern architectural details
+scene	652	mu0	Private Chambers - Shirogane	Far Eastern architectural details
+scene	653	mu0	Company Workshop - Shirogane	Far Eastern architectural details
+scene	654	mu0	Kobai Goten Apartment Lobby	Far Eastern architectural details
+scene	655	mu0	Kobai Goten Apartment	Far Eastern architectural details
+scene	680	ca0	The Misery	Sea lanes, coastal towns and privateers
+scene	681	mu0	The House of the Fierce	Far Eastern architectural details
+scene	682	mu0	The Doman Enclave	Far Eastern architectural details
+scene	683	lk0	The First Altar of Djanan Qhat	Open plains, geometric carved motifs and rugged trails
+scene	724	tt3	The Interdimensional Rift	Instrument panels and computer control rooms
+scene	727	al0	The Royal Menagerie	Warm palace city and sandstone arches
+scene	735	ca0	The Prima Vista Tiring Room	Sea lanes, coastal towns and privateers
+scene	736	ca0	The Prima Vista Bridge	Sea lanes, coastal towns and privateers
+scene	737	dc0	Royal Palace	Rich courtly decoration and bright palace halls
+scene	738	tt3	The Resonatorium	Instrument panels and computer control rooms
+scene	739	mu0	The Doman Enclave	Far Eastern architectural details
+scene	740	al0	The Royal Menagerie	Warm palace city and sandstone arches
+scene	744	mu0	Kienkan	Far Eastern architectural details
+scene	756	tt3	The Interdimensional Rift	Instrument panels and computer control rooms
+scene	764	mu0	Reisen Temple	Far Eastern architectural details
+scene	773	dc1	Heaven-on-High	Mossy walls and ancient stone corridors inside the tower
+scene	774	he1	Heaven-on-High	Dark subterranean halls with cold blue light
+scene	775	hb1	Heaven-on-High	Skylit stone halls and open garden courtyards
+scene	780	mu0	Heaven-on-High	Pagoda architecture
+scene	783	dc1	Heaven-on-High	Mossy walls and ancient stone corridors inside the tower
+scene	784	he1	Heaven-on-High	Dark subterranean halls with cold blue light
+scene	785	hb1	Heaven-on-High	Skylit stone halls and open garden courtyards
+scene	786	mu0	Castrum Fluminis	Far Eastern architectural details
+scene	787	ca0	The Ridorana Cataract	Sea lanes, coastal towns and privateers
+scene	807	tt3	The Interdimensional Rift	Instrument panels and computer control rooms
+scene	808	eh0	The Interdimensional Rift	A circular platform adrift among galaxies and stars
+scene	809	nm0	Haunted Manor	Haunted spaces and crypts
+scene	812	tt3	The Interdimensional Rift	Instrument panels and computer control rooms
+scene	828	ca0	The Prima Vista Tiring Room	Sea lanes, coastal towns and privateers
+scene	831	tt2	The Manderville Tables	Starry entertainments and enchanted toys
+scene	833	hb1	The Howling Eye	Pale classical architecture, frost and crystal
+scene	842	hb1	The Syrcus Trench	Crystal spires
+scene	843	dc0	The Pendants Personal Suite	Rich courtly decoration and bright palace halls
+scene	844	hb1	The Ocular	Pale classical architecture, frost and crystal
+scene	857	tt3	The Core	Instrument panels and computer control rooms
+scene	877	tt4	Lakeland	Silver arches and pale civic architecture
+scene	878	eh0	The Empty	Abstract worlds, silver-black chains and lost cities
+scene	880	hb1	The Crown of the Immaculate	Pale classical architecture, frost and crystal
+scene	881	hb2	The Dying Gasp	Gothic ruins, shadow and void stone
+scene	889	tt2	Lyhe Mheg	Pixie playground
+scene	890	tt2	Lyhe Mheg	Pixie playground
+scene	891	tt2	Lyhe Mheg	Pixie playground
+scene	892	tt2	Lyhe Mheg	Pixie playground
+scene	896	wi0	The Copied Factory	Monochrome YoRHa automation
+scene	915	ca0	Gangos	Sea lanes, coastal towns and privateers
+scene	918	eh0	Anamnesis Anyder	Abstract worlds, silver-black chains and lost cities
+scene	919	ca0	Terncliff	Sea lanes, coastal towns and privateers
+scene	921	al0	Frondale's Home for Friendless Foundlings	Desert roads, bazaars and gilded sandstone
+scene	928	wi0	The Puppets' Bunker	Monochrome YoRHa palette
+scene	931	hb1	The Seat of Sacrifice	Luminous pillars on the summit of the Crystal Tower
+scene	964	hb0	The Last Trace	Ruined underground halls on the approach to Delubrum Reginae
+scene	965	eh0	The Empty	Abstract worlds, silver-black chains and lost cities
+scene	967	tr0	Castrum Marinum Drydocks	Allagan, imperial and electrope machinery
+scene	971	nm0	Lemures Headquarters	Haunted spaces and crypts
+scene	980	bb0	Private Cottage - Empyreum	Gothic arches and dark manor ornament
+scene	981	bb0	Private House - Empyreum	Gothic arches and dark manor ornament
+scene	982	bb0	Private Mansion - Empyreum	Gothic arches and dark manor ornament
+scene	983	bb0	Private Chambers - Empyreum	Gothic arches and dark manor ornament
+scene	984	bb0	Company Workshop - Empyreum	Gothic arches and dark manor ornament
+scene	985	bb0	Ingleside Apartment Lobby	Gothic arches and dark manor ornament
+scene	987	hb1	Main Hall	Pale classical architecture, frost and crystal
+scene	990	hb1	Andron	Pale classical architecture, frost and crystal
+scene	991	hb0	G-Savior Deck	Exposed steel airship decks and thrusters above the clouds
+scene	999	bb0	Ingleside Apartment	Gothic arches and dark manor ornament
+scene	1001	hb1	Strategy Room	Pale classical architecture, frost and crystal
+scene	1024	he1	The Nethergate	Volcanic stone, subterranean arenas and netherworlds
+scene	1025	hb2	The Gates of Pandæmonium	Gothic ruins, shadow and void stone
+scene	1026	eh0	Beyond the Stars	A dark expanse of open sky and starlight in the Sea of Stars
+scene	1028	he1	The Dark Inside	Volcanic stone, subterranean arenas and netherworlds
+scene	1029	eh0	The Final Day	A dark platform among the stars and planets
+scene	1030	hb1	The Mothercrystal	Pale classical architecture, frost and crystal
+scene	1032	he0	The Palaistra	Competitive PvP venue
+scene	1033	he1	The Volcanic Heart	Smouldering volcanic rock and lava vents
+scene	1034	hb1	Cloud Nine	Floating islands and bright cloud banks
+scene	1053	tr0	The Porta Decumana	Allagan, imperial and electrope machinery
+scene	1056	lm0	Alzadaal's Legacy	Submerged ruins, ocean and glittering waters
+scene	1058	he0	The Palaistra	Competitive PvP venue
+scene	1059	he1	The Volcanic Heart	Smouldering volcanic rock and lava vents
+scene	1060	hb1	Cloud Nine	Floating islands and bright cloud banks
+scene	1061	he0	The Omphalos	Arenas, athletic trials and sacred competition
+scene	1077	hb2	Zero's Domain	Dark spires
+scene	1078	dc0	Meghaduta Guest Chambers	Rich courtly decoration and bright palace halls
+scene	1079	eh0	The Aitiascope	Abstract worlds, silver-black chains and lost cities
+scene	1089	hb2	The Fell Court of Troia	Gothic ruins, shadow and void stone
+scene	1092	hb2	Storm's Crown	Gothic ruins, shadow and void stone
+scene	1093	hb0	Stygian Insenescence Cells	Massive pipes flank a chamber of suspended iron cages
+scene	1116	mu0	The Clockwork Castletown	Far Eastern clockwork arena
+scene	1117	mu0	The Clockwork Castletown	Far Eastern clockwork arena
+scene	1119	hb2	Lapis Manalis	Gothic ruins, shadow and void stone
+scene	1124	tr0	Eureka Orthos	Allagan, imperial and electrope machinery
+scene	1125	al0	Khadga	Desert roads, bazaars and gilded sandstone
+scene	1138	al0	The Red Sands	Desert dunes, palms and a sandstone settlement
+scene	1139	al0	The Red Sands	Desert dunes, palms and a sandstone settlement
+scene	1158	hb2	The Dæmons' Nest	Gothic ruins, shadow and void stone
+scene	1159	hb2	The Voidcast Dais	Gothic ruins, shadow and void stone
+scene	1160	hb0	Senatus	Gears, industrial structures and ruined towers
+scene	1161	tt4	Estinien's Chambers	Silver arches and pale civic architecture
+scene	1162	he1	The Red Moon	Volcanic stone, subterranean arenas and netherworlds
+scene	1170	dc0	Sunperch	Rich courtly decoration and bright palace halls
+scene	1171	lk0	Earthen Sky Hideout	Open plains, geometric carved motifs and rugged trails
+scene	1181	hb2	The Abyssal Fracture	Gothic ruins, shadow and void stone
+scene	1182	he0	Thaleia	Arenas, athletic trials and sacred competition
+scene	1183	tt5	The Gilded Araya	Gilded frames and ornate gold filigree in the treasure hall
+scene	1184	he1	The Lunar Subterrane	Volcanic stone, subterranean arenas and netherworlds
+scene	1205	ca0	The For'ard Cabins	Sea lanes, coastal towns and privateers
+scene	1206	ca0	Main Deck	Sea lanes, coastal towns and privateers
+scene	1207	tt3	The Backroom	Instrument panels and computer control rooms
+scene	1219	tr0	Vanguard	Allagan, imperial and electrope machinery
+scene	1220	tr0	Summit of Everkeep	Allagan, imperial and electrope machinery
+scene	1221	tr0	Interphos	Allagan, imperial and electrope machinery
+scene	1222	lm0	Skydeep Cenote Inner Chamber	Submerged ruins, ocean and glittering waters
+scene	1223	he0	Tritails Training	Arenas, athletic trials and sacred competition
+scene	1224	he0	Greenroom	Arenas, athletic trials and sacred competition
+scene	1247	nm1	Starlight Stalls	Seasonal festivities
+scene	1254	tr0	Yuweyawata	Allagan, imperial and electrope machinery
+scene	1255	he0	Hall of the Unbound	Arenas, athletic trials and sacred competition
+scene	1264	tt0	Lower Jeuno	Town skyline, warm streets and lived-in spaces
+scene	1269	tt0	Phantom Village	Village streetlights
+scene	1274	eh0	Throne Room	Abstract worlds, silver-black chains and lost cities
+scene	1275	bb0	Recollection	Stained glass and vaulted halls of the Alexandrian castle
+scene	1276	hb0	Demolition Site	Cranes, exposed girders and unfinished city towers
+scene	1277	ca0	Main Deck	Sea lanes, coastal towns and privateers
+scene	1278	tt0	Phantom Village	Village streetlights
+scene	1293	ca0	The Bayside Battleground	Sunny harbour, palm-lined beach and wooden piers
+scene	1294	ca0	The Bayside Battleground	Sunny harbour, palm-lined beach and wooden piers
+scene	1297	lk0	Zirgorteh the Open-armed	Open plains, geometric carved motifs and rugged trails
+scene	1299	tt3	Containment Complex 10-29	Instrument panels and computer control rooms
+scene	1305	nm0	Haunted Manor	Haunted spaces and crypts
+scene	1312	hb2	The Ageless Necropolis	Gothic ruins, shadow and void stone
+scene	1332	tt0	Treno	Town skyline, warm streets and lived-in spaces
+scene	1334	tr0	Alexandria Crater	Allagan, imperial and electrope machinery
+scene	1337	bb0	The Maiden's Home	Gothic arches and dark manor ornament
+scene	1338	tr0	Bentini Depot	Allagan, imperial and electrope machinery
+scene	1344	he0	Tritails Training	Arenas, athletic trials and sacred competition
+scene	1357	hb1	Archeia Harmonias	Pale classical architecture, frost and crystal
+scene	1358	hb1	Archeia Harmonias	Pale classical architecture, frost and crystal
+scene	1364	hb1	Unmoored Isle	The pale floating island above the clouds of the Fourth
+scene	1369	nm0	The Dire Deepcroft	Haunted spaces and crypts
+scene	1373	he1	The Unmaking	Volcanic stone, subterranean arenas and netherworlds
+subzone	102	bb0	Haukke Manor	Silver filigree and curling rose vines
+subzone	168	po0	Raincatcher Gully	Honey pot, foliage and wood plank rows
+subzone	177	lm0	Bronze Lake	Scalloped shell, kelp and flowers
+subzone	206	lm0	Costa del Sol	Scalloped shell, kelp and flowers
+subzone	208	ca0	Ferry Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	210	ca0	Hidden Falls Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	215	ca0	Raincatcher Gully Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	217	tr0	Castrum Occidens	Cyan circuit paths and luminous blue lines
+subzone	223	tt0	Aleport	Amber town skyline and clockwork trim
+subzone	236	hb1	The Floating City of Nym	Pale stone tower and silver ornament
+subzone	239	lm0	Camp Bronze Lake	Scalloped shell, kelp and flowers
+subzone	257	al0	Sagolii Desert	Gold arches, purple inlay and blue minarets
+subzone	260	tr0	Castrum Meridianum	Cyan circuit paths and luminous blue lines
+subzone	266	tt0	The Silver Bazaar	Amber town skyline and clockwork trim
+subzone	300	tt0	Camp Drybone	Amber town skyline and clockwork trim
+subzone	304	tt0	The Golden Bazaar	Amber town skyline and clockwork trim
+subzone	307	tt0	Highbridge	Amber town skyline and clockwork trim
+subzone	313	tt0	Little Ala Mhigo	Amber town skyline and clockwork trim
+subzone	323	tt0	Forgotten Springs	Amber town skyline and clockwork trim
+subzone	333	tr0	Castrum Meridianum	Cyan circuit paths and luminous blue lines
+subzone	337	ca0	Moraby Drydocks	Weathered scroll, pirate crest and crossed weapons
+subzone	349	tr0	Castrum Marinum	Cyan circuit paths and luminous blue lines
+subzone	355	tt5	The Fragrant Chamber	Ornate gilded wings and dark panel
+subzone	368	ca0	Aleport Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	370	ca0	Crescent Cove Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	371	ca0	Silver Bazaar Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	388	bb0	Camp Dragonhead	Silver filigree and curling rose vines
+subzone	399	bb0	Dzemael Darkhold	Silver filigree and curling rose vines
+subzone	415	tr0	Castrum Centri	Cyan circuit paths and luminous blue lines
+subzone	420	hb1	Crystal Tower	Pale stone tower and silver ornament
+subzone	442	tr0	Castrum Control	Cyan circuit paths and luminous blue lines
+subzone	443	tr0	Castrum Defense	Cyan circuit paths and luminous blue lines
+subzone	447	hb0	Airship Platform	Copper gears, chains and a tower
+subzone	458	tr0	Armor Recognition Chamber	Cyan circuit paths and luminous blue lines
+subzone	460	ca0	Moraby Drydocks Landing	Weathered scroll, pirate crest and crossed weapons
+subzone	461	ca0	Isles of Umbra Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	475	ca0	Mirror Planks Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	476	ca0	Lavender Beds Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	547	tt0	Carline Canopy (Adventurers' Guild)	Amber town skyline and clockwork trim
+subzone	549	hb0	Airship Landing	Copper gears, chains and a tower
+subzone	578	hb1	Stillglade Fane (Conjurers' Guild)	Pale stone tower and silver ornament
+subzone	580	he0	Mih Khetto's Amphitheatre	Laurel gold, carved stone and blue
+subzone	615	tt0	The Quicksand	Amber town skyline and clockwork trim
+subzone	616	tt0	The Quicksand (Adventurers' Guild)	Amber town skyline and clockwork trim
+subzone	619	he0	Pugilists' Guild	Laurel gold, carved stone and blue
+subzone	620	he0	Platinum Mirage (Pugilists' Guild)	Laurel gold, carved stone and blue
+subzone	622	he0	The Coliseum	Laurel gold, carved stone and blue
+subzone	623	he0	Gladiators' Guild	Laurel gold, carved stone and blue
+subzone	624	he0	The Coliseum (Gladiators' Guild)	Laurel gold, carved stone and blue
+subzone	628	hb2	Erralig's Burial Chamber	Gothic black and gray spires
+subzone	629	hb2	Thaumaturges' Guild	Gothic black and gray spires
+subzone	630	hb2	Arrzaneth Ossuary (Thaumaturges' Guild)	Gothic black and gray spires
+subzone	654	hb0	Airship Landing	Copper gears, chains and a tower
+subzone	672	tt5	The Sultana's Lap	Ornate gilded wings and dark panel
+subzone	715	tt0	The Drowning Wench	Amber town skyline and clockwork trim
+subzone	716	tt0	The Drowning Wench (Adventurers' Guild)	Amber town skyline and clockwork trim
+subzone	725	hb0	Airship Landing	Copper gears, chains and a tower
+subzone	728	ca0	Ferry Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	754	ca0	Lominsan Ferry Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	778	hb1	The Chamber of Rule	Pale stone tower and silver ornament
+subzone	787	he0	Mih Khetto's Amphitheatre	Laurel gold, carved stone and blue
+subzone	818	tr0	The Vault of Steel	Cyan circuit paths and luminous blue lines
+subzone	819	tr0	The Vault of Wealth	Cyan circuit paths and luminous blue lines
+subzone	820	tr0	The Vault of Aether	Cyan circuit paths and luminous blue lines
+subzone	821	tr0	The Vault of Secrets	Cyan circuit paths and luminous blue lines
+subzone	833	tr0	Vault of Steel	Cyan circuit paths and luminous blue lines
+subzone	834	tr0	Vault of Wealth	Cyan circuit paths and luminous blue lines
+subzone	835	tr0	Vault of Aether	Cyan circuit paths and luminous blue lines
+subzone	836	tr0	Vault of Secrets	Cyan circuit paths and luminous blue lines
+subzone	996	al0	Sagolii Desert	Gold arches, purple inlay and blue minarets
+subzone	997	al0	Sagolii Dunes	Gold arches, purple inlay and blue minarets
+subzone	1149	ca0	Mist Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	1156	ca0	Mist South (Docks)	Weathered scroll, pirate crest and crossed weapons
+subzone	1167	lm0	Mist Beach Subdivision	Scalloped shell, kelp and flowers
+subzone	1199	ca0	Mist Docks Subdivision	Weathered scroll, pirate crest and crossed weapons
+subzone	1203	lm0	Mist Beach	Scalloped shell, kelp and flowers
+subzone	1244	ca0	Ferry Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	1245	ca0	Ferry Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	2809	ca0	Mercantile Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	2822	lk0	The Dawn Throne	Earth-toned sun and geometric tribal patterns
+subzone	2835	lk0	The Uyagir Caves	Earth-toned sun and geometric tribal patterns
+subzone	2840	al0	The Nhaama Desert	Gold arches, purple inlay and blue minarets
+subzone	2843	ca0	Mercantile Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	2844	ca0	Doman Enclave Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	2929	ca0	Pier #2 Ferry Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	2930	hb0	Airship Landing	Copper gears, chains and a tower
+subzone	2934	ca0	Ferry Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	3036	po0	The Forest of the Lost Shepherd	Honey pot, foliage and wood plank rows
+subzone	3074	lm0	Cracked Shell Beach	Scalloped shell, kelp and flowers
+subzone	3142	tt5	The Pristine Palace of Amh Malik	Ornate gilded wings and dark panel
+subzone	3167	po0	The Blind Forest of Yx'Maja	Honey pot, foliage and wood plank rows
+subzone	3194	eh0	Amaurot	Black and silver spikes and chains
+subzone	3195	lm0	The Ondo Cups	Scalloped shell, kelp and flowers
+subzone	3196	lm0	The Flounders' Floor	Scalloped shell, kelp and flowers
+subzone	3198	lm0	The Crock of Pearls	Scalloped shell, kelp and flowers
+subzone	3199	lm0	Where the Dry Return	Scalloped shell, kelp and flowers
+subzone	3204	eh0	The Polyleritae District	Black and silver spikes and chains
+subzone	3205	eh0	The Macarenses Angle	Black and silver spikes and chains
+subzone	3206	eh0	The Hall of Rhetoric	Black and silver spikes and chains
+subzone	3207	eh0	Bureau of the Architect	Black and silver spikes and chains
+subzone	3208	eh0	Bureau of the Administrator	Black and silver spikes and chains
+subzone	3209	eh0	Bureau of the Secretariat	Black and silver spikes and chains
+subzone	3210	hb1	The Capitol	Pale stone tower and silver ornament
+subzone	3301	lm0	The Western Kholusian Coast	Scalloped shell, kelp and flowers
+subzone	3328	tt0	Musica Universalis Markets	Amber town skyline and clockwork trim
+subzone	3372	hb0	Airship Launch	Copper gears, chains and a tower
+subzone	3516	tt5	Summer Ballroom	Ornate gilded wings and dark panel
+subzone	3535	tr0	Castrum Lacus Litore	Cyan circuit paths and luminous blue lines
+subzone	3540	tr0	Inner Castrum	Cyan circuit paths and luminous blue lines
+subzone	3546	hb0	Airship Landing	Copper gears, chains and a tower
+subzone	3581	tr0	Castrum Marinum Drydocks	Cyan circuit paths and luminous blue lines
+subzone	3699	tt5	The Ballroom	Ornate gilded wings and dark panel
+subzone	3839	po0	Mornveil Forest	Honey pot, foliage and wood plank rows
+subzone	3863	hb0	Airship Landing	Copper gears, chains and a tower
+subzone	3872	al0	West Balshahn Bazaar	Gold arches, purple inlay and blue minarets
+subzone	3873	al0	East Balshahn Bazaar	Gold arches, purple inlay and blue minarets
+subzone	3880	ca0	Yedlihmad	Weathered scroll, pirate crest and crossed weapons
+subzone	3950	hb1	The Watcher's Palace	Pale stone tower and silver ornament
+subzone	4007	hb0	Airship Landing	Copper gears, chains and a tower
+subzone	4059	ca0	Yedlihmad	Weathered scroll, pirate crest and crossed weapons
+subzone	4210	tt5	Royal Bedchambers	Ornate gilded wings and dark panel
+subzone	4212	tt5	Audience Chamber	Ornate gilded wings and dark panel
+subzone	4331	po0	Fragrant Forest	Honey pot, foliage and wood plank rows
+subzone	4434	bb0	Baron Castle	Silver filigree and curling rose vines
+subzone	4440	bb0	Baron Castle	Silver filigree and curling rose vines
+subzone	4477	lm0	Swiftstep Beach	Scalloped shell, kelp and flowers
+subzone	4644	tr0	Leynode Nine	Cyan circuit paths and luminous blue lines
+subzone	4647	tr0	Nexus Arcade	Cyan circuit paths and luminous blue lines
+subzone	4652	he0	The Arcadion	Laurel gold, carved stone and blue
+subzone	4671	hb2	Yoweya-hwitto Cemetery	Gothic black and gray spires
+subzone	4678	tt0	Yyasulani Station	Amber town skyline and clockwork trim
+subzone	4696	tt0	Canal Town	Amber town skyline and clockwork trim
+subzone	4697	tt2	Yesterland	Stars, yellow ribbons and a magic hat
+subzone	4698	po0	Windspath Gardens	Honey pot, foliage and wood plank rows
+subzone	4699	lk0	Asyle Volcane	Earth-toned sun and geometric tribal patterns
+subzone	4700	tr0	Leynode Mnemo	Cyan circuit paths and luminous blue lines
+subzone	4701	tr0	Meso Terminal	Cyan circuit paths and luminous blue lines
+subzone	4703	tt0	The Promenade	Amber town skyline and clockwork trim
+subzone	4707	tt2	Starglass	Stars, yellow ribbons and a magic hat
+subzone	4708	tt2	Bergmähr-Ring	Stars, yellow ribbons and a magic hat
+subzone	4709	tt2	Esperance Wheels	Stars, yellow ribbons and a magic hat
+subzone	4710	hb0	Air Cab Station	Copper gears, chains and a tower
+subzone	4714	po0	Blooms of Discovery	Honey pot, foliage and wood plank rows
+subzone	4715	po0	Joy of the Mu	Honey pot, foliage and wood plank rows
+subzone	4716	po0	Cleyra Museum of Nature	Honey pot, foliage and wood plank rows
+subzone	4719	lk0	Heatwells	Earth-toned sun and geometric tribal patterns
+subzone	4720	lk0	Opal Springs	Earth-toned sun and geometric tribal patterns
+subzone	4722	he0	Arena of Valor	Laurel gold, carved stone and blue
+subzone	4726	hb0	Dirigible Landing	Copper gears, chains and a tower
+subzone	4736	he0	The Arcadion	Laurel gold, carved stone and blue
+subzone	4738	tr0	Nexus Arcade	Cyan circuit paths and luminous blue lines
+subzone	5008	ca0	Hover Docks	Weathered scroll, pirate crest and crossed weapons
+subzone	5074	tt0	Canal Town South	Amber town skyline and clockwork trim
+subzone	5075	tt0	Canal Town North	Amber town skyline and clockwork trim
+subzone	5143	hb2	Castle Zvahl	Gothic black and gray spires
+subzone	5148	hb2	Castle Zvahl	Gothic black and gray spires
+subzone	5275	bb0	Preserved Castle Town	Silver filigree and curling rose vines
+subzone	5424	al0	Desert Burrow	Gold arches, purple inlay and blue minarets
+subzone	5460	al0	Desert Burrow	Gold arches, purple inlay and blue minarets
+territory	132	tt0	New Gridania	Town skyline, warm streets and lived-in spaces
+territory	133	tt0	Old Gridania	Town skyline, warm streets and lived-in spaces
+territory	144	tt2	The Gold Saucer	Starry entertainments and enchanted toys
+territory	180	lk0	Outer La Noscea	Open plains, geometric carved motifs and rugged trails
+territory	183	tt0	New Gridania	Town skyline, warm streets and lived-in spaces
+territory	238	tt0	Old Gridania	Town skyline, warm streets and lived-in spaces
+territory	250	he0	Wolves' Den Pier	Arenas, athletic trials and sacred competition
+territory	325	lk0	Outer La Noscea	Open plains, geometric carved motifs and rugged trails
+territory	388	tt2	Chocobo Square	Starry entertainments and enchanted toys
+territory	389	ca0	Chocobo Square	Palm-lined coastal racecourse at Costa del Sol
+territory	390	al0	Chocobo Square	Rocky desert track through Sagolii sandstone
+territory	391	po0	Chocobo Square	A wooded course through the Black Shroud
+territory	392	dc0	Sanctum of the Twelve	Rich courtly decoration and bright palace halls
+territory	393	dc0	Sanctum of the Twelve	Rich courtly decoration and bright palace halls
+territory	398	po0	The Dravanian Forelands	Woodland, enchanted gardens and storybook nature
+territory	402	tr0	Azys Lla	Allagan, imperial and electrope machinery
+territory	417	al0	Chocobo Square	Rocky desert track through Sagolii sandstone
+territory	456	dc0	Ruling Chamber	Rich courtly decoration and bright palace halls
+territory	457	hb1	Akh Afah Amphitheatre	Pale classical architecture, frost and crystal
+territory	459	tr0	Azys Lla	Allagan, imperial and electrope machinery
+territory	460	he0	Halatali	Arenas, athletic trials and sacred competition
+territory	464	po0	The Dravanian Forelands	Woodland, enchanted gardens and storybook nature
+territory	481	po0	The Dravanian Forelands	Woodland, enchanted gardens and storybook nature
+territory	482	po0	The Dravanian Forelands	Woodland, enchanted gardens and storybook nature
+territory	486	lk0	Outer La Noscea	Open plains, geometric carved motifs and rugged trails
+territory	504	tt5	The Eighteenth Floor	Ornate golden wings in opulent interiors
+territory	506	tt2	Chocobo Square	Starry entertainments and enchanted toys
+territory	613	lm0	The Ruby Sea	Submerged ruins, ocean and glittering waters
+territory	622	lk0	The Azim Steppe	Open plains, geometric carved motifs and rugged trails
+territory	635	he0	Rhalgr's Reach	Arenas, athletic trials and sacred competition
+territory	657	lm0	The Ruby Sea	Submerged ruins, ocean and glittering waters
+territory	658	tt3	The Interdimensional Rift	Instrument panels and computer control rooms
+territory	659	he0	Rhalgr's Reach	Arenas, athletic trials and sacred competition
+territory	673	hb1	Sohm Al	Crystal veins and the high mountain summit
+territory	676	tt2	The Great Gubal Library	Arcane books and magic
+territory	702	tr0	Aetherochemical Research Facility	Allagan, imperial and electrope machinery
+territory	704	lk0	Dalamud's Shadow	Rocky paths and boulders suspended above the mountains
+territory	721	bb0	Amdapor Keep	Gothic arches and dark manor ornament
+territory	726	lm0	The Ruby Sea	Submerged ruins, ocean and glittering waters
+territory	757	lm0	The Ruby Sea	Submerged ruins, ocean and glittering waters
+territory	814	ca0	Kholusia	Sea lanes, coastal towns and privateers
+territory	815	al0	Amh Araeng	Desert roads, bazaars and gilded sandstone
+territory	816	po0	Il Mheg	Woodland, enchanted gardens and storybook nature
+territory	817	po0	The Rak'tika Greatwood	Woodland, enchanted gardens and storybook nature
+territory	818	lm0	The Tempest	Undersea world, with Amaurot subzone exception
+territory	820	dc0	Eulmore	Rich courtly decoration and bright palace halls
+territory	832	tt2	The Gold Saucer	Starry entertainments and enchanted toys
+territory	863	dc0	Eulmore	Rich courtly decoration and bright palace halls
+territory	864	ca0	Kholusia	Sea lanes, coastal towns and privateers
+territory	865	tt0	Old Gridania	Town skyline, warm streets and lived-in spaces
+territory	869	po0	Il Mheg	Woodland, enchanted gardens and storybook nature
+territory	870	ca0	Kholusia	Sea lanes, coastal towns and privateers
+territory	871	po0	The Rak'tika Greatwood	Woodland, enchanted gardens and storybook nature
+territory	872	al0	Amh Araeng	Desert roads, bazaars and gilded sandstone
+territory	886	tt0	The Firmament	Restored residential district
+territory	956	hb0	Labyrinthos	Gears, industrial structures and ruined towers
+territory	958	hb0	Garlemald	Gears, industrial structures and ruined towers
+territory	959	hb1	Mare Lamentorum	Pale classical architecture, frost and crystal
+territory	962	hb1	Old Sharlayan	Pale classical architecture, frost and crystal
+territory	1055	po0	Unnamed Island	Woodland, enchanted gardens and storybook nature
+territory	1073	tt5	Elysion	Golden starry refuge
+territory	1094	nm0	Sneaky Hollow	Haunted spaces and crypts
+territory	1185	ca0	Tuliyollal	Sea lanes, coastal towns and privateers
+territory	1188	po0	Kozama'uka	Woodland, enchanted gardens and storybook nature
+territory	1189	po0	Yak T'el	Woodland, enchanted gardens and storybook nature
+territory	1190	lk0	Shaaloani	Open plains, geometric carved motifs and rugged trails
+territory	1191	hb0	Heritage Found	Gears, industrial structures and ruined towers
+territory	1192	tt5	Living Memory	Golden memory city with individual districts
+territory	1197	tt2	Blunderville Square	Starry entertainments and enchanted toys
+territory	1237	tr0	Sinus Ardorum	Allagan, imperial and electrope machinery
+territory	1253	nm1	Starlight Stalls	Seasonal festivities
+territory	1265	tt0	Lower Jeuno	Town skyline, warm streets and lived-in spaces
+territory	1291	tr0	Phaenna	Allagan, imperial and electrope machinery
+territory	1301	lk0	The Windward Wilds	Open, rocky hunting grounds on the plains of Shaaloani
+territory	1309	nm1	Starlight Stalls	Seasonal festivities
+territory	1310	tr0	Oizys	Allagan, imperial and electrope machinery
+territory	1319	tr0	Auxesia	Allagan, imperial and electrope machinery
+territory	1335	tt2	The Gold Saucer	Starry entertainments and enchanted toys
+territory	1336	lm0	Lilyswim	Submerged ruins, ocean and glittering waters
+territory	1339	tt2	First Board of the Unbroken	Starry entertainments and enchanted toys
+territory	1340	tt2	Second Board of the Unbroken	Starry entertainments and enchanted toys
+territory	1341	tt2	Third Board of the Unbroken	Starry entertainments and enchanted toys
+territory	1342	tt2	First Master's Board	Starry entertainments and enchanted toys
+territory	1343	tt2	Second Master's Board	Starry entertainments and enchanted toys
+territory	1359	tt2	The Gold Saucer	Starry entertainments and enchanted toys
+territory	1365	hb1	Unmoored Isle	The pale floating island above the clouds of the Fourth
+territory	1370	nm0	The Dire Deepcroft	Haunted spaces and crypts
+territory	1384	nm1	Starlight Stalls	Seasonal festivities

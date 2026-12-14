@@ -1,0 +1,33 @@
+Id	Code	Name	Role	Limited	Parent
+1	GLA	gladiator	1	False	1
+2	PGL	pugilist	2	False	2
+3	MRD	marauder	1	False	3
+4	LNC	lancer	2	False	4
+5	ARC	archer	3	False	5
+6	CNJ	conjurer	4	False	6
+7	THM	thaumaturge	3	False	7
+19	PLD	paladin	1	False	1
+20	MNK	monk	2	False	2
+21	WAR	warrior	1	False	3
+22	DRG	dragoon	2	False	4
+23	BRD	bard	3	False	5
+24	WHM	white mage	4	False	6
+25	BLM	black mage	3	False	7
+26	ACN	arcanist	3	False	26
+27	SMN	summoner	3	False	26
+28	SCH	scholar	4	False	26
+29	ROG	rogue	2	False	29
+30	NIN	ninja	2	False	29
+31	MCH	machinist	3	False	31
+32	DRK	dark knight	1	False	32
+33	AST	astrologian	4	False	33
+34	SAM	samurai	2	False	34
+35	RDM	red mage	3	False	35
+36	BLU	blue mage	3	True	36
+37	GNB	gunbreaker	1	False	37
+38	DNC	dancer	3	False	38
+39	RPR	reaper	2	False	39
+40	SGE	sage	4	False	40
+41	VPR	viper	2	False	41
+42	PCT	pictomancer	3	False	42
+43	BST	beastmaster	2	True	43

@@ -1,0 +1,117 @@
+{
+  "source": "se/se000.win32.scd",
+  "sourceSha256": "4452f604e5ce0df371f9c638fb3ca63e8625ae0d27d2bd4aae31013c80a5c1dc",
+  "output": "Signed 16-bit stereo PCM, 48000 Hz",
+  "clips": [
+    {
+      "cue": 1,
+      "track": 0,
+      "wave": 31,
+      "originalHz": 47988,
+      "adpcmSha256": "d8d285df562d3ea2aea42334ef97f9f7dfe2cbebd326897a37e53aa1437d2aa8",
+      "file": "cue-001.wav",
+      "frames": 46796,
+      "peak": 12489,
+      "events": [
+        "Move"
+      ],
+      "assignment": "Stock cursor change",
+      "sha256": "26524e9bfdb4e9197b5bb658eba27b576cbb13f6cc580f41b26d3beb9ad0e01e"
+    },
+    {
+      "cue": 2,
+      "track": 1,
+      "wave": 68,
+      "originalHz": 47997,
+      "adpcmSha256": "8190a13c4cfc08dc7f97054ca66c275640810a1e2614ff68df5202ca6b7ca135",
+      "file": "cue-002.wav",
+      "frames": 62500,
+      "peak": 17963,
+      "events": [
+        "Confirm",
+        "ReactionConfirm",
+        "Drive",
+        "Summon",
+        "Limit",
+        "LimitBreak"
+      ],
+      "assignment": "Stock accept. Shared for execution events in the overlay.",
+      "sha256": "cc9f3a5ab73291180ee26adf8b42ee4450b0f3dddfc92b30b149ed669a70dd1d"
+    },
+    {
+      "cue": 3,
+      "track": 2,
+      "wave": 174,
+      "originalHz": 48005,
+      "adpcmSha256": "758ee3305a0da19d7d738cdca1d3fe69e42638dd0829312e2edcc525ac5a91c1",
+      "file": "cue-003.wav",
+      "frames": 58234,
+      "peak": 10240,
+      "events": [
+        "Open"
+      ],
+      "assignment": "Stock menu transition",
+      "sha256": "4e6cf8c0272fab1ab35d1d66e7617e9eab623be818288e9195c1dd1763d4a4bb"
+    },
+    {
+      "cue": 4,
+      "track": 3,
+      "wave": 27,
+      "originalHz": 48013,
+      "adpcmSha256": "8a04243e1c170b5e889964ad0ff7d7806ae2843e583846c069674cbc84603bcf",
+      "file": "cue-004.wav",
+      "frames": 58417,
+      "peak": 9051,
+      "events": [
+        "Cancel"
+      ],
+      "assignment": "Stock cancel or back",
+      "sha256": "615aea0ec8b2418b583ab663a7f356fe6d38d0c8b622e589705059a884b03f77"
+    },
+    {
+      "cue": 5,
+      "track": 4,
+      "wave": 2,
+      "originalHz": 48002,
+      "adpcmSha256": "6b8fb82d70bf0b6c980e595a5e829f730e578721b423d97b3ac0e5987d2efb24",
+      "file": "cue-005.wav",
+      "frames": 63102,
+      "peak": 6782,
+      "events": [
+        "Unavailable"
+      ],
+      "assignment": "Stock disabled choice",
+      "sha256": "08cd1097455dc3f0b1444e0f44d99175c8bd4a5d19aa0b0bd86d98edf7f5cc59"
+    },
+    {
+      "cue": 20,
+      "track": 20,
+      "wave": 32,
+      "originalHz": 48010,
+      "adpcmSha256": "f90bb560246e13243425bed9b17445eb0b402081d2592588aadedcc63cd3d3a4",
+      "file": "cue-020.wav",
+      "frames": 47863,
+      "peak": 6841,
+      "events": [
+        "Page"
+      ],
+      "assignment": "Stock command page swap, preserving cursor row",
+      "sha256": "59aedfd7846ce2608ac4fb017a71a6f5c99cb3338b30f027606aaae55d4f506f"
+    },
+    {
+      "cue": 32,
+      "track": 37,
+      "wave": 64,
+      "originalHz": 47998,
+      "adpcmSha256": "4aacda9b64bb6a0abf6707f79ac2748c630acb8e1ab75efd2533860a45e3803b",
+      "file": "cue-032.wav",
+      "frames": 82212,
+      "peak": 12592,
+      "events": [
+        "ReactionReady"
+      ],
+      "assignment": "Borrowed from the rising gauge in the KH2 HUD. Reaction assignment provisional.",
+      "sha256": "93bf8502f0623f985513ffefbbfdfe8c11f4f2993fc14b4c77d65af43a29c78d"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "Author": "Aqua-Forsberg, based on Gotest / Arrenton",
+  "Name": "Kingdom Hearts Party Edition",
+  "InternalName": "KingdomHeartsPartyPlugin",
+  "Description": "Kingdom Hearts II-style HUD for Final Fantasy XIV with a reactive command menu, player gauges and up to seven clickable party portraits. Supports cross-world parties, separate light and full party layouts, and custom action labels. Settings are available through /khpartyconfig.",
+  "RepoUrl": "https://github.com/Aqua-Forsberg/KHparty-plugin",
+  "Punchline": "A reactive KH2 command menu, party rings and portraits.",
+  "Changelog": "Sprint, Teleport and Return appear as Reaction Commands on press, including Sprint in PvP. During casts, the meter follows cast progress and the triangle pulses with animations enabled. The current command page stays selected.",
+  "AcceptsFeedback": false,
+  "Tags": [ "ui", "kh", "healthbar", "party", "portraits" ]
+}

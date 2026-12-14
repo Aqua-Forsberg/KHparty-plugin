@@ -1,0 +1,1291 @@
+territory	territory name	duty	duty name	region	region name	base rule	rule ID	theme	theme name	in use
+1		0		0		default	0	zz0	Classic	no
+2		0		0		default	0	zz0	Classic	no
+3		0		0		default	0	zz0	Classic	no
+4		0		0		default	0	zz0	Classic	no
+5		0		0		default	0	zz0	Classic	no
+6		0		0		default	0	zz0	Classic	no
+7		0		0		default	0	zz0	Classic	no
+8		0		0		default	0	zz0	Classic	no
+9		0		0		default	0	zz0	Classic	no
+10		0		0		default	0	zz0	Classic	no
+11		0		0		default	0	zz0	Classic	no
+12		0		0		default	0	zz0	Classic	no
+13		0		0		default	0	zz0	Classic	no
+14		0		0		default	0	zz0	Classic	no
+15		0		0		default	0	zz0	Classic	no
+16		0		0		default	0	zz0	Classic	no
+17		0		0		default	0	zz0	Classic	no
+18		0		0		default	0	zz0	Classic	no
+19		0		0		default	0	zz0	Classic	no
+20		0		0		default	0	zz0	Classic	no
+21		0		0		default	0	zz0	Classic	no
+22		0		0		default	0	zz0	Classic	no
+24		0		0		default	0	zz0	Classic	no
+25		0		0		default	0	zz0	Classic	no
+26		0		0		default	0	zz0	Classic	no
+27		0		0		default	0	zz0	Classic	no
+28		0		0		default	0	zz0	Classic	no
+29		0		0		default	0	zz0	Classic	no
+30		0		0		default	0	zz0	Classic	no
+31		0		0		default	0	zz0	Classic	no
+128	Limsa Lominsa Upper Decks	0		22	La Noscea	region	22	ca0	Port Royal	yes
+129	Limsa Lominsa Lower Decks	0		22	La Noscea	region	22	ca0	Port Royal	yes
+130	Ul'dah - Steps of Nald	0		24	Thanalan	region	24	al0	Agrabah	yes
+131	Ul'dah - Steps of Thal	0		24	Thanalan	region	24	al0	Agrabah	yes
+132	New Gridania	0		23	The Black Shroud	territory	132	tt0	Twilight Town	yes
+133	Old Gridania	0		23	The Black Shroud	territory	133	tt0	Twilight Town	yes
+134	Middle La Noscea	0		22	La Noscea	region	22	ca0	Port Royal	yes
+135	Lower La Noscea	0		22	La Noscea	region	22	ca0	Port Royal	yes
+136	Mist	0		22	La Noscea	region	22	ca0	Port Royal	yes
+137	Eastern La Noscea	0		22	La Noscea	region	22	ca0	Port Royal	yes
+138	Western La Noscea	0		22	La Noscea	region	22	ca0	Port Royal	yes
+139	Upper La Noscea	0		22	La Noscea	region	22	ca0	Port Royal	yes
+140	Western Thanalan	0		24	Thanalan	region	24	al0	Agrabah	yes
+141	Central Thanalan	0		24	Thanalan	region	24	al0	Agrabah	yes
+142	Halatali	81	the Dragon's Neck	24	Thanalan	duty	81	he0	Olympus Coliseum	yes
+143		0		0		default	0	zz0	Classic	no
+144	The Gold Saucer	0		24	Thanalan	territory	144	tt2	Twilight Town • sorcerer	yes
+145	Eastern Thanalan	0		24	Thanalan	region	24	al0	Agrabah	yes
+146	Southern Thanalan	0		24	Thanalan	region	24	al0	Agrabah	yes
+147	Northern Thanalan	0		24	Thanalan	region	24	al0	Agrabah	yes
+148	Central Shroud	0		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+149	The Feasting Grounds	128		22	La Noscea	scene	149	he0	Olympus Coliseum	yes
+150		0		0		default	0	zz0	Classic	no
+151	The World of Darkness	111	the World of Darkness	26	Mor Dhona	duty	111	hb2	Hollow Bastion • dark	yes
+152	East Shroud	0		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+153	South Shroud	0		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+154	North Shroud	0		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+155	Coerthas Central Highlands	0		25	Coerthas	region	25	bb0	Beast's Castle	yes
+156	Mor Dhona	0		26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+157		0		0		default	0	zz0	Classic	no
+158		0		0		default	0	zz0	Classic	no
+159	The Wanderer's Palace	10	the Wanderer's Palace	22	La Noscea	duty	10	hb0	Hollow Bastion	yes
+160	Pharos Sirius	17	Pharos Sirius	22	La Noscea	duty	17	ca0	Port Royal	yes
+161		0		0		default	0	zz0	Classic	no
+162		0		0		default	0	zz0	Classic	no
+163		0		0		default	0	zz0	Classic	no
+164		0		0		default	0	zz0	Classic	no
+166		0		0		default	0	zz0	Classic	no
+167	Amdapor Keep	14	Amdapor Keep	23	The Black Shroud	duty	14	bb0	Beast's Castle	yes
+168		0		0		default	0	zz0	Classic	no
+169		0		0		default	0	zz0	Classic	no
+170		0		0		default	0	zz0	Classic	no
+171	Dzemael Darkhold	13	Dzemael Darkhold	25	Coerthas	duty	13	bb0	Beast's Castle	yes
+172	Aurum Vale	5	the Aurum Vale	25	Coerthas	duty	5	dc1	Disney Castle • dark	yes
+174	Labyrinth of the Ancients	92	the Labyrinth of the Ancients	26	Mor Dhona	duty	92	tr0	Space Paranoids	yes
+175		0		0		default	0	zz0	Classic	no
+176	Mordion Gaol	0		148		default	0	zz0	Classic	yes
+177	Mizzenmast Inn	0		22	La Noscea	scene	177	ca0	Port Royal	yes
+178	The Hourglass	0		24	Thanalan	scene	178	tt5	Twilight Town • gold	yes
+179	The Roost	0		23	The Black Shroud	scene	179	po0	Hundred Acre Wood	yes
+180	Outer La Noscea	0		22	La Noscea	territory	180	lk0	Pride Lands	yes
+181	Limsa Lominsa	0		22	La Noscea	region	22	ca0	Port Royal	yes
+182	Ul'dah - Steps of Nald	0		24	Thanalan	region	24	al0	Agrabah	yes
+183	New Gridania	0		23	The Black Shroud	territory	183	tt0	Twilight Town	yes
+184		0		0		default	0	zz0	Classic	no
+185		0		0		default	0	zz0	Classic	no
+186		0		0		default	0	zz0	Classic	no
+187		0		0		default	0	zz0	Classic	no
+188	The Wanderer's Palace	30	the Wanderer's Palace (Hard)	22	La Noscea	duty	30	hb0	Hollow Bastion	yes
+189	Amdapor Keep	29	Amdapor Keep (Hard)	23	The Black Shroud	duty	29	bb0	Beast's Castle	yes
+190	Central Shroud	43	Under the Armor	23	The Black Shroud	duty	43	nm0	Halloween Town	yes
+191	East Shroud	46	Pulling Poison Posies	23	The Black Shroud	duty	46	po0	Hundred Acre Wood	yes
+192	South Shroud	47	Stinging Back	23	The Black Shroud	duty	47	po0	Hundred Acre Wood	yes
+193	IC-06 Central Decks	107	the Final Coil of Bahamut - Turn 1	24	Thanalan	duty	107	tr0	Space Paranoids	yes
+194	IC-06 Regeneration Grid	108	the Final Coil of Bahamut - Turn 2	24	Thanalan	duty	108	tr0	Space Paranoids	yes
+195	IC-06 Main Bridge	109	the Final Coil of Bahamut - Turn 3	24	Thanalan	duty	109	tt3	Twilight Town • terminal	yes
+196	The Burning Heart	110	the Final Coil of Bahamut - Turn 4	24	Thanalan	duty	110	he1	Underworld	yes
+197		0		0		default	0	zz0	Classic	no
+198	Command Room	0		22	La Noscea	region	22	ca0	Port Royal	yes
+199		0		0		default	0	zz0	Classic	no
+200		0		0		default	0	zz0	Classic	no
+201		0		0		default	0	zz0	Classic	no
+202		0		0		default	0	zz0	Classic	no
+203		0		0		default	0	zz0	Classic	no
+204	Seat of the First Bow	0		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+205	Lotus Stand	0		23	The Black Shroud	scene	205	po0	Hundred Acre Wood	yes
+206		0		0		default	0	zz0	Classic	no
+207		0		0		default	0	zz0	Classic	no
+208		0		0		default	0	zz0	Classic	no
+209		0		0		default	0	zz0	Classic	no
+210	Heart of the Sworn	0		24	Thanalan	scene	210	he1	Underworld	yes
+211		0		0		default	0	zz0	Classic	no
+212	The Waking Sands	0		24	Thanalan	scene	212	al0	Agrabah	yes
+213		0		0		default	0	zz0	Classic	no
+214	Middle La Noscea	42	Basic Training: Enemy Parties	22	La Noscea	duty	42	lk0	Pride Lands	yes
+215	Western Thanalan	44	Basic Training: Enemy Strongholds	24	Thanalan	duty	44	po0	Hundred Acre Wood	yes
+216	Central Thanalan	45	Hero on the Half Shell	24	Thanalan	duty	45	al0	Agrabah	yes
+217		0		0		default	0	zz0	Classic	no
+218		0		0		default	0	zz0	Classic	no
+219	Central Shroud	49	Flicking Sticks and Taking Names	23	The Black Shroud	duty	49	po0	Hundred Acre Wood	yes
+220	South Shroud	48	All's Well that Ends in the Well	23	The Black Shroud	duty	48	po0	Hundred Acre Wood	yes
+221	Upper La Noscea	50	More than a Feeler	22	La Noscea	duty	50	lm0	Atlantica	yes
+222	Lower La Noscea	51	Annoy the Void	22	La Noscea	duty	51	he1	Underworld	yes
+223	Coerthas Central Highlands	52	Shadow and Claw	25	Coerthas	duty	52	hb1	Hollow Bastion • white	yes
+224		0		0		default	0	zz0	Classic	no
+225	Central Shroud	297		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+226	Central Shroud	298		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+227	Central Shroud	299		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+228	North Shroud	302		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+229	South Shroud	303		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+230	Central Shroud	304		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+231	South Shroud	305		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+232	South Shroud	311		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+233	Central Shroud	296		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+234	East Shroud	300		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+235	South Shroud	301		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+236	South Shroud	306		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+237	Central Shroud	307		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+238	Old Gridania	308		23	The Black Shroud	territory	238	tt0	Twilight Town	yes
+239	Central Shroud	309		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+240	North Shroud	310		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+241	Upper Aetheroacoustic Exploratory Site	93	the Binding Coil of Bahamut - Turn 1	22	La Noscea	duty	93	tr0	Space Paranoids	yes
+242	Lower Aetheroacoustic Exploratory Site	94	the Binding Coil of Bahamut - Turn 2	22	La Noscea	duty	94	tr0	Space Paranoids	yes
+243	The Ragnarok	95	the Binding Coil of Bahamut - Turn 3	22	La Noscea	duty	95	tr0	Space Paranoids	yes
+244	Ragnarok Drive Cylinder	96	the Binding Coil of Bahamut - Turn 4	22	La Noscea	duty	96	tr0	Space Paranoids	yes
+245	Ragnarok Central Core	97	the Binding Coil of Bahamut - Turn 5	22	La Noscea	duty	97	tr0	Space Paranoids	yes
+246	IC-04 Main Bridge	0		24	Thanalan	scene	246	tt3	Twilight Town • terminal	yes
+247	Ragnarok Main Bridge	0		22	La Noscea	scene	247	tt3	Twilight Town • terminal	yes
+248	Central Thanalan	312		24	Thanalan	region	24	al0	Agrabah	yes
+249	Lower La Noscea	313		22	La Noscea	region	22	ca0	Port Royal	yes
+250	Wolves' Den Pier	0		22	La Noscea	territory	250	he0	Olympus Coliseum	yes
+251	Ul'dah - Steps of Nald	323		24	Thanalan	region	24	al0	Agrabah	yes
+252	Middle La Noscea	332		22	La Noscea	region	22	ca0	Port Royal	yes
+253	Central Thanalan	314		24	Thanalan	region	24	al0	Agrabah	yes
+254	Ul'dah - Steps of Nald	315		24	Thanalan	region	24	al0	Agrabah	yes
+255	Western Thanalan	316		24	Thanalan	region	24	al0	Agrabah	yes
+256	Eastern Thanalan	317		24	Thanalan	region	24	al0	Agrabah	yes
+257	Eastern Thanalan	318		24	Thanalan	region	24	al0	Agrabah	yes
+258	Central Thanalan	319		24	Thanalan	region	24	al0	Agrabah	yes
+259	Ul'dah - Steps of Nald	320		24	Thanalan	region	24	al0	Agrabah	yes
+260	Southern Thanalan	321		24	Thanalan	region	24	al0	Agrabah	yes
+261	Southern Thanalan	322		24	Thanalan	region	24	al0	Agrabah	yes
+262	Lower La Noscea	328		22	La Noscea	region	22	ca0	Port Royal	yes
+263	Western La Noscea	329		22	La Noscea	region	22	ca0	Port Royal	yes
+264	Lower La Noscea	330		22	La Noscea	region	22	ca0	Port Royal	yes
+265	Lower La Noscea	331		22	La Noscea	region	22	ca0	Port Royal	yes
+266	Eastern Thanalan	324		24	Thanalan	region	24	al0	Agrabah	yes
+267	Western Thanalan	325		24	Thanalan	region	24	al0	Agrabah	yes
+268	Eastern Thanalan	326		24	Thanalan	region	24	al0	Agrabah	yes
+269	Western Thanalan	327		24	Thanalan	region	24	al0	Agrabah	yes
+270	Central Thanalan	335		24	Thanalan	region	24	al0	Agrabah	yes
+271	Central Thanalan	336		24	Thanalan	region	24	al0	Agrabah	yes
+272	Middle La Noscea	333		22	La Noscea	region	22	ca0	Port Royal	yes
+273	Western Thanalan	337		24	Thanalan	region	24	al0	Agrabah	yes
+274	Ul'dah - Steps of Nald	338		24	Thanalan	region	24	al0	Agrabah	yes
+275	Eastern Thanalan	339		24	Thanalan	region	24	al0	Agrabah	yes
+276	Hall of Summoning	0		148		default	0	zz0	Classic	yes
+277	East Shroud	340		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+278	Western Thanalan	341		24	Thanalan	region	24	al0	Agrabah	yes
+279	Lower La Noscea	342		22	La Noscea	region	22	ca0	Port Royal	yes
+280	Western La Noscea	334		22	La Noscea	region	22	ca0	Port Royal	yes
+281	The Whorleater	72	the Whorleater (Hard)	22	La Noscea	duty	72	ca0	Port Royal	yes
+282	Private Cottage - Mist	0		22	La Noscea	scene	282	ca0	Port Royal	yes
+283	Private House - Mist	0		22	La Noscea	scene	283	ca0	Port Royal	yes
+284	Private Mansion - Mist	0		22	La Noscea	scene	284	ca0	Port Royal	yes
+285	Middle La Noscea	345		22	La Noscea	region	22	ca0	Port Royal	yes
+286	Rhotano Sea	346		22	La Noscea	region	22	ca0	Port Royal	yes
+287	Lower La Noscea	347		22	La Noscea	region	22	ca0	Port Royal	yes
+288	Rhotano Sea	348		22	La Noscea	region	22	ca0	Port Royal	yes
+289	East Shroud	349		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+290	East Shroud	355		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+291	South Shroud	356		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+292	Bowl of Embers	59	the Bowl of Embers (Hard)	24	Thanalan	duty	59	he1	Underworld	yes
+293	The Navel	60	the Navel (Hard)	22	La Noscea	duty	60	he1	Underworld	yes
+294	The Howling Eye	61	the Howling Eye (Hard)	25	Coerthas	duty	61	hb1	Hollow Bastion • white	yes
+295	Bowl of Embers	63	the Bowl of Embers (Extreme)	24	Thanalan	duty	63	he1	Underworld	yes
+296	The Navel	64	the Navel (Extreme)	22	La Noscea	duty	64	he1	Underworld	yes
+297	The Howling Eye	65	the Howling Eye (Extreme)	25	Coerthas	duty	65	hb1	Hollow Bastion • white	yes
+298	Coerthas Central Highlands	53	Long Live the Queen	25	Coerthas	duty	53	hb1	Hollow Bastion • white	yes
+299	Mor Dhona	54	Ward Up	26	Mor Dhona	duty	54	eh0	The World That Never Was	yes
+300	Mor Dhona	55	Solemn Trinity	26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+301	Coerthas Central Highlands	343		25	Coerthas	region	25	bb0	Beast's Castle	yes
+302	Coerthas Central Highlands	344		25	Coerthas	region	25	bb0	Beast's Castle	yes
+303	East Shroud	350		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+304	Coerthas Central Highlands	351		25	Coerthas	region	25	bb0	Beast's Castle	yes
+305	Mor Dhona	352		26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+306	Southern Thanalan	353		24	Thanalan	region	24	al0	Agrabah	yes
+307	Lower La Noscea	354		22	La Noscea	region	22	ca0	Port Royal	yes
+308	Mor Dhona	357		26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+309	Mor Dhona	358		26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+310	Eastern La Noscea	359		22	La Noscea	region	22	ca0	Port Royal	yes
+311	Eastern La Noscea	360		22	La Noscea	region	22	ca0	Port Royal	yes
+312	Southern Thanalan	361		24	Thanalan	region	24	al0	Agrabah	yes
+313	Coerthas Central Highlands	362		25	Coerthas	region	25	bb0	Beast's Castle	yes
+314	Central Thanalan	363		24	Thanalan	region	24	al0	Agrabah	yes
+315	Mor Dhona	364		26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+316	Coerthas Central Highlands	365		25	Coerthas	region	25	bb0	Beast's Castle	yes
+317	South Shroud	366		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+318	Southern Thanalan	367		24	Thanalan	region	24	al0	Agrabah	yes
+319	Central Shroud	368		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+320	Central Shroud	369		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+321	North Shroud	370		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+322	Coerthas Central Highlands	371		25	Coerthas	region	25	bb0	Beast's Castle	yes
+323	Southern Thanalan	372		24	Thanalan	region	24	al0	Agrabah	yes
+324	North Shroud	373		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+325	Outer La Noscea	374		22	La Noscea	territory	325	lk0	Pride Lands	yes
+326	Mor Dhona	375		26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+327	Eastern La Noscea	376		22	La Noscea	region	22	ca0	Port Royal	yes
+328	Upper La Noscea	377		22	La Noscea	region	22	ca0	Port Royal	yes
+329	The Wanderer's Palace	378		22	La Noscea	scene	329	hb0	Hollow Bastion	yes
+330	Western La Noscea	379		22	La Noscea	region	22	ca0	Port Royal	yes
+331	The Howling Eye	0		25	Coerthas	scene	331	hb1	Hollow Bastion • white	yes
+332		0		0		default	0	zz0	Classic	no
+333		0		0		default	0	zz0	Classic	no
+334		0		0		default	0	zz0	Classic	no
+335	Mor Dhona	0		26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+336		0		0		default	0	zz0	Classic	no
+337		0		0		default	0	zz0	Classic	no
+338	Eorzean Subterrane	0		24	Thanalan	scene	338	tr0	Space Paranoids	yes
+339	Mist	0		22	La Noscea	region	22	ca0	Port Royal	yes
+340	The Lavender Beds	0		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+341	The Goblet	0		24	Thanalan	region	24	al0	Agrabah	yes
+342	Private Cottage - The Lavender Beds	0		23	The Black Shroud	scene	342	po0	Hundred Acre Wood	yes
+343	Private House - The Lavender Beds	0		23	The Black Shroud	scene	343	po0	Hundred Acre Wood	yes
+344	Private Mansion - The Lavender Beds	0		23	The Black Shroud	scene	344	po0	Hundred Acre Wood	yes
+345	Private Cottage - The Goblet	0		24	Thanalan	scene	345	al0	Agrabah	yes
+346	Private House - The Goblet	0		24	Thanalan	scene	346	al0	Agrabah	yes
+347	Private Mansion - The Goblet	0		24	Thanalan	scene	347	al0	Agrabah	yes
+348	Porta Decumana	68	the Minstrel's Ballad: Ultima's Bane	24	Thanalan	duty	68	tr0	Space Paranoids	yes
+349	Copperbell Mines	18	Copperbell Mines (Hard)	24	Thanalan	duty	18	dc1	Disney Castle • dark	yes
+350	Haukke Manor	19	Haukke Manor (Hard)	23	The Black Shroud	duty	19	bb0	Beast's Castle	yes
+351	The Rising Stones	0		26	Mor Dhona	scene	351	dc0	Disney Castle	yes
+352		0		0		default	0	zz0	Classic	no
+353	Kugane Ohashi	70	Special Event I	2401	Othard	duty	70	mu0	Land of Dragons	yes
+354	The Dancing Plague	71	Special Event II	2950	Norvrandt	duty	71	tt2	Twilight Town • sorcerer	yes
+355	Dalamud's Shadow	98	the Second Coil of Bahamut - Turn 1	23	The Black Shroud	duty	98	lk0	Pride Lands	yes
+356	The Outer Coil	99	the Second Coil of Bahamut - Turn 2	23	The Black Shroud	duty	99	tr0	Space Paranoids	yes
+357	Central Decks	100	the Second Coil of Bahamut - Turn 3	23	The Black Shroud	duty	100	tr0	Space Paranoids	yes
+358	The Holocharts	101	the Second Coil of Bahamut - Turn 4	23	The Black Shroud	duty	101	eh0	The World That Never Was	yes
+359	The Whorleater	73	the Whorleater (Extreme)	22	La Noscea	duty	73	ca0	Port Royal	yes
+360	Halatali	21	Halatali (Hard)	24	Thanalan	duty	21	he0	Olympus Coliseum	yes
+361	Hullbreaker Isle	23	Hullbreaker Isle	22	La Noscea	duty	23	ca0	Port Royal	yes
+362	Brayflox's Longstop	20	Brayflox's Longstop (Hard)	22	La Noscea	duty	20	po0	Hundred Acre Wood	yes
+363	The Lost City of Amdapor	22	the Lost City of Amdapor	23	The Black Shroud	duty	22	bb0	Beast's Castle	yes
+364	Thornmarch	67	Thornmarch (Extreme)	23	The Black Shroud	duty	67	po0	Hundred Acre Wood	yes
+365	Stone Vigil	25	the Stone Vigil (Hard)	25	Coerthas	duty	25	bb0	Beast's Castle	yes
+366	Griffin Crossing	76	Battle on the Big Bridge	25	Coerthas	region	25	bb0	Beast's Castle	yes
+367	The Sunken Temple of Qarn	26	the Sunken Temple of Qarn (Hard)	24	Thanalan	duty	26	al0	Agrabah	yes
+368	The Weeping Saint	74	A Relic Reborn: the Chimera	25	Coerthas	duty	74	hb1	Hollow Bastion • white	yes
+369	Hall of the Bestiarii	75	A Relic Reborn: the Hydra	24	Thanalan	duty	75	he0	Olympus Coliseum	yes
+370	Main Bridge	0		23	The Black Shroud	scene	370	tt3	Twilight Town • terminal	yes
+371		0		0		default	0	zz0	Classic	no
+372	Syrcus Tower	102	Syrcus Tower	26	Mor Dhona	duty	102	hb1	Hollow Bastion • white	yes
+373	The Tam-Tara Deepcroft	24	the Tam-Tara Deepcroft (Hard)	23	The Black Shroud	duty	24	nm0	Halloween Town	yes
+374	The Striking Tree	77	the Striking Tree (Hard)	23	The Black Shroud	duty	77	po0	Hundred Acre Wood	yes
+375	The Striking Tree	78	the Striking Tree (Extreme)	23	The Black Shroud	duty	78	po0	Hundred Acre Wood	yes
+376	Carteneau Flats: Borderland Ruins	127	the Borderland Ruins (Secure)	26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+377	Akh Afah Amphitheatre	79	the Akh Afah Amphitheatre (Hard)	25	Coerthas	duty	79	hb1	Hollow Bastion • white	yes
+378	Akh Afah Amphitheatre	80	the Akh Afah Amphitheatre (Extreme)	25	Coerthas	duty	80	hb1	Hollow Bastion • white	yes
+379	Mor Dhona	380		26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+380	Dalamud's Shadow	103	the Second Coil of Bahamut (Savage) - Turn 1	23	The Black Shroud	duty	103	lk0	Pride Lands	yes
+381	The Outer Coil	104	the Second Coil of Bahamut (Savage) - Turn 2	23	The Black Shroud	duty	104	tr0	Space Paranoids	yes
+382	Central Decks	105	the Second Coil of Bahamut (Savage) - Turn 3	23	The Black Shroud	duty	105	tr0	Space Paranoids	yes
+383	The Holocharts	106	the Second Coil of Bahamut (Savage) - Turn 4	23	The Black Shroud	duty	106	eh0	The World That Never Was	yes
+384	Private Chambers - Mist	0		22	La Noscea	scene	384	ca0	Port Royal	yes
+385	Private Chambers - The Lavender Beds	0		23	The Black Shroud	scene	385	po0	Hundred Acre Wood	yes
+386	Private Chambers - The Goblet	0		24	Thanalan	scene	386	al0	Agrabah	yes
+387	Sastasha	28	Sastasha (Hard)	22	La Noscea	duty	28	ca0	Port Royal	yes
+388	Chocobo Square	0		24	Thanalan	territory	388	tt2	Twilight Town • sorcerer	yes
+389	Chocobo Square	0		22	La Noscea	territory	389	ca0	Port Royal	yes
+390	Chocobo Square	0		24	Thanalan	territory	390	al0	Agrabah	yes
+391	Chocobo Square	0		23	The Black Shroud	territory	391	po0	Hundred Acre Wood	yes
+392	Sanctum of the Twelve	0		23	The Black Shroud	territory	392	dc0	Disney Castle	yes
+393	Sanctum of the Twelve	0		23	The Black Shroud	territory	393	dc0	Disney Castle	yes
+394	South Shroud	82	Urth's Fount	23	The Black Shroud	duty	82	po0	Hundred Acre Wood	yes
+395	Intercessory	0		25	Coerthas	region	25	bb0	Beast's Castle	yes
+396	Amdapor Keep	85	Battle in the Big Keep	23	The Black Shroud	duty	85	bb0	Beast's Castle	yes
+397	Coerthas Western Highlands	0		25	Coerthas	region	25	bb0	Beast's Castle	yes
+398	The Dravanian Forelands	0		498	Dravania	territory	398	po0	Hundred Acre Wood	yes
+399	The Dravanian Hinterlands	0		498	Dravania	region	498	hb0	Hollow Bastion	yes
+400	The Churning Mists	0		498	Dravania	region	498	hb0	Hollow Bastion	yes
+401	The Sea of Clouds	0		497	Abalathia's Spine	region	497	hb1	Hollow Bastion • white	yes
+402	Azys Lla	0		497	Abalathia's Spine	territory	402	tr0	Space Paranoids	yes
+403	Ala Mhigo	282	Return of the Bull	2400	Gyr Abania	duty	282	dc0	Disney Castle	yes
+404	Limsa Lominsa Lower Decks	381		22	La Noscea	region	22	ca0	Port Royal	yes
+405	Western La Noscea	382		22	La Noscea	region	22	ca0	Port Royal	yes
+406	Western La Noscea	383		22	La Noscea	region	22	ca0	Port Royal	yes
+407	Rhotano Sea	384		22	La Noscea	region	22	ca0	Port Royal	yes
+408	Eastern La Noscea	385		22	La Noscea	region	22	ca0	Port Royal	yes
+409	Limsa Lominsa Upper Decks	386		22	La Noscea	region	22	ca0	Port Royal	yes
+410	Northern Thanalan	387		24	Thanalan	region	24	al0	Agrabah	yes
+411	Eastern La Noscea	388		22	La Noscea	region	22	ca0	Port Royal	yes
+412	Upper La Noscea	389		22	La Noscea	region	22	ca0	Port Royal	yes
+413	Western La Noscea	390		22	La Noscea	region	22	ca0	Port Royal	yes
+414	Eastern La Noscea	391		22	La Noscea	region	22	ca0	Port Royal	yes
+415	Lower La Noscea	392		22	La Noscea	region	22	ca0	Port Royal	yes
+416		0		0		default	0	zz0	Classic	no
+417	Chocobo Square	0		24	Thanalan	territory	417	al0	Agrabah	yes
+418	Foundation	0		25	Coerthas	region	25	bb0	Beast's Castle	yes
+419	The Pillars	0		25	Coerthas	region	25	bb0	Beast's Castle	yes
+420	Neverreap	33	Neverreap	497	Abalathia's Spine	duty	33	hb1	Hollow Bastion • white	yes
+421		0		0		default	0	zz0	Classic	no
+422		0		0		default	0	zz0	Classic	no
+423	Company Workshop - Mist	0		22	La Noscea	scene	423	ca0	Port Royal	yes
+424	Company Workshop - The Goblet	0		24	Thanalan	scene	424	hb0	Hollow Bastion	yes
+425	Company Workshop - The Lavender Beds	0		23	The Black Shroud	scene	425	hb0	Hollow Bastion	yes
+426	The Chrysalis	84	the Chrysalis	26	Mor Dhona	duty	84	eh0	The World That Never Was	yes
+427	Saint Endalim's Scholasticate	0		25	Coerthas	scene	427	bb0	Beast's Castle	yes
+428	Seat of the Lord Commander	0		25	Coerthas	region	25	bb0	Beast's Castle	yes
+429	Cloud Nine	0		25	Coerthas	scene	429	tt4	Twilight Town • silver	yes
+430	The Fractal Continuum	35	the Fractal Continuum	497	Abalathia's Spine	duty	35	tr0	Space Paranoids	yes
+431	Seal Rock	130	Seal Rock (Seize)	22	La Noscea	duty	130	ca0	Port Royal	yes
+432	Thok ast Thok	86	Thok ast Thok (Hard)	498	Dravania	duty	86	he1	Underworld	yes
+433	Fortemps Manor	0		25	Coerthas	scene	433	bb0	Beast's Castle	yes
+434		0		0		default	0	zz0	Classic	no
+435		0		0		default	0	zz0	Classic	no
+436	The Limitless Blue	88	the Limitless Blue (Hard)	497	Abalathia's Spine	duty	88	hb1	Hollow Bastion • white	yes
+437	Singularity Reactor	90	the Singularity Reactor	497	Abalathia's Spine	duty	90	tr0	Space Paranoids	yes
+438		0		0		default	0	zz0	Classic	no
+439	The Lightfeather Proving Grounds	0		25	Coerthas	scene	439	he0	Olympus Coliseum	yes
+440	Ruling Chamber	0		25	Coerthas	scene	440	dc0	Disney Castle	yes
+441		0		0		default	0	zz0	Classic	no
+442	The Fist of the Father	112	Alexander - The Fist of the Father	498	Dravania	duty	112	hb0	Hollow Bastion	yes
+443	The Cuff of the Father	113	Alexander - The Cuff of the Father	498	Dravania	duty	113	hb0	Hollow Bastion	yes
+444	The Arm of the Father	114	Alexander - The Arm of the Father	498	Dravania	duty	114	hb0	Hollow Bastion	yes
+445	The Burden of the Father	115	Alexander - The Burden of the Father	498	Dravania	duty	115	hb0	Hollow Bastion	yes
+446	Thok ast Thok	87	Thok ast Thok (Extreme)	498	Dravania	duty	87	he1	Underworld	yes
+447	The Limitless Blue	89	the Limitless Blue (Extreme)	497	Abalathia's Spine	duty	89	hb1	Hollow Bastion • white	yes
+448	Singularity Reactor	91	the Minstrel's Ballad: Thordan's Reign	497	Abalathia's Spine	duty	91	tr0	Space Paranoids	yes
+449	The Fist of the Father	116	Alexander - The Fist of the Father (Savage)	498	Dravania	duty	116	hb0	Hollow Bastion	yes
+450	The Cuff of the Father	117	Alexander - The Cuff of the Father (Savage)	498	Dravania	duty	117	hb0	Hollow Bastion	yes
+451	The Arm of the Father	118	Alexander - The Arm of the Father (Savage)	498	Dravania	duty	118	hb0	Hollow Bastion	yes
+452	The Burden of the Father	119	Alexander - The Burden of the Father (Savage)	498	Dravania	duty	119	hb0	Hollow Bastion	yes
+453	Western La Noscea	393		22	La Noscea	region	22	ca0	Port Royal	yes
+454	Upper La Noscea	394		22	La Noscea	region	22	ca0	Port Royal	yes
+455	The Sea of Clouds	395		497	Abalathia's Spine	region	497	hb1	Hollow Bastion • white	yes
+456	Ruling Chamber	396		25	Coerthas	territory	456	dc0	Disney Castle	yes
+457	Akh Afah Amphitheatre	397		25	Coerthas	territory	457	hb1	Hollow Bastion • white	yes
+458	Foundation	398		25	Coerthas	region	25	bb0	Beast's Castle	yes
+459	Azys Lla	399		497	Abalathia's Spine	territory	459	tr0	Space Paranoids	yes
+460	Halatali	400		24	Thanalan	territory	460	he0	Olympus Coliseum	yes
+461	The Sea of Clouds	401		497	Abalathia's Spine	region	497	hb1	Hollow Bastion • white	yes
+462	Sacrificial Chamber	0		498	Dravania	region	498	hb0	Hollow Bastion	yes
+463	Matoya's Cave	0		498	Dravania	scene	463	po0	Hundred Acre Wood	yes
+464	The Dravanian Forelands	402		498	Dravania	territory	464	po0	Hundred Acre Wood	yes
+465	Eastern Thanalan	403		24	Thanalan	region	24	al0	Agrabah	yes
+466	Upper La Noscea	404		22	La Noscea	region	22	ca0	Port Royal	yes
+467	Coerthas Western Highlands	405		25	Coerthas	region	25	bb0	Beast's Castle	yes
+468	Coerthas Central Highlands	406		25	Coerthas	region	25	bb0	Beast's Castle	yes
+469	Coerthas Central Highlands	407		25	Coerthas	region	25	bb0	Beast's Castle	yes
+470	Coerthas Western Highlands	408		25	Coerthas	region	25	bb0	Beast's Castle	yes
+471	Eastern La Noscea	409		22	La Noscea	region	22	ca0	Port Royal	yes
+472	Coerthas Western Highlands	410		25	Coerthas	region	25	bb0	Beast's Castle	yes
+473	South Shroud	411		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+474	Limsa Lominsa Upper Decks	412		22	La Noscea	region	22	ca0	Port Royal	yes
+475	Coerthas Central Highlands	413		25	Coerthas	region	25	bb0	Beast's Castle	yes
+476	The Dravanian Hinterlands	414		498	Dravania	region	498	hb0	Hollow Bastion	yes
+477	Coerthas Western Highlands	415		25	Coerthas	region	25	bb0	Beast's Castle	yes
+478	Idyllshire	0		498	Dravania	region	498	hb0	Hollow Bastion	yes
+479	Coerthas Western Highlands	416		25	Coerthas	region	25	bb0	Beast's Castle	yes
+480	Mor Dhona	417		26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+481	The Dravanian Forelands	418		498	Dravania	territory	481	po0	Hundred Acre Wood	yes
+482	The Dravanian Forelands	419		498	Dravania	territory	482	po0	Hundred Acre Wood	yes
+483	Northern Thanalan	420		24	Thanalan	region	24	al0	Agrabah	yes
+484	Lower La Noscea	421		22	La Noscea	region	22	ca0	Port Royal	yes
+485	The Dravanian Hinterlands	422		498	Dravania	region	498	hb0	Hollow Bastion	yes
+486	Outer La Noscea	423		22	La Noscea	territory	486	lk0	Pride Lands	yes
+487	Coerthas Central Highlands	424		25	Coerthas	region	25	bb0	Beast's Castle	yes
+488	Coerthas Central Highlands	425		25	Coerthas	region	25	bb0	Beast's Castle	yes
+489	Coerthas Western Highlands	426		25	Coerthas	region	25	bb0	Beast's Castle	yes
+490	Hullbreaker Isle	427		22	La Noscea	region	22	ca0	Port Royal	yes
+491	Southern Thanalan	428		24	Thanalan	region	24	al0	Agrabah	yes
+492	The Sea of Clouds	429		497	Abalathia's Spine	region	497	hb1	Hollow Bastion • white	yes
+493	Coerthas Western Highlands	430		25	Coerthas	region	25	bb0	Beast's Castle	yes
+494	Eastern Thanalan	431		24	Thanalan	region	24	al0	Agrabah	yes
+495	Lower La Noscea	432		22	La Noscea	region	22	ca0	Port Royal	yes
+496	Coerthas Central Highlands	433		25	Coerthas	region	25	bb0	Beast's Castle	yes
+497	Coerthas Western Highlands	434		25	Coerthas	region	25	bb0	Beast's Castle	yes
+498	Coerthas Western Highlands	435		25	Coerthas	region	25	bb0	Beast's Castle	yes
+499	The Pillars	436		25	Coerthas	region	25	bb0	Beast's Castle	yes
+500	Coerthas Central Highlands	437		25	Coerthas	region	25	bb0	Beast's Castle	yes
+501	The Churning Mists	438		498	Dravania	region	498	hb0	Hollow Bastion	yes
+502	Carteneau Flats: Borderland Ruins	439		26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+503	The Dravanian Hinterlands	440		498	Dravania	region	498	hb0	Hollow Bastion	yes
+504	The Eighteenth Floor	0		24	Thanalan	territory	504	tt5	Twilight Town • gold	yes
+505	Alexander	0		498	Dravania	scene	505	hb0	Hollow Bastion	yes
+506	Chocobo Square	0		24	Thanalan	territory	506	tt2	Twilight Town • sorcerer	yes
+507	Central Azys Lla	0		497	Abalathia's Spine	scene	507	tr0	Space Paranoids	yes
+508	Void Ark	120	the Void Ark	497	Abalathia's Spine	duty	120	hb2	Hollow Bastion • dark	yes
+509	The Gilded Araya	944	the Gilded Araya	3703	Ilsabard	duty	944	tt5	Twilight Town • gold	yes
+510	Pharos Sirius	40	Pharos Sirius (Hard)	22	La Noscea	duty	40	ca0	Port Royal	yes
+511	Saint Mocianne's Arboretum	41	Saint Mocianne's Arboretum	498	Dravania	duty	41	po0	Hundred Acre Wood	yes
+512	The Diadem	131	the Diadem (Easy)	497	Abalathia's Spine	duty	131	hb1	Hollow Bastion • white	yes
+513	The Vault	441		25	Coerthas	region	25	bb0	Beast's Castle	yes
+514	The Diadem	132	the Diadem	497	Abalathia's Spine	duty	132	hb1	Hollow Bastion • white	yes
+515	The Diadem	133	the Diadem (Hard)	497	Abalathia's Spine	duty	133	hb1	Hollow Bastion • white	yes
+516		0		0		default	0	zz0	Classic	no
+517	Containment Bay S1T7	134	Containment Bay S1T7	497	Abalathia's Spine	duty	134	tr0	Space Paranoids	yes
+518		0		0		default	0	zz0	Classic	no
+519	The Lost City of Amdapor	140	the Lost City of Amdapor (Hard)	23	The Black Shroud	duty	140	bb0	Beast's Castle	yes
+520	The Fist of the Son	136	Alexander - The Fist of the Son	498	Dravania	duty	136	hb0	Hollow Bastion	yes
+521	The Cuff of the Son	137	Alexander - The Cuff of the Son	498	Dravania	duty	137	hb0	Hollow Bastion	yes
+522	The Arm of the Son	138	Alexander - The Arm of the Son	498	Dravania	duty	138	hb0	Hollow Bastion	yes
+523	The Burden of the Son	139	Alexander - The Burden of the Son	498	Dravania	duty	139	hb0	Hollow Bastion	yes
+524	Containment Bay S1T7	135	Containment Bay S1T7 (Extreme)	497	Abalathia's Spine	duty	135	tr0	Space Paranoids	yes
+525		0		0		default	0	zz0	Classic	no
+526		0		0		default	0	zz0	Classic	no
+527		0		0		default	0	zz0	Classic	no
+528		0		0		default	0	zz0	Classic	no
+529	The Fist of the Son	147	Alexander - The Fist of the Son (Savage)	498	Dravania	duty	147	hb0	Hollow Bastion	yes
+530	The Cuff of the Son	148	Alexander - The Cuff of the Son (Savage)	498	Dravania	duty	148	hb0	Hollow Bastion	yes
+531	The Arm of the Son	149	Alexander - The Arm of the Son (Savage)	498	Dravania	duty	149	hb0	Hollow Bastion	yes
+532	The Burden of the Son	150	Alexander - The Burden of the Son (Savage)	498	Dravania	duty	150	hb0	Hollow Bastion	yes
+533	Coerthas Central Highlands	167	a Spectacle for the Ages	25	Coerthas	duty	167	lk0	Pride Lands	yes
+534	Twin Adder Barracks	0		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+535	Flame Barracks	0		24	Thanalan	region	24	al0	Agrabah	yes
+536	Maelstrom Barracks	0		22	La Noscea	region	22	ca0	Port Royal	yes
+537	The Fold	151	Avoid Area of Effect Attacks	22	La Noscea	duty	151	he0	Olympus Coliseum	yes
+538	The Fold	152	Execute a Combo to Increase Enmity	22	La Noscea	duty	152	he0	Olympus Coliseum	yes
+539	The Fold	153	Execute a Combo in Battle	22	La Noscea	duty	153	he0	Olympus Coliseum	yes
+540	The Fold	154	Accrue Enmity from Multiple Targets	22	La Noscea	duty	154	he0	Olympus Coliseum	yes
+541	The Fold	155	Engage Multiple Targets	22	La Noscea	duty	155	he0	Olympus Coliseum	yes
+542	The Fold	156	Execute a Ranged Attack to Increase Enmity	22	La Noscea	duty	156	he0	Olympus Coliseum	yes
+543	The Fold	157	Engage Enemy Reinforcements	22	La Noscea	duty	157	he0	Olympus Coliseum	yes
+544	The Fold	158	Assist Allies in Defeating a Target	22	La Noscea	duty	158	he0	Olympus Coliseum	yes
+545	The Fold	159	Defeat an Occupied Target	22	La Noscea	duty	159	he0	Olympus Coliseum	yes
+546	The Fold	160	Avoid Engaged Targets	22	La Noscea	duty	160	he0	Olympus Coliseum	yes
+547	The Fold	161	Engage Enemy Reinforcements	22	La Noscea	duty	161	he0	Olympus Coliseum	yes
+548	The Fold	162	Interact with the Battlefield	22	La Noscea	duty	162	he0	Olympus Coliseum	yes
+549	The Fold	163	Heal an Ally	22	La Noscea	duty	163	he0	Olympus Coliseum	yes
+550	The Fold	164	Heal Multiple Allies	22	La Noscea	duty	164	he0	Olympus Coliseum	yes
+551	The Fold	165	Avoid Engaged Targets	22	La Noscea	duty	165	he0	Olympus Coliseum	yes
+552	Western La Noscea	166	Final Exercise	22	La Noscea	duty	166	ca0	Port Royal	yes
+553	Alexander	0		498	Dravania	scene	553	hb0	Hollow Bastion	yes
+554	The Fields of Glory	180	the Fields of Glory (Shatter)	25	Coerthas	duty	180	hb1	Hollow Bastion • white	yes
+555		0		0		default	0	zz0	Classic	no
+556	The Weeping City of Mhach	168	the Weeping City of Mhach	26	Mor Dhona	duty	168	hb2	Hollow Bastion • dark	yes
+557	Hullbreaker Isle	172	Hullbreaker Isle (Hard)	22	La Noscea	duty	172	ca0	Port Royal	yes
+558	The Aquapolis	179	the Aquapolis	25	Coerthas	duty	179	lm0	Atlantica	yes
+559	Steps of Faith	169	the Final Steps of Faith	25	Coerthas	region	25	bb0	Beast's Castle	yes
+560	Aetherochemical Research Facility	173	a Bloody Reunion	497	Abalathia's Spine	duty	173	tr0	Space Paranoids	yes
+561	The Palace of the Dead	174	the Palace of the Dead (Floors 1-10)	23	The Black Shroud	duty	174	hb2	Hollow Bastion • dark	yes
+562	The Palace of the Dead	175	the Palace of the Dead (Floors 11-20)	23	The Black Shroud	duty	175	he1	Underworld	yes
+563	The Palace of the Dead	176	the Palace of the Dead (Floors 21-30)	23	The Black Shroud	duty	176	he1	Underworld	yes
+564	The Palace of the Dead	177	the Palace of the Dead (Floors 31-40)	23	The Black Shroud	duty	177	hb2	Hollow Bastion • dark	yes
+565	The Palace of the Dead	178	the Palace of the Dead (Floors 41-50)	23	The Black Shroud	duty	178	hb2	Hollow Bastion • dark	yes
+566	Steps of Faith	170	the Minstrel's Ballad: Nidhogg's Rage	25	Coerthas	region	25	bb0	Beast's Castle	yes
+567	The Parrock	0		497	Abalathia's Spine	scene	567	ca0	Port Royal	yes
+568	Leofard's Chambers	0		497	Abalathia's Spine	scene	568	ca0	Port Royal	yes
+569	Steps of Faith	0		25	Coerthas	region	25	bb0	Beast's Castle	yes
+570	The Palace of the Dead	0		23	The Black Shroud	scene	570	hb2	Hollow Bastion • dark	yes
+571	Haunted Manor	181	the Haunted Manor	23	The Black Shroud	duty	181	nm0	Halloween Town	yes
+572		0		0		default	0	zz0	Classic	no
+573	Topmast Apartment Lobby	0		22	La Noscea	scene	573	ca0	Port Royal	yes
+574	Lily Hills Apartment Lobby	0		23	The Black Shroud	scene	574	po0	Hundred Acre Wood	yes
+575	Sultana's Breath Apartment Lobby	0		24	Thanalan	scene	575	al0	Agrabah	yes
+576	Containment Bay P1T6	183	Containment Bay P1T6	497	Abalathia's Spine	duty	183	tr0	Space Paranoids	yes
+577	Containment Bay P1T6	184	Containment Bay P1T6 (Extreme)	497	Abalathia's Spine	duty	184	tr0	Space Paranoids	yes
+578	The Great Gubal Library	196	the Great Gubal Library (Hard)	498	Dravania	duty	196	tt2	Twilight Town • sorcerer	yes
+579	The Battlehall	195	The Triple Triad Battlehall	24	Thanalan	duty	195	tt2	Twilight Town • sorcerer	yes
+580	Eyes of the Creator	186	Alexander - The Eyes of the Creator	498	Dravania	duty	186	hb0	Hollow Bastion	yes
+581	Breath of the Creator	187	Alexander - The Breath of the Creator	498	Dravania	duty	187	hb0	Hollow Bastion	yes
+582	Heart of the Creator	188	Alexander - The Heart of the Creator	498	Dravania	duty	188	hb0	Hollow Bastion	yes
+583	Soul of the Creator	189	Alexander - The Soul of the Creator	498	Dravania	duty	189	hb0	Hollow Bastion	yes
+584	Eyes of the Creator	190	Alexander - The Eyes of the Creator (Savage)	498	Dravania	duty	190	hb0	Hollow Bastion	yes
+585	Breath of the Creator	191	Alexander - The Breath of the Creator (Savage)	498	Dravania	duty	191	hb0	Hollow Bastion	yes
+586	Heart of the Creator	192	Alexander - The Heart of the Creator (Savage)	498	Dravania	duty	192	hb0	Hollow Bastion	yes
+587	Soul of the Creator	193	Alexander - The Soul of the Creator (Savage)	498	Dravania	duty	193	hb0	Hollow Bastion	yes
+588	Heart of the Creator	0		498	Dravania	scene	588	hb0	Hollow Bastion	yes
+589	Chocobo Square	197	LoVM: Player Battle (RP)	24	Thanalan	duty	197	tt2	Twilight Town • sorcerer	yes
+590	Chocobo Square	198	LoVM: Tournament	24	Thanalan	duty	198	tt2	Twilight Town • sorcerer	yes
+591	Chocobo Square	199	LoVM: Player Battle (Non-RP)	24	Thanalan	duty	199	tt2	Twilight Town • sorcerer	yes
+592	Bowl of Embers	194	One Life for One World	24	Thanalan	duty	194	he1	Underworld	yes
+593	The Palace of the Dead	204	the Palace of the Dead (Floors 51-60)	23	The Black Shroud	duty	204	hb2	Hollow Bastion • dark	yes
+594	The Palace of the Dead	205	the Palace of the Dead (Floors 61-70)	23	The Black Shroud	duty	205	hb2	Hollow Bastion • dark	yes
+595	The Palace of the Dead	206	the Palace of the Dead (Floors 71-80)	23	The Black Shroud	duty	206	hb2	Hollow Bastion • dark	yes
+596	The Palace of the Dead	207	the Palace of the Dead (Floors 81-90)	23	The Black Shroud	duty	207	he1	Underworld	yes
+597	The Palace of the Dead	208	the Palace of the Dead (Floors 91-100)	23	The Black Shroud	duty	208	he1	Underworld	yes
+598	The Palace of the Dead	209	the Palace of the Dead (Floors 101-110)	23	The Black Shroud	duty	209	he1	Underworld	yes
+599	The Palace of the Dead	210	the Palace of the Dead (Floors 111-120)	23	The Black Shroud	duty	210	dc1	Disney Castle • dark	yes
+600	The Palace of the Dead	211	the Palace of the Dead (Floors 121-130)	23	The Black Shroud	duty	211	dc1	Disney Castle • dark	yes
+601	The Palace of the Dead	212	the Palace of the Dead (Floors 131-140)	23	The Black Shroud	duty	212	hb1	Hollow Bastion • white	yes
+602	The Palace of the Dead	213	the Palace of the Dead (Floors 141-150)	23	The Black Shroud	duty	213	hb1	Hollow Bastion • white	yes
+603	The Palace of the Dead	214	the Palace of the Dead (Floors 151-160)	23	The Black Shroud	duty	214	hb1	Hollow Bastion • white	yes
+604	The Palace of the Dead	215	the Palace of the Dead (Floors 161-170)	23	The Black Shroud	duty	215	hb1	Hollow Bastion • white	yes
+605	The Palace of the Dead	216	the Palace of the Dead (Floors 171-180)	23	The Black Shroud	duty	216	hb1	Hollow Bastion • white	yes
+606	The Palace of the Dead	217	the Palace of the Dead (Floors 181-190)	23	The Black Shroud	duty	217	hb1	Hollow Bastion • white	yes
+607	The Palace of the Dead	218	the Palace of the Dead (Floors 191-200)	23	The Black Shroud	duty	218	hb1	Hollow Bastion • white	yes
+608	Topmast Apartment	0		22	La Noscea	scene	608	ca0	Port Royal	yes
+609	Lily Hills Apartment	0		23	The Black Shroud	scene	609	po0	Hundred Acre Wood	yes
+610	Sultana's Breath Apartment	0		24	Thanalan	scene	610	al0	Agrabah	yes
+611	Frondale's Home for Friendless Foundlings	0		24	Thanalan	region	24	al0	Agrabah	yes
+612	The Fringes	0		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+613	The Ruby Sea	0		2401	Othard	territory	613	lm0	Atlantica	yes
+614	Yanxia	0		2401	Othard	region	2401	mu0	Land of Dragons	yes
+615		0		0		default	0	zz0	Classic	no
+616		0		0		default	0	zz0	Classic	no
+617	Sohm Al	221	Sohm Al (Hard)	498	Dravania	duty	221	he1	Underworld	yes
+618		0		0		default	0	zz0	Classic	no
+619		0		0		default	0	zz0	Classic	no
+620	The Peaks	0		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+621	The Lochs	0		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+622	The Azim Steppe	0		2401	Othard	territory	622	lk0	Pride Lands	yes
+623		0		0		default	0	zz0	Classic	no
+624	The Diadem	202	the Diadem Hunting Grounds (Easy)	497	Abalathia's Spine	duty	202	hb1	Hollow Bastion • white	yes
+625	The Diadem	203	the Diadem Hunting Grounds	497	Abalathia's Spine	duty	203	hb1	Hollow Bastion • white	yes
+626		0		0		default	0	zz0	Classic	no
+627	Dun Scaith	220	Dun Scaith	497	Abalathia's Spine	duty	220	hb2	Hollow Bastion • dark	yes
+628	Kugane	0		2402	Hingashi	region	2402	mu0	Land of Dragons	yes
+629	Bokairo Inn	0		2402	Hingashi	scene	629	mu0	Land of Dragons	yes
+630		0		0		default	0	zz0	Classic	no
+631		0		0		default	0	zz0	Classic	no
+632		0		0		default	0	zz0	Classic	no
+633	Carteneau Flats: Borderland Ruins	222	The Carteneau Flats: Heliodrome	26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+634	Yanxia	469		2401	Othard	region	2401	mu0	Land of Dragons	yes
+635	Rhalgr's Reach	0		2400	Gyr Abania	territory	635	he0	Olympus Coliseum	yes
+636	Omega Control	0		26	Mor Dhona	scene	636	tt3	Twilight Town • terminal	yes
+637	Containment Bay Z1T9	223	Containment Bay Z1T9	497	Abalathia's Spine	duty	223	tr0	Space Paranoids	yes
+638	Containment Bay Z1T9	224	Containment Bay Z1T9 (Extreme)	497	Abalathia's Spine	duty	224	tr0	Space Paranoids	yes
+639	Ruby Bazaar Offices	0		2402	Hingashi	scene	639	mu0	Land of Dragons	yes
+640	The Fringes	456		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+641	Shirogane	0		2402	Hingashi	region	2402	mu0	Land of Dragons	yes
+642		0		0		default	0	zz0	Classic	no
+643		0		0		default	0	zz0	Classic	no
+644		0		0		default	0	zz0	Classic	no
+645		0		0		default	0	zz0	Classic	no
+646		0		0		default	0	zz0	Classic	no
+647	The Fringes	450		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+648	The Fringes	451		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+649	Private Cottage - Shirogane	0		2402	Hingashi	scene	649	mu0	Land of Dragons	yes
+650	Private House - Shirogane	0		2402	Hingashi	scene	650	mu0	Land of Dragons	yes
+651	Private Mansion - Shirogane	0		2402	Hingashi	scene	651	mu0	Land of Dragons	yes
+652	Private Chambers - Shirogane	0		2402	Hingashi	scene	652	mu0	Land of Dragons	yes
+653	Company Workshop - Shirogane	0		2402	Hingashi	scene	653	mu0	Land of Dragons	yes
+654	Kobai Goten Apartment Lobby	0		2402	Hingashi	scene	654	mu0	Land of Dragons	yes
+655	Kobai Goten Apartment	0		2402	Hingashi	scene	655	mu0	Land of Dragons	yes
+656	The Diadem	234	the Diadem - Trials of the Matron	497	Abalathia's Spine	duty	234	hb1	Hollow Bastion • white	yes
+657	The Ruby Sea	470		2401	Othard	territory	657	lm0	Atlantica	yes
+658	The Interdimensional Rift	471		2400	Gyr Abania	territory	658	tt3	Twilight Town • terminal	yes
+659	Rhalgr's Reach	464		2400	Gyr Abania	territory	659	he0	Olympus Coliseum	yes
+660		0		0		default	0	zz0	Classic	no
+661		0		0		default	0	zz0	Classic	no
+662	Kugane Castle	262	Kugane Castle	2402	Hingashi	duty	262	mu0	Land of Dragons	yes
+663	The Temple of the Fist	236	the Temple of the Fist	2400	Gyr Abania	duty	236	he0	Olympus Coliseum	yes
+664	Kugane	442		2402	Hingashi	region	2402	mu0	Land of Dragons	yes
+665	Kugane	237	It's Probably a Trap	2402	Hingashi	duty	237	mu0	Land of Dragons	yes
+666	Ul'dah - Steps of Thal	462		24	Thanalan	region	24	al0	Agrabah	yes
+667	Kugane	443		2402	Hingashi	region	2402	mu0	Land of Dragons	yes
+668	Eastern Thanalan	458		24	Thanalan	region	24	al0	Agrabah	yes
+669	Southern Thanalan	444		24	Thanalan	region	24	al0	Agrabah	yes
+670	The Fringes	463		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+671	The Fringes	466		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+672	Mor Dhona	460		26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+673	Sohm Al	445		498	Dravania	territory	673	hb1	Hollow Bastion • white	yes
+674	The Blessed Treasury	243	the Pool of Tribute	2401	Othard	duty	243	mu0	Land of Dragons	yes
+675	Western La Noscea	459		22	La Noscea	region	22	ca0	Port Royal	yes
+676	The Great Gubal Library	461		498	Dravania	territory	676	tt2	Twilight Town • sorcerer	yes
+677	The Blessed Treasury	244	the Pool of Tribute (Extreme)	2401	Othard	duty	244	mu0	Land of Dragons	yes
+678	The Fringes	457		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+679	The Royal Airship Landing	239	the Royal Menagerie	2400	Gyr Abania	duty	239	hb1	Hollow Bastion • white	yes
+680	The Misery	0		22	La Noscea	scene	680	ca0	Port Royal	yes
+681	The House of the Fierce	0		2401	Othard	scene	681	mu0	Land of Dragons	yes
+682	The Doman Enclave	0		2401	Othard	scene	682	mu0	Land of Dragons	yes
+683	The First Altar of Djanan Qhat	0		2400	Gyr Abania	scene	683	lk0	Pride Lands	yes
+684	The Lochs	269	The Resonant	2400	Gyr Abania	duty	269	tt3	Twilight Town • terminal	yes
+685	Yanxia	465		2401	Othard	region	2401	mu0	Land of Dragons	yes
+686	The Lochs	467		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+687	The Lochs	468		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+688	The Azim Steppe	246	Naadam	2401	Othard	duty	246	lk0	Pride Lands	yes
+689		0		0		default	0	zz0	Classic	no
+690	The Interdimensional Rift	275	Interdimensional Rift	2400	Gyr Abania	duty	275	tt3	Twilight Town • terminal	yes
+691	Deltascape V1.0	252	Deltascape V1.0	2400	Gyr Abania	duty	252	bb0	Beast's Castle	yes
+692	Deltascape V2.0	253	Deltascape V2.0	2400	Gyr Abania	duty	253	dc1	Disney Castle • dark	yes
+693	Deltascape V3.0	254	Deltascape V3.0	2400	Gyr Abania	duty	254	dc0	Disney Castle	yes
+694	Deltascape V4.0	255	Deltascape V4.0	2400	Gyr Abania	duty	255	hb2	Hollow Bastion • dark	yes
+695	Deltascape V1.0	256	Deltascape V1.0 (Savage)	2400	Gyr Abania	duty	256	bb0	Beast's Castle	yes
+696	Deltascape V2.0	257	Deltascape V2.0 (Savage)	2400	Gyr Abania	duty	257	dc1	Disney Castle • dark	yes
+697	Deltascape V3.0	258	Deltascape V3.0 (Savage)	2400	Gyr Abania	duty	258	dc0	Disney Castle	yes
+698	Deltascape V4.0	259	Deltascape V4.0 (Savage)	2400	Gyr Abania	duty	259	hb2	Hollow Bastion • dark	yes
+699	Coerthas Central Highlands	448		25	Coerthas	region	25	bb0	Beast's Castle	yes
+700	Foundation	449		25	Coerthas	region	25	bb0	Beast's Castle	yes
+701	Seal Rock	454		22	La Noscea	region	22	ca0	Port Royal	yes
+702	Aetherochemical Research Facility	455		497	Abalathia's Spine	territory	702	tr0	Space Paranoids	yes
+703	The Fringes	446		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+704	Dalamud's Shadow	447		23	The Black Shroud	territory	704	lk0	Pride Lands	yes
+705	Ul'dah - Steps of Thal	261	In Thal's Name	24	Thanalan	duty	261	he0	Olympus Coliseum	yes
+706	Ul'dah - Steps of Thal	270	Raising the Sword	24	Thanalan	duty	270	he0	Olympus Coliseum	yes
+707	The Weeping City of Mhach	245	With Heart and Steel	26	Mor Dhona	duty	245	hb2	Hollow Bastion • dark	yes
+708	Rhotano Sea	248	Blood on the Deck	22	La Noscea	duty	248	ca0	Port Royal	yes
+709	Coerthas Western Highlands	249	The Face of True Evil	25	Coerthas	duty	249	bb0	Beast's Castle	yes
+710	Kugane	250	Matsuba Mayhem	2402	Hingashi	duty	250	mu0	Land of Dragons	yes
+711	The Ruby Sea	251	The Battle on Bekko	2401	Othard	duty	251	lm0	Atlantica	yes
+712	The Lost Canals of Uznair	268	the Lost Canals of Uznair	2405	???	duty	268	lm0	Atlantica	yes
+713	The Azim Steppe	267	Dark as the Night Sky	2401	Othard	duty	267	lk0	Pride Lands	yes
+714	Bardam's Mettle	273	Dragon Sound	2401	Othard	duty	273	lk0	Pride Lands	yes
+715	The Churning Mists	271	The Orphans and the Broken Blade	498	Dravania	duty	271	hb0	Hollow Bastion	yes
+716	The Peaks	272	Our Compromise	2400	Gyr Abania	duty	272	lk0	Pride Lands	yes
+717	Wolves' Den Pier	260	Curious Gorge Meets His Match	22	La Noscea	duty	260	he0	Olympus Coliseum	yes
+718	The Azim Steppe	266	The Heart of the Problem	2401	Othard	duty	266	lk0	Pride Lands	yes
+719	Emanation	263	Emanation	2400	Gyr Abania	duty	263	dc0	Disney Castle	yes
+720	Emanation	264	Emanation (Extreme)	2400	Gyr Abania	duty	264	dc0	Disney Castle	yes
+721	Amdapor Keep	453		23	The Black Shroud	territory	721	bb0	Beast's Castle	yes
+722	The Lost City of Amdapor	265	Our Unsung Heroes	23	The Black Shroud	duty	265	bb0	Beast's Castle	yes
+723	The Azim Steppe	274	When Clans Collide	2401	Othard	duty	274	lk0	Pride Lands	yes
+724	The Interdimensional Rift	0		2400	Gyr Abania	scene	724	tt3	Twilight Town • terminal	yes
+725	The Lost Canals of Uznair	276	the Hidden Canals of Uznair	2405	???	duty	276	lm0	Atlantica	yes
+726	The Ruby Sea	452		2401	Othard	territory	726	lm0	Atlantica	yes
+727	The Royal Menagerie	0		2400	Gyr Abania	scene	727	al0	Agrabah	yes
+728	Mordion Gaol	0		2405	???	default	0	zz0	Classic	yes
+729	Astragalos	277	Astragalos	498	Dravania	duty	277	hb0	Hollow Bastion	yes
+730	Transparency	278	the Minstrel's Ballad: Shinryu's Domain	2400	Gyr Abania	duty	278	hb1	Hollow Bastion • white	yes
+731		0		0		default	0	zz0	Classic	no
+732	Eureka Anemos	283	the Forbidden Land, Eureka Anemos	2405	???	duty	283	po0	Hundred Acre Wood	yes
+733	The Binding Coil of Bahamut	280	the Unending Coil of Bahamut (Ultimate)	2405	???	duty	280	he1	Underworld	yes
+734	The Royal City of Rabanastre	281	the Royal City of Rabanastre	2405	???	duty	281	al0	Agrabah	yes
+735	The Prima Vista Tiring Room	0		2405	???	scene	735	ca0	Port Royal	yes
+736	The Prima Vista Bridge	0		2405	???	scene	736	ca0	Port Royal	yes
+737	Royal Palace	0		2400	Gyr Abania	scene	737	dc0	Disney Castle	yes
+738	The Resonatorium	0		2400	Gyr Abania	scene	738	tt3	Twilight Town • terminal	yes
+739	The Doman Enclave	0		2401	Othard	scene	739	mu0	Land of Dragons	yes
+740	The Royal Menagerie	0		2400	Gyr Abania	scene	740	al0	Agrabah	yes
+741	Sanctum of the Twelve	473	the Valentione's Ceremony	23	The Black Shroud	duty	473	dc0	Disney Castle	yes
+742	Hells' Lid	284	Hells' Lid	2401	Othard	duty	284	he1	Underworld	yes
+743	The Fractal Continuum	285	the Fractal Continuum (Hard)	497	Abalathia's Spine	duty	285	tr0	Space Paranoids	yes
+744	Kienkan	0		2401	Othard	scene	744	mu0	Land of Dragons	yes
+745		0		0		default	0	zz0	Classic	no
+746	The Jade Stoa	290	the Jade Stoa	2401	Othard	duty	290	mu0	Land of Dragons	yes
+747		0		0		default	0	zz0	Classic	no
+748	Sigmascape V1.0	286	Sigmascape V1.0	2400	Gyr Abania	duty	286	nm0	Halloween Town	yes
+749	Sigmascape V2.0	287	Sigmascape V2.0	2400	Gyr Abania	duty	287	bb0	Beast's Castle	yes
+750	Sigmascape V3.0	288	Sigmascape V3.0	2400	Gyr Abania	duty	288	hb0	Hollow Bastion	yes
+751	Sigmascape V4.0	289	Sigmascape V4.0	2400	Gyr Abania	duty	289	eh0	The World That Never Was	yes
+752	Sigmascape V1.0	292	Sigmascape V1.0 (Savage)	2400	Gyr Abania	duty	292	nm0	Halloween Town	yes
+753	Sigmascape V2.0	293	Sigmascape V2.0 (Savage)	2400	Gyr Abania	duty	293	bb0	Beast's Castle	yes
+754	Sigmascape V3.0	294	Sigmascape V3.0 (Savage)	2400	Gyr Abania	duty	294	hb0	Hollow Bastion	yes
+755	Sigmascape V4.0	295	Sigmascape V4.0 (Savage)	2400	Gyr Abania	duty	295	eh0	The World That Never Was	yes
+756	The Interdimensional Rift	0		2400	Gyr Abania	scene	756	tt3	Twilight Town • terminal	yes
+757	The Ruby Sea	472		2401	Othard	territory	757	lm0	Atlantica	yes
+758	The Jade Stoa	291	the Jade Stoa (Extreme)	2401	Othard	duty	291	mu0	Land of Dragons	yes
+759	The Doman Enclave	0		2401	Othard	region	2401	mu0	Land of Dragons	yes
+760	The Fringes	477		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+761	The Great Hunt	474	the Great Hunt	2401	Othard	duty	474	lk0	Pride Lands	yes
+762	The Great Hunt	475	the Great Hunt (Extreme)	2401	Othard	duty	475	lk0	Pride Lands	yes
+763	Eureka Pagos	581	the Forbidden Land, Eureka Pagos	2405	???	duty	581	hb1	Hollow Bastion • white	yes
+764	Reisen Temple	0		2401	Othard	scene	764	mu0	Land of Dragons	yes
+765		0		0		default	0	zz0	Classic	no
+766		0		0		default	0	zz0	Classic	no
+767		0		0		default	0	zz0	Classic	no
+768	The Swallow's Compass	536	the Swallow's Compass	2401	Othard	duty	536	mu0	Land of Dragons	yes
+769	The Burn	582	Emissary of the Dawn	2401	Othard	duty	582	al0	Agrabah	yes
+770	Heaven-on-High	0		2401	Othard	region	2401	mu0	Land of Dragons	yes
+771	Heaven-on-High	0		2401	Othard	region	2401	mu0	Land of Dragons	yes
+772	Heaven-on-High	0		2401	Othard	region	2401	mu0	Land of Dragons	yes
+773	Heaven-on-High	0		2401	Othard	scene	773	dc1	Disney Castle • dark	yes
+774	Heaven-on-High	0		2401	Othard	scene	774	he1	Underworld	yes
+775	Heaven-on-High	0		2401	Othard	scene	775	hb1	Hollow Bastion • white	yes
+776	The Ridorana Lighthouse	550	the Ridorana Lighthouse	2405	???	duty	550	hb0	Hollow Bastion	yes
+777	Ultimacy	539	the Weapon's Refrain (Ultimate)	2405	???	duty	539	eh0	The World That Never Was	yes
+778	Castrum Fluminis	537	Castrum Fluminis	2401	Othard	duty	537	mu0	Land of Dragons	yes
+779	Castrum Fluminis	538	the Minstrel's Ballad: Tsukuyomi's Pain	2401	Othard	duty	538	mu0	Land of Dragons	yes
+780	Heaven-on-High	0		2401	Othard	scene	780	mu0	Land of Dragons	yes
+781	Reisen Temple Road	551		2401	Othard	region	2401	mu0	Land of Dragons	yes
+782	Heaven-on-High	0		2401	Othard	region	2401	mu0	Land of Dragons	yes
+783	Heaven-on-High	0		2401	Othard	scene	783	dc1	Disney Castle • dark	yes
+784	Heaven-on-High	0		2401	Othard	scene	784	he1	Underworld	yes
+785	Heaven-on-High	0		2401	Othard	scene	785	hb1	Hollow Bastion • white	yes
+786	Castrum Fluminis	0		2401	Othard	scene	786	mu0	Land of Dragons	yes
+787	The Ridorana Cataract	0		2405	???	scene	787	ca0	Port Royal	yes
+788	Saint Mocianne's Arboretum	584	Saint Mocianne's Arboretum (Hard)	498	Dravania	duty	584	po0	Hundred Acre Wood	yes
+789		0		0		default	0	zz0	Classic	no
+790	Ul'dah - Steps of Nald	583	the Calamity Retold	24	Thanalan	duty	583	al0	Agrabah	yes
+791	Hidden Gorge	599	Hidden Gorge	24	Thanalan	duty	599	hb0	Hollow Bastion	yes
+792	The Fall of Belah'dia	600	Leap of Faith	24	Thanalan	duty	600	al0	Agrabah	yes
+793		0		0		default	0	zz0	Classic	no
+794	The Shifting Altars of Uznair	586	the Shifting Altars of Uznair	2405	???	duty	586	lm0	Atlantica	yes
+795	Eureka Pyros	598	the Forbidden Land, Eureka Pyros	2405	???	duty	598	he1	Underworld	yes
+796	Blue Sky	610	All's Well That Starts Well	24	Thanalan	duty	610	he0	Olympus Coliseum	yes
+797	The Azim Steppe	609	The Will of the Moon	2401	Othard	duty	609	lk0	Pride Lands	yes
+798	Psiscape V1.0	587	Alphascape V1.0	2400	Gyr Abania	duty	587	hb1	Hollow Bastion • white	yes
+799	Psiscape V2.0	588	Alphascape V2.0	2400	Gyr Abania	duty	588	he1	Underworld	yes
+800	The Interdimensional Rift	589	Alphascape V3.0	2400	Gyr Abania	duty	589	tr0	Space Paranoids	yes
+801	The Interdimensional Rift	590	Alphascape V4.0	2400	Gyr Abania	duty	590	eh0	The World That Never Was	yes
+802	Psiscape V1.0	591	Alphascape V1.0 (Savage)	2400	Gyr Abania	duty	591	hb1	Hollow Bastion • white	yes
+803	Psiscape V2.0	592	Alphascape V2.0 (Savage)	2400	Gyr Abania	duty	592	he1	Underworld	yes
+804	The Interdimensional Rift	593	Alphascape V3.0 (Savage)	2400	Gyr Abania	duty	593	tr0	Space Paranoids	yes
+805	The Interdimensional Rift	594	Alphascape V4.0 (Savage)	2400	Gyr Abania	duty	594	eh0	The World That Never Was	yes
+806	Kugane Ohashi	595	Kugane Ohashi	2401	Othard	duty	595	mu0	Land of Dragons	yes
+807	The Interdimensional Rift	0		2400	Gyr Abania	scene	807	tt3	Twilight Town • terminal	yes
+808	The Interdimensional Rift	0		2400	Gyr Abania	scene	808	eh0	The World That Never Was	yes
+809	Haunted Manor	0		23	The Black Shroud	scene	809	nm0	Halloween Town	yes
+810	Hells' Kier	596	Hells' Kier	2401	Othard	duty	596	mu0	Land of Dragons	yes
+811	Hells' Kier	597	Hells' Kier (Extreme)	2401	Othard	duty	597	mu0	Land of Dragons	yes
+812	The Interdimensional Rift	0		2400	Gyr Abania	scene	812	tt3	Twilight Town • terminal	yes
+813	Lakeland	0		2950	Norvrandt	region	2950	tt4	Twilight Town • silver	yes
+814	Kholusia	0		2950	Norvrandt	territory	814	ca0	Port Royal	yes
+815	Amh Araeng	0		2950	Norvrandt	territory	815	al0	Agrabah	yes
+816	Il Mheg	0		2950	Norvrandt	territory	816	po0	Hundred Acre Wood	yes
+817	The Rak'tika Greatwood	0		2950	Norvrandt	territory	817	po0	Hundred Acre Wood	yes
+818	The Tempest	0		2950	Norvrandt	territory	818	lm0	Atlantica	yes
+819	The Crystarium	0		2950	Norvrandt	region	2950	tt4	Twilight Town • silver	yes
+820	Eulmore	0		2950	Norvrandt	territory	820	dc0	Disney Castle	yes
+821	Dohn Mheg	649	Dohn Mheg	2950	Norvrandt	duty	649	tt2	Twilight Town • sorcerer	yes
+822	Mt. Gulg	659	Mt. Gulg	2950	Norvrandt	duty	659	hb1	Hollow Bastion • white	yes
+823	The Qitana Ravel	651	the Qitana Ravel	2950	Norvrandt	duty	651	dc1	Disney Castle • dark	yes
+824	The Wreath of Snakes	637	the Wreath of Snakes	2401	Othard	duty	637	mu0	Land of Dragons	yes
+825	The Wreath of Snakes	638	the Wreath of Snakes (Extreme)	2401	Othard	duty	638	mu0	Land of Dragons	yes
+826	The Orbonne Monastery	636	the Orbonne Monastery	2405	???	duty	636	bb0	Beast's Castle	yes
+827	Eureka Hydatos	639	the Forbidden Land, Eureka Hydatos	2405	???	duty	639	lm0	Atlantica	yes
+828	The Prima Vista Tiring Room	0		2405	???	scene	828	ca0	Port Royal	yes
+829	Eorzean Alliance Headquarters	0		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+830	The Ghimlyt Dark	648	a Requiem for Heroes	2400	Gyr Abania	duty	648	hb0	Hollow Bastion	yes
+831	The Manderville Tables	0		24	Thanalan	scene	831	tt2	Twilight Town • sorcerer	yes
+832	The Gold Saucer	0		24	Thanalan	territory	832	tt2	Twilight Town • sorcerer	yes
+833	The Howling Eye	0		25	Coerthas	scene	833	hb1	Hollow Bastion • white	yes
+834	The Howling Eye	646	Messenger of the Winds	25	Coerthas	duty	646	hb1	Hollow Bastion • white	yes
+835		0		0		default	0	zz0	Classic	no
+836	Malikah's Well	656	Malikah's Well	2950	Norvrandt	duty	656	al0	Agrabah	yes
+837	Holminster Switch	676	Holminster Switch	2950	Norvrandt	duty	676	po0	Hundred Acre Wood	yes
+838	Amaurot	652	Amaurot	2950	Norvrandt	duty	652	eh0	The World That Never Was	yes
+839	East Shroud	647		23	The Black Shroud	region	23	po0	Hundred Acre Wood	yes
+840	The Twinning	655	the Twinning	2950	Norvrandt	duty	655	tt3	Twilight Town • terminal	yes
+841	Akadaemia Anyder	661	Akadaemia Anyder	2950	Norvrandt	duty	661	eh0	The World That Never Was	yes
+842	The Syrcus Trench	0		26	Mor Dhona	scene	842	hb1	Hollow Bastion • white	yes
+843	The Pendants Personal Suite	0		2950	Norvrandt	scene	843	dc0	Disney Castle	yes
+844	The Ocular	0		2950	Norvrandt	scene	844	hb1	Hollow Bastion • white	yes
+845	The Dancing Plague	657	the Dancing Plague	2950	Norvrandt	duty	657	tt2	Twilight Town • sorcerer	yes
+846	The Crown of the Immaculate	666	the Crown of the Immaculate	2950	Norvrandt	duty	666	hb1	Hollow Bastion • white	yes
+847	The Dying Gasp	687	the Dying Gasp	2950	Norvrandt	duty	687	hb2	Hollow Bastion • dark	yes
+848	The Crown of the Immaculate	667	the Crown of the Immaculate (Extreme)	2950	Norvrandt	duty	667	hb1	Hollow Bastion • white	yes
+849	The Core	653	Eden's Gate: Resurrection	2950	Norvrandt	duty	653	tt3	Twilight Town • terminal	yes
+850	The Halo	684	Eden's Gate: Descent	2950	Norvrandt	duty	684	tt4	Twilight Town • silver	yes
+851	The Nereus Trench	682	Eden's Gate: Inundation	2950	Norvrandt	duty	682	lm0	Atlantica	yes
+852	Atlas Peak	689	Eden's Gate: Sepulture	2950	Norvrandt	duty	689	lk0	Pride Lands	yes
+853	The Core	654	Eden's Gate: Resurrection (Savage)	2950	Norvrandt	duty	654	tt3	Twilight Town • terminal	yes
+854	The Halo	685	Eden's Gate: Descent (Savage)	2950	Norvrandt	duty	685	tt4	Twilight Town • silver	yes
+855	The Nereus Trench	683	Eden's Gate: Inundation (Savage)	2950	Norvrandt	duty	683	lm0	Atlantica	yes
+856	Atlas Peak	690	Eden's Gate: Sepulture (Savage)	2950	Norvrandt	duty	690	lk0	Pride Lands	yes
+857	The Core	0		2950	Norvrandt	scene	857	tt3	Twilight Town • terminal	yes
+858	The Dancing Plague	658	the Dancing Plague (Extreme)	2950	Norvrandt	duty	658	tt2	Twilight Town • sorcerer	yes
+859	The Confessional of Toupasa the Elder	681	Legend of the Not-so-hidden Temple	2950	Norvrandt	duty	681	dc1	Disney Castle • dark	yes
+860	Amh Araeng	680	Coming Clean	2950	Norvrandt	duty	680	al0	Agrabah	yes
+861	Lakeland	662		2950	Norvrandt	region	2950	tt4	Twilight Town • silver	yes
+862	Lakeland	663		2950	Norvrandt	region	2950	tt4	Twilight Town • silver	yes
+863	Eulmore	664		2950	Norvrandt	territory	863	dc0	Disney Castle	yes
+864	Kholusia	665		2950	Norvrandt	territory	864	ca0	Port Royal	yes
+865	Old Gridania	668		23	The Black Shroud	territory	865	tt0	Twilight Town	yes
+866	Coerthas Western Highlands	669		25	Coerthas	region	25	bb0	Beast's Castle	yes
+867	Eastern La Noscea	670		22	La Noscea	region	22	ca0	Port Royal	yes
+868	The Peaks	671		2400	Gyr Abania	region	2400	lk0	Pride Lands	yes
+869	Il Mheg	672		2950	Norvrandt	territory	869	po0	Hundred Acre Wood	yes
+870	Kholusia	673		2950	Norvrandt	territory	870	ca0	Port Royal	yes
+871	The Rak'tika Greatwood	674		2950	Norvrandt	territory	871	po0	Hundred Acre Wood	yes
+872	Amh Araeng	675		2950	Norvrandt	territory	872	al0	Agrabah	yes
+873	The Dancing Plague	678	The Hardened Heart	2950	Norvrandt	duty	678	tt2	Twilight Town • sorcerer	yes
+874	The Rak'tika Greatwood	679	The Lost and the Found	2950	Norvrandt	duty	679	po0	Hundred Acre Wood	yes
+875	The Rak'tika Greatwood	691	The Hunter's Legacy	2950	Norvrandt	duty	691	po0	Hundred Acre Wood	yes
+876	The Nabaath Mines	686	Nyelbert's Lament	2950	Norvrandt	duty	686	dc1	Disney Castle • dark	yes
+877	Lakeland	0		2950	Norvrandt	scene	877	tt4	Twilight Town • silver	yes
+878	The Empty	0		2950	Norvrandt	scene	878	eh0	The World That Never Was	yes
+879	The Dungeons of Lyhe Ghiah	688	The Dungeons of Lyhe Ghiah	2950	Norvrandt	duty	688	tt2	Twilight Town • sorcerer	yes
+880	The Crown of the Immaculate	0		2950	Norvrandt	scene	880	hb1	Hollow Bastion • white	yes
+881	The Dying Gasp	0		2950	Norvrandt	scene	881	hb2	Hollow Bastion • dark	yes
+882	The Copied Factory	700	the Copied Factory	2950	Norvrandt	duty	700	wi0	Timeless River	yes
+883		0		0		default	0	zz0	Classic	no
+884	The Grand Cosmos	692	the Grand Cosmos	2950	Norvrandt	duty	692	bb0	Beast's Castle	yes
+885	The Dying Gasp	693	the Minstrel's Ballad: Hades's Elegy	2950	Norvrandt	duty	693	hb2	Hollow Bastion • dark	yes
+886	The Firmament	0		25	Coerthas	territory	886	tt0	Twilight Town	yes
+887	Liminal Space	694	the Epic of Alexander (Ultimate)	498	Dravania	duty	694	hb0	Hollow Bastion	yes
+888	Onsal Hakair	701	Onsal Hakair (Danshig Naadam)	2401	Othard	duty	701	lk0	Pride Lands	yes
+889	Lyhe Mheg	0		2950	Norvrandt	scene	889	tt2	Twilight Town • sorcerer	yes
+890	Lyhe Mheg	0		2950	Norvrandt	scene	890	tt2	Twilight Town • sorcerer	yes
+891	Lyhe Mheg	0		2950	Norvrandt	scene	891	tt2	Twilight Town • sorcerer	yes
+892	Lyhe Mheg	0		2950	Norvrandt	scene	892	tt2	Twilight Town • sorcerer	yes
+893	The Imperial Palace	702	Vows of Virtue, Deeds of Cruelty	2405	???	duty	702	dc0	Disney Castle	yes
+894	Lyhe Mheg	703	As the Heart Bids	2950	Norvrandt	duty	703	tt2	Twilight Town • sorcerer	yes
+895	Excavation Tunnels	0		2950	Norvrandt	region	2950	tt4	Twilight Town • silver	yes
+896	The Copied Factory	0		2950	Norvrandt	scene	896	wi0	Timeless River	yes
+897	Cinder Drift	717	Cinder Drift	2400	Gyr Abania	duty	717	he1	Underworld	yes
+898	Anamnesis Anyder	714	Anamnesis Anyder	2950	Norvrandt	duty	714	eh0	The World That Never Was	yes
+899	The Falling City of Nym	705	Leap of Faith	22	La Noscea	duty	705	hb1	Hollow Bastion • white	yes
+900	The Endeavor	721	Ocean Fishing	3443	The High Seas	duty	721	ca0	Port Royal	yes
+901	The Diadem	722	the Diadem	497	Abalathia's Spine	duty	722	hb1	Hollow Bastion • white	yes
+902	The Gandof Thunder Plains	715	Eden's Verse: Fulmination	2950	Norvrandt	duty	715	lk0	Pride Lands	yes
+903	Ashfall	719	Eden's Verse: Furor	2950	Norvrandt	duty	719	he1	Underworld	yes
+904	The Halo	726	Eden's Verse: Iconoclasm	2950	Norvrandt	duty	726	tt5	Twilight Town • gold	yes
+905	Great Glacier	728	Eden's Verse: Refulgence	2950	Norvrandt	duty	728	hb1	Hollow Bastion • white	yes
+906	The Gandof Thunder Plains	716	Eden's Verse: Fulmination (Savage)	2950	Norvrandt	duty	716	lk0	Pride Lands	yes
+907	Ashfall	720	Eden's Verse: Furor (Savage)	2950	Norvrandt	duty	720	he1	Underworld	yes
+908	The Halo	727	Eden's Verse: Iconoclasm (Savage)	2950	Norvrandt	duty	727	tt5	Twilight Town • gold	yes
+909	Great Glacier	729	Eden's Verse: Refulgence (Savage)	2950	Norvrandt	duty	729	hb1	Hollow Bastion • white	yes
+910		0		0		default	0	zz0	Classic	no
+911	Cid's Memory	723	the Bozja Incident	2405	???	duty	723	hb0	Hollow Bastion	yes
+912	Cinder Drift	718	Cinder Drift (Extreme)	2400	Gyr Abania	duty	718	he1	Underworld	yes
+913	Transmission Control	725	Memoria Misera (Extreme)	2405	???	duty	725	tt3	Twilight Town • terminal	yes
+914	Trial's Threshold	724	A Sleep Disturbed	2950	Norvrandt	duty	724	dc1	Disney Castle • dark	yes
+915	Gangos	0		2405	???	scene	915	ca0	Port Royal	yes
+916	The Heroes' Gauntlet	737	the Heroes' Gauntlet	2950	Norvrandt	duty	737	tt4	Twilight Town • silver	yes
+917	The Puppets' Bunker	736	the Puppets' Bunker	2950	Norvrandt	duty	736	wi0	Timeless River	yes
+918	Anamnesis Anyder	0		2950	Norvrandt	scene	918	eh0	The World That Never Was	yes
+919	Terncliff	0		2405	???	scene	919	ca0	Port Royal	yes
+920	Bozjan Southern Front	735	the Bozjan Southern Front	2405	???	duty	735	hb0	Hollow Bastion	yes
+921	Frondale's Home for Friendless Foundlings	0		24	Thanalan	scene	921	al0	Agrabah	yes
+922	The Seat of Sacrifice	738	the Seat of Sacrifice	2950	Norvrandt	duty	738	hb1	Hollow Bastion • white	yes
+923	The Seat of Sacrifice	739	the Seat of Sacrifice (Extreme)	2950	Norvrandt	duty	739	hb1	Hollow Bastion • white	yes
+924	The Shifting Oubliettes of Lyhe Ghiah	745	the Shifting Oubliettes of Lyhe Ghiah	2950	Norvrandt	duty	745	tt2	Twilight Town • sorcerer	yes
+925	Terncliff Bay	740	Sleep Now in Sapphire	2405	???	duty	740	ca0	Port Royal	yes
+926	Terncliff Bay	741	Sleep Now in Sapphire	2405	???	duty	741	ca0	Port Royal	yes
+927		0		0		default	0	zz0	Classic	no
+928	The Puppets' Bunker	0		2950	Norvrandt	scene	928	wi0	Timeless River	yes
+929	The Diadem	742	the Diadem	497	Abalathia's Spine	duty	742	hb1	Hollow Bastion • white	yes
+930		0		0		default	0	zz0	Classic	no
+931	The Seat of Sacrifice	0		2950	Norvrandt	scene	931	hb1	Hollow Bastion • white	yes
+932	The Tempest	743	Faded Memories	2950	Norvrandt	duty	743	eh0	The World That Never Was	yes
+933	Matoya's Relict	746	Matoya's Relict	498	Dravania	duty	746	tt2	Twilight Town • sorcerer	yes
+934	Castrum Marinum Drydocks	762	Castrum Marinum	24	Thanalan	duty	762	tr0	Space Paranoids	yes
+935	Castrum Marinum Drydocks	763	Castrum Marinum (Extreme)	24	Thanalan	duty	763	tr0	Space Paranoids	yes
+936	Delubrum Reginae	760	Delubrum Reginae	2405	???	duty	760	hb0	Hollow Bastion	yes
+937	Delubrum Reginae	761	Delubrum Reginae (Savage)	2405	???	duty	761	hb0	Hollow Bastion	yes
+938	Paglth'an	777	Paglth'an	24	Thanalan	duty	777	lk0	Pride Lands	yes
+939	The Diadem	753	the Diadem	497	Abalathia's Spine	duty	753	hb1	Hollow Bastion • white	yes
+940	The Battlehall	755	Triple Triad Open Tournament	24	Thanalan	duty	755	tt2	Twilight Town • sorcerer	yes
+941	The Battlehall	756	Triple Triad Invitational Parlor	24	Thanalan	duty	756	tt2	Twilight Town • sorcerer	yes
+942	Sphere of Naught	749	Eden's Promise: Umbra	2950	Norvrandt	duty	749	eh0	The World That Never Was	yes
+943	Laxan Loft	747	Eden's Promise: Litany	2950	Norvrandt	duty	747	bb0	Beast's Castle	yes
+944	Bygone Gaol	751	Eden's Promise: Anamorphosis	2950	Norvrandt	duty	751	eh0	The World That Never Was	yes
+945	The Garden of Nowhere	758	Eden's Promise: Eternity	2950	Norvrandt	duty	758	eh0	The World That Never Was	yes
+946	Sphere of Naught	750	Eden's Promise: Umbra (Savage)	2950	Norvrandt	duty	750	eh0	The World That Never Was	yes
+947	Laxan Loft	748	Eden's Promise: Litany (Savage)	2950	Norvrandt	duty	748	bb0	Beast's Castle	yes
+948	Bygone Gaol	752	Eden's Promise: Anamorphosis (Savage)	2950	Norvrandt	duty	752	eh0	The World That Never Was	yes
+949	The Garden of Nowhere	759	Eden's Promise: Eternity (Savage)	2950	Norvrandt	duty	759	eh0	The World That Never Was	yes
+950	G-Savior Deck	781	the Cloud Deck	2405	???	duty	781	hb0	Hollow Bastion	yes
+951	G-Savior Deck	782	the Cloud Deck (Extreme)	2405	???	duty	782	hb0	Hollow Bastion	yes
+952	The Tower of Zot	783	the Tower of Zot	3703	Ilsabard	duty	783	hb2	Hollow Bastion • dark	yes
+953		0		0		default	0	zz0	Classic	no
+954	The Navel	764	The Great Ship Vylbrand	22	La Noscea	duty	764	he1	Underworld	yes
+955	The Last Trace	765	Fit for a Queen	2405	???	duty	765	hb0	Hollow Bastion	yes
+956	Labyrinthos	0		3702	The Northern Empty	territory	956	hb0	Hollow Bastion	yes
+957	Thavnair	0		3703	Ilsabard	region	3703	al0	Agrabah	yes
+958	Garlemald	0		3703	Ilsabard	territory	958	hb0	Hollow Bastion	yes
+959	Mare Lamentorum	0		3704	The Sea of Stars	territory	959	hb1	Hollow Bastion • white	yes
+960	Ultima Thule	0		3704	The Sea of Stars	region	3704	eh0	The World That Never Was	yes
+961	Elpis	0		3705	The World Unsundered	region	3705	hb1	Hollow Bastion • white	yes
+962	Old Sharlayan	0		3702	The Northern Empty	territory	962	hb1	Hollow Bastion • white	yes
+963	Radz-at-Han	0		3703	Ilsabard	region	3703	al0	Agrabah	yes
+964	The Last Trace	0		2405	???	scene	964	hb0	Hollow Bastion	yes
+965	The Empty	0		2950	Norvrandt	scene	965	eh0	The World That Never Was	yes
+966	The Tower at Paradigm's Breach	779	the Tower at Paradigm's Breach	2950	Norvrandt	duty	779	wi0	Timeless River	yes
+967	Castrum Marinum Drydocks	0		24	Thanalan	scene	967	tr0	Space Paranoids	yes
+968	Medias Res	788	Dragonsong's Reprise (Ultimate)	25	Coerthas	region	25	bb0	Beast's Castle	yes
+969	The Tower of Babil	785	the Tower of Babil	3703	Ilsabard	duty	785	tr0	Space Paranoids	yes
+970	Vanaspati	789	Vanaspati	3703	Ilsabard	duty	789	po0	Hundred Acre Wood	yes
+971	Lemures Headquarters	0		24	Thanalan	scene	971	nm0	Halloween Town	yes
+972		0		0		default	0	zz0	Classic	no
+973	The Dead Ends	792	the Dead Ends	3704	The Sea of Stars	duty	792	eh0	The World That Never Was	yes
+974	Ktisis Hyperboreia	787	Ktisis Hyperboreia	3705	The World Unsundered	duty	787	hb1	Hollow Bastion • white	yes
+975	Zadnor	778	Zadnor	2405	???	duty	778	hb0	Hollow Bastion	yes
+976	Smileton	794	Smileton	3704	The Sea of Stars	duty	794	tt0	Twilight Town	yes
+977	Carteneau Flats: Borderland Ruins	780	Death Unto Dawn	26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+978	The Aitiascope	786	the Aitiascope	3702	The Northern Empty	duty	786	eh0	The World That Never Was	yes
+979	Empyreum	0		25	Coerthas	region	25	bb0	Beast's Castle	yes
+980	Private Cottage - Empyreum	0		25	Coerthas	scene	980	bb0	Beast's Castle	yes
+981	Private House - Empyreum	0		25	Coerthas	scene	981	bb0	Beast's Castle	yes
+982	Private Mansion - Empyreum	0		25	Coerthas	scene	982	bb0	Beast's Castle	yes
+983	Private Chambers - Empyreum	0		25	Coerthas	scene	983	bb0	Beast's Castle	yes
+984	Company Workshop - Empyreum	0		25	Coerthas	scene	984	bb0	Beast's Castle	yes
+985	Ingleside Apartment Lobby	0		25	Coerthas	scene	985	bb0	Beast's Castle	yes
+986	The Stigma Dreamscape	784	the Stigma Dreamscape	3704	The Sea of Stars	duty	784	tt3	Twilight Town • terminal	yes
+987	Main Hall	0		3702	The Northern Empty	scene	987	hb1	Hollow Bastion • white	yes
+988		0		3703	Ilsabard	region	3703	al0	Agrabah	yes
+989		0		3702	The Northern Empty	region	3702	tt4	Twilight Town • silver	yes
+990	Andron	0		3702	The Northern Empty	scene	990	hb1	Hollow Bastion • white	yes
+991	G-Savior Deck	0		2405	???	scene	991	hb0	Hollow Bastion	yes
+992	The Dark Inside	802	the Dark Inside	3704	The Sea of Stars	duty	802	he1	Underworld	yes
+993	The Dark Inside	803	the Minstrel's Ballad: Zodiark's Fall	3704	The Sea of Stars	duty	803	he1	Underworld	yes
+994	The Phantoms' Feast	797	The Phantoms' Feast	23	The Black Shroud	duty	797	nm0	Halloween Town	yes
+995	The Mothercrystal	790	the Mothercrystal	3702	The Northern Empty	duty	790	hb1	Hollow Bastion • white	yes
+996	The Mothercrystal	791	the Minstrel's Ballad: Hydaelyn's Call	3702	The Northern Empty	duty	791	hb1	Hollow Bastion • white	yes
+997	The Final Day	796	the Final Day	3704	The Sea of Stars	duty	796	eh0	The World That Never Was	yes
+998	The Final Day	846	the Minstrel's Ballad: Endsinger's Aria	3704	The Sea of Stars	duty	846	eh0	The World That Never Was	yes
+999	Ingleside Apartment	0		25	Coerthas	scene	999	bb0	Beast's Castle	yes
+1000	The Excitatron 6000	819	the Excitatron 6000	3704	The Sea of Stars	duty	819	tt2	Twilight Town • sorcerer	yes
+1001	Strategy Room	0		25	Coerthas	scene	1001	hb1	Hollow Bastion • white	yes
+1002	The Gates of Pandæmonium	808	Asphodelos: The First Circle	3705	The World Unsundered	duty	808	hb2	Hollow Bastion • dark	yes
+1003	The Gates of Pandæmonium	809	Asphodelos: The First Circle (Savage)	3705	The World Unsundered	duty	809	hb2	Hollow Bastion • dark	yes
+1004	The Stagnant Limbo	810	Asphodelos: The Second Circle	3705	The World Unsundered	duty	810	nm0	Halloween Town	yes
+1005	The Stagnant Limbo	811	Asphodelos: The Second Circle (Savage)	3705	The World Unsundered	duty	811	nm0	Halloween Town	yes
+1006	The Fervid Limbo	806	Asphodelos: The Third Circle	3705	The World Unsundered	duty	806	he1	Underworld	yes
+1007	The Fervid Limbo	807	Asphodelos: The Third Circle (Savage)	3705	The World Unsundered	duty	807	he1	Underworld	yes
+1008	The Sanguine Limbo	800	Asphodelos: The Fourth Circle	3705	The World Unsundered	duty	800	bb0	Beast's Castle	yes
+1009	The Sanguine Limbo	801	Asphodelos: The Fourth Circle (Savage)	3705	The World Unsundered	duty	801	bb0	Beast's Castle	yes
+1010	Magna Glacies	812	A Frosty Reception	3703	Ilsabard	duty	812	hb0	Hollow Bastion	yes
+1011	Garlemald	793	In from the Cold	3703	Ilsabard	duty	793	hb0	Hollow Bastion	yes
+1012	Magna Glacies	804	As the Heavens Burn	3703	Ilsabard	duty	804	hb0	Hollow Bastion	yes
+1013	Beyond the Stars	798	Endwalker	3704	The Sea of Stars	duty	798	eh0	The World That Never Was	yes
+1014	Elpis	795	Worthy of His Back	3705	The World Unsundered	duty	795	hb1	Hollow Bastion • white	yes
+1015	Central Shroud	805	A Path Unveiled	23	The Black Shroud	duty	805	po0	Hundred Acre Wood	yes
+1016	Sastasha	799	To Calmer Seas	22	La Noscea	duty	799	ca0	Port Royal	yes
+1017	The Swallow's Compass	818	Laid to Rest	2401	Othard	duty	818	mu0	Land of Dragons	yes
+1018	The Vault	815	Ever March Heavensward	25	Coerthas	duty	815	bb0	Beast's Castle	yes
+1019	The Peaks	820	The Gift of Mercy	2400	Gyr Abania	duty	820	lk0	Pride Lands	yes
+1020	Cutter's Cry	814	The Harvest Begins	24	Thanalan	duty	814	al0	Agrabah	yes
+1021	Dusk Vigil	816	The Killing Art	25	Coerthas	duty	816	bb0	Beast's Castle	yes
+1022	Saint Mocianne's Arboretum	813	Sage's Focus	498	Dravania	duty	813	po0	Hundred Acre Wood	yes
+1023	The Dravanian Forelands	817	Life Ephemeral, Path Eternal	498	Dravania	duty	817	po0	Hundred Acre Wood	yes
+1024	The Nethergate	0		3703	Ilsabard	scene	1024	he1	Underworld	yes
+1025	The Gates of Pandæmonium	0		3705	The World Unsundered	scene	1025	hb2	Hollow Bastion • dark	yes
+1026	Beyond the Stars	0		3704	The Sea of Stars	scene	1026	eh0	The World That Never Was	yes
+1027	Ultima Thule	0		3704	The Sea of Stars	region	3704	eh0	The World That Never Was	yes
+1028	The Dark Inside	0		3704	The Sea of Stars	scene	1028	he1	Underworld	yes
+1029	The Final Day	0		3704	The Sea of Stars	scene	1029	eh0	The World That Never Was	yes
+1030	The Mothercrystal	0		3702	The Northern Empty	scene	1030	hb1	Hollow Bastion • white	yes
+1031	Propylaion	0		3705	The World Unsundered	region	3705	hb1	Hollow Bastion • white	yes
+1032	The Palaistra	0		2405	???	scene	1032	he0	Olympus Coliseum	yes
+1033	The Volcanic Heart	0		2405	???	scene	1033	he1	Underworld	yes
+1034	Cloud Nine	0		2405	???	scene	1034	hb1	Hollow Bastion • white	yes
+1035		0		0		default	0	zz0	Classic	no
+1036	Sastasha	4	Sastasha	22	La Noscea	duty	4	ca0	Port Royal	yes
+1037	The Tam-Tara Deepcroft	2	the Tam-Tara Deepcroft	23	The Black Shroud	duty	2	nm0	Halloween Town	yes
+1038	Copperbell Mines	3	Copperbell Mines	24	Thanalan	duty	3	dc1	Disney Castle • dark	yes
+1039	The Thousand Maws of Toto-Rak	1	the Thousand Maws of Toto-Rak	23	The Black Shroud	duty	1	nm0	Halloween Town	yes
+1040	Haukke Manor	6	Haukke Manor	23	The Black Shroud	duty	6	bb0	Beast's Castle	yes
+1041	Brayflox's Longstop	8	Brayflox's Longstop	22	La Noscea	duty	8	po0	Hundred Acre Wood	yes
+1042	Stone Vigil	11	the Stone Vigil	25	Coerthas	duty	11	bb0	Beast's Castle	yes
+1043	Castrum Meridianum	15	Castrum Meridianum	24	Thanalan	duty	15	tr0	Space Paranoids	yes
+1044	The Praetorium	16	the Praetorium	24	Thanalan	duty	16	tr0	Space Paranoids	yes
+1045	Bowl of Embers	56	the Bowl of Embers	24	Thanalan	duty	56	he1	Underworld	yes
+1046	The Navel	57	the Navel	22	La Noscea	duty	57	he1	Underworld	yes
+1047	The Howling Eye	58	the Howling Eye	25	Coerthas	duty	58	hb1	Hollow Bastion • white	yes
+1048	Porta Decumana	830	the Porta Decumana	24	Thanalan	duty	830	tr0	Space Paranoids	yes
+1049	Western Thanalan	865	Cape Westwind	24	Thanalan	duty	865	al0	Agrabah	yes
+1050	Alzadaal's Legacy	844	Alzadaal's Legacy	3703	Ilsabard	duty	844	lm0	Atlantica	yes
+1051	The Tower of Babil	845	Forlorn Glory	3703	Ilsabard	duty	845	tr0	Space Paranoids	yes
+1052	The Porta Decumana	867	Devastation	24	Thanalan	duty	867	tr0	Space Paranoids	yes
+1053	The Porta Decumana	0		24	Thanalan	scene	1053	tr0	Space Paranoids	yes
+1054	Aglaia	866	Aglaia	2405	???	duty	866	he0	Olympus Coliseum	yes
+1055	Unnamed Island	0		2405	???	territory	1055	po0	Hundred Acre Wood	yes
+1056	Alzadaal's Legacy	0		3703	Ilsabard	scene	1056	lm0	Atlantica	yes
+1057	Restricted Archives	0		3702	The Northern Empty	region	3702	tt4	Twilight Town • silver	yes
+1058	The Palaistra	0		2405	???	scene	1058	he0	Olympus Coliseum	yes
+1059	The Volcanic Heart	0		2405	???	scene	1059	he1	Underworld	yes
+1060	Cloud Nine	0		2405	???	scene	1060	hb1	Hollow Bastion • white	yes
+1061	The Omphalos	0		2405	???	scene	1061	he0	Olympus Coliseum	yes
+1062	Snowcloak	27	Snowcloak	25	Coerthas	duty	27	hb1	Hollow Bastion • white	yes
+1063	The Keeper of the Lake	32	the Keeper of the Lake	26	Mor Dhona	duty	32	hb0	Hollow Bastion	yes
+1064	Sohm Al	37	Sohm Al	498	Dravania	duty	37	hb1	Hollow Bastion • white	yes
+1065	The Aery	39	the Aery	498	Dravania	duty	39	hb2	Hollow Bastion • dark	yes
+1066	The Vault	34	the Vault	25	Coerthas	duty	34	bb0	Beast's Castle	yes
+1067	Thornmarch	66	Thornmarch (Hard)	23	The Black Shroud	duty	66	po0	Hundred Acre Wood	yes
+1068	Steps of Faith	885	the Steps of Faith	25	Coerthas	region	25	bb0	Beast's Castle	yes
+1069	The Sil'dihn Subterrane	868	the Sil'dihn Subterrane	24	Thanalan	duty	868	al0	Agrabah	yes
+1070	The Fell Court of Troia	869	the Fell Court of Troia	2405	???	duty	869	hb2	Hollow Bastion • dark	yes
+1071	Storm's Crown	870	Storm's Crown	2405	???	duty	870	hb2	Hollow Bastion • dark	yes
+1072	Storm's Crown	871	Storm's Crown (Extreme)	2405	???	duty	871	hb2	Hollow Bastion • dark	yes
+1073	Elysion	0		3704	The Sea of Stars	territory	1073	tt5	Twilight Town • gold	yes
+1074		0		0		default	0	zz0	Classic	no
+1075	Another Sil'dihn Subterrane	878	Another Sil'dihn Subterrane	24	Thanalan	duty	878	al0	Agrabah	yes
+1076	Another Sil'dihn Subterrane	879	Another Sil'dihn Subterrane (Savage)	24	Thanalan	duty	879	al0	Agrabah	yes
+1077	Zero's Domain	0		2405	???	scene	1077	hb2	Hollow Bastion • dark	yes
+1078	Meghaduta Guest Chambers	0		3703	Ilsabard	scene	1078	dc0	Disney Castle	yes
+1079	The Aitiascope	0		3702	The Northern Empty	scene	1079	eh0	The World That Never Was	yes
+1080		0		0		default	0	zz0	Classic	no
+1081	The Caustic Purgatory	872	Abyssos: The Fifth Circle	3705	The World Unsundered	duty	872	he1	Underworld	yes
+1082	The Caustic Purgatory	873	Abyssos: The Fifth Circle (Savage)	3705	The World Unsundered	duty	873	he1	Underworld	yes
+1083	The Pestilent Purgatory	880	Abyssos: The Sixth Circle	3705	The World Unsundered	duty	880	he1	Underworld	yes
+1084	The Pestilent Purgatory	881	Abyssos: The Sixth Circle (Savage)	3705	The World Unsundered	duty	881	he1	Underworld	yes
+1085	The Hollow Purgatory	876	Abyssos: The Seventh Circle	3705	The World Unsundered	duty	876	he1	Underworld	yes
+1086	The Hollow Purgatory	877	Abyssos: The Seventh Circle (Savage)	3705	The World Unsundered	duty	877	he1	Underworld	yes
+1087	Stygian Insenescence Cells	883	Abyssos: The Eighth Circle	3705	The World Unsundered	duty	883	hb0	Hollow Bastion	yes
+1088	Stygian Insenescence Cells	884	Abyssos: The Eighth Circle (Savage)	3705	The World Unsundered	duty	884	hb0	Hollow Bastion	yes
+1089	The Fell Court of Troia	0		2405	???	scene	1089	hb2	Hollow Bastion • dark	yes
+1090		0		0		default	0	zz0	Classic	no
+1091	The Fell Court of Troia	874	Where Everything Begins	2405	???	duty	874	hb2	Hollow Bastion • dark	yes
+1092	Storm's Crown	0		2405	???	scene	1092	hb2	Hollow Bastion • dark	yes
+1093	Stygian Insenescence Cells	0		3705	The World Unsundered	scene	1093	hb0	Hollow Bastion	yes
+1094	Sneaky Hollow	0		23	The Black Shroud	territory	1094	nm0	Halloween Town	yes
+1095	Mount Ordeals	886	Mount Ordeals	3703	Ilsabard	duty	886	he1	Underworld	yes
+1096	Mount Ordeals	924	Mount Ordeals (Extreme)	3703	Ilsabard	duty	924	he1	Underworld	yes
+1097	Lapis Manalis	896	Lapis Manalis	3703	Ilsabard	duty	896	hb2	Hollow Bastion • dark	yes
+1098	Sylphstep	927	Leap of Faith	23	The Black Shroud	duty	927	po0	Hundred Acre Wood	yes
+1099	Eureka Orthos	897	Eureka Orthos (Floors 1-10)	26	Mor Dhona	duty	897	hb2	Hollow Bastion • dark	yes
+1100	Eureka Orthos	898	Eureka Orthos (Floors 11-20)	26	Mor Dhona	duty	898	dc1	Disney Castle • dark	yes
+1101	Eureka Orthos	899	Eureka Orthos (Floors 21-30)	26	Mor Dhona	duty	899	tr0	Space Paranoids	yes
+1102	Eureka Orthos	900	Eureka Orthos (Floors 31-40)	26	Mor Dhona	duty	900	tr0	Space Paranoids	yes
+1103	Eureka Orthos	901	Eureka Orthos (Floors 41-50)	26	Mor Dhona	duty	901	he1	Underworld	yes
+1104	Eureka Orthos	902	Eureka Orthos (Floors 51-60)	26	Mor Dhona	duty	902	he1	Underworld	yes
+1105	Eureka Orthos	903	Eureka Orthos (Floors 61-70)	26	Mor Dhona	duty	903	he1	Underworld	yes
+1106	Eureka Orthos	904	Eureka Orthos (Floors 71-80)	26	Mor Dhona	duty	904	he1	Underworld	yes
+1107	Eureka Orthos	905	Eureka Orthos (Floors 81-90)	26	Mor Dhona	duty	905	eh0	The World That Never Was	yes
+1108	Eureka Orthos	906	Eureka Orthos (Floors 91-100)	26	Mor Dhona	duty	906	eh0	The World That Never Was	yes
+1109	The Great Gubal Library	31	the Great Gubal Library	498	Dravania	duty	31	tt2	Twilight Town • sorcerer	yes
+1110	Aetherochemical Research Facility	38	the Aetherochemical Research Facility	497	Abalathia's Spine	duty	38	tr0	Space Paranoids	yes
+1111	The Antitower	141	the Antitower	498	Dravania	duty	141	tt2	Twilight Town • sorcerer	yes
+1112	Sohr Khai	171	Sohr Khai	498	Dravania	duty	171	hb1	Hollow Bastion • white	yes
+1113	Xelphatol	182	Xelphatol	25	Coerthas	duty	182	lk0	Pride Lands	yes
+1114	Baelsar's Wall	219	Baelsar's Wall	23	The Black Shroud	duty	219	tr0	Space Paranoids	yes
+1115	The Tower of Babil	907	Generational Bonding	3703	Ilsabard	duty	907	tr0	Space Paranoids	yes
+1116	The Clockwork Castletown	0		2405	???	scene	1116	mu0	Land of Dragons	yes
+1117	The Clockwork Castletown	0		2405	???	scene	1117	mu0	Land of Dragons	yes
+1118	Euphrosyne	911	Euphrosyne	2405	???	duty	911	he0	Olympus Coliseum	yes
+1119	Lapis Manalis	0		3703	Ilsabard	scene	1119	hb2	Hollow Bastion • dark	yes
+1120	Garlemald	910	An Unforeseen Bargain	3703	Ilsabard	duty	910	hb0	Hollow Bastion	yes
+1121		0		0		default	0	zz0	Classic	no
+1122	The Interdimensional Rift	908	the Omega Protocol (Ultimate)	2405	???	duty	908	tr0	Space Paranoids	yes
+1123	The Shifting Gymnasion Agonon	909	the Shifting Gymnasion Agonon	3705	The World Unsundered	duty	909	he0	Olympus Coliseum	yes
+1124	Eureka Orthos	0		26	Mor Dhona	scene	1124	tr0	Space Paranoids	yes
+1125	Khadga	0		3703	Ilsabard	scene	1125	al0	Agrabah	yes
+1126	The Aetherfont	822	the Aetherfont	3702	The Northern Empty	duty	822	hb1	Hollow Bastion • white	yes
+1127	The Fold	1012	React to Attack Markers	22	La Noscea	duty	1012	he0	Olympus Coliseum	yes
+1128	The Fold	1013	React to Floor Markers	22	La Noscea	duty	1013	he0	Olympus Coliseum	yes
+1129	The Fold	1014	React to Advanced Visual Indicators	22	La Noscea	duty	1014	he0	Olympus Coliseum	yes
+1130		0		0		default	0	zz0	Classic	no
+1131		0		0		default	0	zz0	Classic	no
+1132		0		0		default	0	zz0	Classic	no
+1133		0		0		default	0	zz0	Classic	no
+1134		0		0		default	0	zz0	Classic	no
+1135		0		0		default	0	zz0	Classic	no
+1136	The Gilded Araya	944	the Gilded Araya	3703	Ilsabard	duty	944	tt5	Twilight Town • gold	yes
+1137	Mount Rokkon	945	Mount Rokkon	2402	Hingashi	duty	945	mu0	Land of Dragons	yes
+1138	The Red Sands	0		2405	???	scene	1138	al0	Agrabah	yes
+1139	The Red Sands	0		2405	???	scene	1139	al0	Agrabah	yes
+1140	The Voidcast Dais	949	the Voidcast Dais	2405	???	duty	949	hb2	Hollow Bastion • dark	yes
+1141	The Voidcast Dais	950	the Voidcast Dais (Extreme)	2405	???	duty	950	hb2	Hollow Bastion • dark	yes
+1142	The Sirensong Sea	238	the Sirensong Sea	22	La Noscea	duty	238	ca0	Port Royal	yes
+1143	Bardam's Mettle	240	Bardam's Mettle	2401	Othard	duty	240	lk0	Pride Lands	yes
+1144	Doma Castle	241	Doma Castle	2401	Othard	duty	241	mu0	Land of Dragons	yes
+1145	Castrum Abania	242	Castrum Abania	2400	Gyr Abania	duty	242	tr0	Space Paranoids	yes
+1146	Ala Mhigo	247	Ala Mhigo	2400	Gyr Abania	duty	247	al0	Agrabah	yes
+1147	The Aetherial Slough	936	Anabaseios: The Ninth Circle	3702	The Northern Empty	duty	936	eh0	The World That Never Was	yes
+1148	The Aetherial Slough	937	Anabaseios: The Ninth Circle (Savage)	3702	The Northern Empty	duty	937	eh0	The World That Never Was	yes
+1149	The Dæmons' Nest	938	Anabaseios: The Tenth Circle	3702	The Northern Empty	duty	938	hb2	Hollow Bastion • dark	yes
+1150	The Dæmons' Nest	939	Anabaseios: The Tenth Circle (Savage)	3702	The Northern Empty	duty	939	hb2	Hollow Bastion • dark	yes
+1151	The Chamber of Fourteen	940	Anabaseios: The Eleventh Circle	3702	The Northern Empty	duty	940	tt5	Twilight Town • gold	yes
+1152	The Chamber of Fourteen	941	Anabaseios: The Eleventh Circle (Savage)	3702	The Northern Empty	duty	941	tt5	Twilight Town • gold	yes
+1153	Ascension	942	Anabaseios: The Twelfth Circle	3702	The Northern Empty	duty	942	hb1	Hollow Bastion • white	yes
+1154	Ascension	943	Anabaseios: The Twelfth Circle (Savage)	3702	The Northern Empty	duty	943	hb1	Hollow Bastion • white	yes
+1155	Another Mount Rokkon	946	Another Mount Rokkon	2402	Hingashi	duty	946	mu0	Land of Dragons	yes
+1156	Another Mount Rokkon	947	Another Mount Rokkon (Savage)	2402	Hingashi	duty	947	mu0	Land of Dragons	yes
+1157		0		0		default	0	zz0	Classic	no
+1158	The Dæmons' Nest	0		3702	The Northern Empty	scene	1158	hb2	Hollow Bastion • dark	yes
+1159	The Voidcast Dais	0		2405	???	scene	1159	hb2	Hollow Bastion • dark	yes
+1160	Senatus	0		3703	Ilsabard	scene	1160	hb0	Hollow Bastion	yes
+1161	Estinien's Chambers	0		3703	Ilsabard	scene	1161	tt4	Twilight Town • silver	yes
+1162	The Red Moon	0		2405	???	scene	1162	he1	Underworld	yes
+1163	The Endeavor	952	Ocean Fishing	3443	The High Seas	duty	952	ca0	Port Royal	yes
+1164	The Lunar Subterrane	823	the Lunar Subterrane	2405	???	duty	823	he1	Underworld	yes
+1165	Blunderville	958	Blunderville	24	Thanalan	duty	958	tt2	Twilight Town • sorcerer	yes
+1166	The Memory of Embers	959	Memory of Embers	2405	???	duty	959	dc1	Disney Castle • dark	yes
+1167	Ihuykatumu	826	Ihuykatumu	4500	Yok Tural	duty	826	ca0	Port Royal	yes
+1168	The Abyssal Fracture	964	the Abyssal Fracture	2405	???	duty	964	hb2	Hollow Bastion • dark	yes
+1169	The Abyssal Fracture	965	the Abyssal Fracture (Extreme)	2405	???	duty	965	hb2	Hollow Bastion • dark	yes
+1170	Sunperch	0		4500	Yok Tural	scene	1170	dc0	Disney Castle	yes
+1171	Earthen Sky Hideout	0		4501	Xak Tural	scene	1171	lk0	Pride Lands	yes
+1172	The Drowned City of Skalla	279	the Drowned City of Skalla	2400	Gyr Abania	duty	279	lm0	Atlantica	yes
+1173	The Burn	585	the Burn	2401	Othard	duty	585	al0	Agrabah	yes
+1174	The Ghimlyt Dark	611	the Ghimlyt Dark	2400	Gyr Abania	duty	611	hb0	Hollow Bastion	yes
+1175		0		0		default	0	zz0	Classic	no
+1176	Aloalo Island	961	Aloalo Island	2405	???	duty	961	ca0	Port Royal	yes
+1177	The Aetherfont	960	The Game Is Afoot	3702	The Northern Empty	duty	960	hb1	Hollow Bastion • white	yes
+1178	Thaleia	962	Thaleia	2405	???	duty	962	he0	Olympus Coliseum	yes
+1179	Another Aloalo Island	979	Another Aloalo Island	2405	???	duty	979	ca0	Port Royal	yes
+1180	Another Aloalo Island	980	Another Aloalo Island (Savage)	2405	???	duty	980	ca0	Port Royal	yes
+1181	The Abyssal Fracture	0		2405	???	scene	1181	hb2	Hollow Bastion • dark	yes
+1182	Thaleia	0		2405	???	scene	1182	he0	Olympus Coliseum	yes
+1183	The Gilded Araya	0		3703	Ilsabard	scene	1183	tt5	Twilight Town • gold	yes
+1184	The Lunar Subterrane	0		2405	???	scene	1184	he1	Underworld	yes
+1185	Tuliyollal	0		4500	Yok Tural	territory	1185	ca0	Port Royal	yes
+1186	Solution Nine	0		4501	Xak Tural	region	4501	tr0	Space Paranoids	yes
+1187	Urqopacha	0		4500	Yok Tural	region	4500	lk0	Pride Lands	yes
+1188	Kozama'uka	0		4500	Yok Tural	territory	1188	po0	Hundred Acre Wood	yes
+1189	Yak T'el	0		4500	Yok Tural	territory	1189	po0	Hundred Acre Wood	yes
+1190	Shaaloani	0		4501	Xak Tural	territory	1190	lk0	Pride Lands	yes
+1191	Heritage Found	0		4501	Xak Tural	territory	1191	hb0	Hollow Bastion	yes
+1192	Living Memory	0		4502	Unlost World	territory	1192	tt5	Twilight Town • gold	yes
+1193	Worqor Zormor	824	Worqor Zormor	4500	Yok Tural	duty	824	hb1	Hollow Bastion • white	yes
+1194	The Skydeep Cenote	829	the Skydeep Cenote	4500	Yok Tural	duty	829	lm0	Atlantica	yes
+1195	Worqor Lar Dor	832	Worqor Lar Dor	4500	Yok Tural	duty	832	he0	Olympus Coliseum	yes
+1196	Worqor Lar Dor	833	Worqor Lar Dor (Extreme)	4500	Yok Tural	duty	833	he0	Olympus Coliseum	yes
+1197	Blunderville Square	0		24	Thanalan	territory	1197	tt2	Twilight Town • sorcerer	yes
+1198	Vanguard	831	Vanguard	4501	Xak Tural	duty	831	tr0	Space Paranoids	yes
+1199	Alexandria	827	Alexandria	4502	Unlost World	duty	827	tt0	Twilight Town	yes
+1200	Summit of Everkeep	995	Everkeep	4501	Xak Tural	duty	995	tr0	Space Paranoids	yes
+1201	Summit of Everkeep	996	Everkeep (Extreme)	4501	Xak Tural	duty	996	tr0	Space Paranoids	yes
+1202	Interphos	984	the Interphos	4502	Unlost World	duty	984	tr0	Space Paranoids	yes
+1203	Tender Valley	834	Tender Valley	4501	Xak Tural	duty	834	al0	Agrabah	yes
+1204	Strayborough	981	The Strayborough Deadwalk	4502	Unlost World	duty	981	nm0	Halloween Town	yes
+1205	The For'ard Cabins	0		4500	Yok Tural	scene	1205	ca0	Port Royal	yes
+1206	Main Deck	0		3702	The Northern Empty	scene	1206	ca0	Port Royal	yes
+1207	The Backroom	0		4501	Xak Tural	scene	1207	tt3	Twilight Town • terminal	yes
+1208	Origenics	825	Origenics	4501	Xak Tural	duty	825	tr0	Space Paranoids	yes
+1209	Cenote Ja Ja Gural	993	Cenote Ja Ja Gural	4500	Yok Tural	duty	993	lm0	Atlantica	yes
+1210	Sunperch	828	A Father First	4500	Yok Tural	duty	828	dc0	Disney Castle	yes
+1211	Yak T'el	983	Taking a Stand	4500	Yok Tural	duty	983	lk0	Pride Lands	yes
+1212	Yak T'el	982	The Feat of the Brotherhood	4500	Yok Tural	duty	982	po0	Hundred Acre Wood	yes
+1213	Solution Nine	998	The Protector and the Destroyer	4501	Xak Tural	duty	998	tr0	Space Paranoids	yes
+1214	The Sea of Clouds	1003	Dreams of a New Day	497	Abalathia's Spine	duty	1003	hb1	Hollow Bastion • white	yes
+1215	Brayflox's Longstop	994	An Antidote for Anarchy	22	La Noscea	duty	994	po0	Hundred Acre Wood	yes
+1216	Bardam's Mettle	997	A Hunter True	2401	Othard	duty	997	lk0	Pride Lands	yes
+1217	Ala Mhigo	999	The Mightiest Shield	2400	Gyr Abania	duty	999	dc0	Disney Castle	yes
+1218	Khadga	1001	Heroes and Pretenders	3703	Ilsabard	duty	1001	al0	Agrabah	yes
+1219	Vanguard	0		4501	Xak Tural	scene	1219	tr0	Space Paranoids	yes
+1220	Summit of Everkeep	0		4501	Xak Tural	scene	1220	tr0	Space Paranoids	yes
+1221	Interphos	0		4502	Unlost World	scene	1221	tr0	Space Paranoids	yes
+1222	Skydeep Cenote Inner Chamber	0		4500	Yok Tural	scene	1222	lm0	Atlantica	yes
+1223	Tritails Training	0		4501	Xak Tural	scene	1223	he0	Olympus Coliseum	yes
+1224	Greenroom	0		4501	Xak Tural	scene	1224	he0	Olympus Coliseum	yes
+1225	Scratching Ring	985	AAC Light-heavyweight M1	4501	Xak Tural	duty	985	he0	Olympus Coliseum	yes
+1226	Scratching Ring	986	AAC Light-heavyweight M1 (Savage)	4501	Xak Tural	duty	986	he0	Olympus Coliseum	yes
+1227	Lovely Lovering	987	AAC Light-heavyweight M2	4501	Xak Tural	duty	987	tt2	Twilight Town • sorcerer	yes
+1228	Lovely Lovering	988	AAC Light-heavyweight M2 (Savage)	4501	Xak Tural	duty	988	tt2	Twilight Town • sorcerer	yes
+1229	Blasting Ring	989	AAC Light-heavyweight M3	4501	Xak Tural	duty	989	he0	Olympus Coliseum	yes
+1230	Blasting Ring	990	AAC Light-heavyweight M3 (Savage)	4501	Xak Tural	duty	990	he0	Olympus Coliseum	yes
+1231	The Thundering	991	AAC Light-heavyweight M4	4501	Xak Tural	duty	991	tr0	Space Paranoids	yes
+1232	The Thundering	992	AAC Light-heavyweight M4 (Savage)	4501	Xak Tural	duty	992	tr0	Space Paranoids	yes
+1233	Manor Basement	1000	Mind over Manor	23	The Black Shroud	duty	1000	nm0	Halloween Town	yes
+1234	Dreamlike Palace	966	Somewhere Only She Knows	2405	???	duty	966	tt2	Twilight Town • sorcerer	yes
+1235	Central Thanalan	925	Fangs of the Viper	24	Thanalan	duty	925	al0	Agrabah	yes
+1236	Southern Thanalan	1002	Vengeance of the Viper	24	Thanalan	duty	1002	al0	Agrabah	yes
+1237	Sinus Ardorum	0		3704	The Sea of Stars	territory	1237	tr0	Space Paranoids	yes
+1238	A Future Rewritten	1006	Futures Rewritten (Ultimate)	2950	Norvrandt	duty	1006	hb1	Hollow Bastion • white	yes
+1239		0		0		default	0	zz0	Classic	no
+1240		0		0		default	0	zz0	Classic	no
+1241	Sphere of Naught	1010	the Cloud of Darkness (Chaotic)	26	Mor Dhona	duty	1010	eh0	The World That Never Was	yes
+1242	Yuweyawata	1008	Yuweyawata Field Station	4501	Xak Tural	duty	1008	tr0	Space Paranoids	yes
+1243	Interphos	1017	the Minstrel's Ballad: Sphene's Burden	4501	Xak Tural	duty	1017	tr0	Space Paranoids	yes
+1244	Shaaloani	1009	The Warmth of Family	4501	Xak Tural	duty	1009	lk0	Pride Lands	yes
+1245	Halatali	7	Halatali	24	Thanalan	duty	7	he0	Olympus Coliseum	yes
+1246	Zorgor the Boundless	1016	Bar the Passage	4501	Xak Tural	duty	1016	lk0	Pride Lands	yes
+1247	Starlight Stalls	0		23	The Black Shroud	scene	1247	nm1	Christmas Town	yes
+1248	Jeuno: The First Walk	1015	Jeuno: The First Walk	2405	???	duty	1015	tt0	Twilight Town	yes
+1249		0		0		default	0	zz0	Classic	yes
+1250		0		0		default	0	zz0	Classic	yes
+1251		0		0		default	0	zz0	Classic	yes
+1252	South Horn	1018	the Occult Crescent: South Horn	2405	???	duty	1018	po0	Hundred Acre Wood	yes
+1253	Starlight Stalls	0		23	The Black Shroud	territory	1253	nm1	Christmas Town	yes
+1254	Yuweyawata	0		4501	Xak Tural	scene	1254	tr0	Space Paranoids	yes
+1255	Hall of the Unbound	0		24	Thanalan	scene	1255	he0	Olympus Coliseum	yes
+1256	Groovy Ring	1019	AAC Cruiserweight M1	4501	Xak Tural	duty	1019	tt2	Twilight Town • sorcerer	yes
+1257	Groovy Ring	1020	AAC Cruiserweight M1 (Savage)	4501	Xak Tural	duty	1020	tt2	Twilight Town • sorcerer	yes
+1258	Rebel Ring	1021	AAC Cruiserweight M2	4501	Xak Tural	duty	1021	tt2	Twilight Town • sorcerer	yes
+1259	Rebel Ring	1022	AAC Cruiserweight M2 (Savage)	4501	Xak Tural	duty	1022	tt2	Twilight Town • sorcerer	yes
+1260	Demolition Site	1023	AAC Cruiserweight M3	4501	Xak Tural	duty	1023	hb0	Hollow Bastion	yes
+1261	Demolition Site	1024	AAC Cruiserweight M3 (Savage)	4501	Xak Tural	duty	1024	hb0	Hollow Bastion	yes
+1262	Hunter's Ring	1025	AAC Cruiserweight M4	4501	Xak Tural	duty	1025	hb1	Hollow Bastion • white	yes
+1263	Hunter's Ring	1026	AAC Cruiserweight M4 (Savage)	4501	Xak Tural	duty	1026	hb1	Hollow Bastion • white	yes
+1264	Lower Jeuno	0		2405	???	scene	1264	tt0	Twilight Town	yes
+1265	Lower Jeuno	0		2405	???	territory	1265	tt0	Twilight Town	yes
+1266	The Underkeep	1027	the Underkeep	4501	Xak Tural	duty	1027	bb0	Beast's Castle	yes
+1267	The Sunken Temple of Qarn	9	the Sunken Temple of Qarn	24	Thanalan	duty	9	al0	Agrabah	yes
+1268	Break Room	0		4501	Xak Tural	region	4501	tr0	Space Paranoids	yes
+1269	Phantom Village	0		2405	???	scene	1269	tt0	Twilight Town	yes
+1270	Recollection	1030	Recollection	4501	Xak Tural	duty	1030	bb0	Beast's Castle	yes
+1271	Recollection	1031	Recollection (Extreme)	4501	Xak Tural	duty	1031	bb0	Beast's Castle	yes
+1272		0		0		default	0	zz0	Classic	no
+1273	Carteneau Flats: Borderland Ruins	127	the Borderland Ruins (Secure)	26	Mor Dhona	region	26	hb0	Hollow Bastion	yes
+1274	Throne Room	0		4501	Xak Tural	scene	1274	eh0	The World That Never Was	yes
+1275	Recollection	0		4501	Xak Tural	scene	1275	bb0	Beast's Castle	yes
+1276	Demolition Site	0		4501	Xak Tural	scene	1276	hb0	Hollow Bastion	yes
+1277	Main Deck	0		2405	???	scene	1277	ca0	Port Royal	yes
+1278	Phantom Village	0		2405	???	scene	1278	tt0	Twilight Town	yes
+1279	Vault Oneiron	1060	Vault Oneiron	4502	Unlost World	duty	1060	tt5	Twilight Town • gold	yes
+1280	Pilgrim's Traverse	0		2950	Norvrandt	region	2950	tt4	Twilight Town • silver	yes
+1281	Pilgrim's Traverse	1032	Pilgrim's Traverse (Stones 1-10)	2950	Norvrandt	duty	1032	hb1	Hollow Bastion • white	yes
+1282	Pilgrim's Traverse	1033	Pilgrim's Traverse (Stones 11-20)	2950	Norvrandt	duty	1033	dc1	Disney Castle • dark	yes
+1283	Pilgrim's Traverse	1034	Pilgrim's Traverse (Stones 21-30)	2950	Norvrandt	duty	1034	hb1	Hollow Bastion • white	yes
+1284	Pilgrim's Traverse	1035	Pilgrim's Traverse (Stones 31-40)	2950	Norvrandt	duty	1035	hb1	Hollow Bastion • white	yes
+1285	Pilgrim's Traverse	1036	Pilgrim's Traverse (Stones 41-50)	2950	Norvrandt	duty	1036	al0	Agrabah	yes
+1286	Pilgrim's Traverse	1037	Pilgrim's Traverse (Stones 51-60)	2950	Norvrandt	duty	1037	al0	Agrabah	yes
+1287	Pilgrim's Traverse	1038	Pilgrim's Traverse (Stones 61-70)	2950	Norvrandt	duty	1038	al0	Agrabah	yes
+1288	Pilgrim's Traverse	1039	Pilgrim's Traverse (Stones 71-80)	2950	Norvrandt	duty	1039	al0	Agrabah	yes
+1289	Pilgrim's Traverse	1040	Pilgrim's Traverse (Stones 81-90)	2950	Norvrandt	duty	1040	hb2	Hollow Bastion • dark	yes
+1290	Pilgrim's Traverse	1041	Pilgrim's Traverse (Stones 91-100)	2950	Norvrandt	duty	1041	hb2	Hollow Bastion • dark	yes
+1291	Phaenna	0		3704	The Sea of Stars	territory	1291	tr0	Space Paranoids	yes
+1292	The Meso Terminal	1028	the Meso Terminal	4502	Unlost World	duty	1028	tt3	Twilight Town • terminal	yes
+1293	The Bayside Battleground	0		2405	???	scene	1293	ca0	Port Royal	yes
+1294	The Bayside Battleground	0		2405	???	scene	1294	ca0	Port Royal	yes
+1295	The Ageless Necropolis	1061	the Ageless Necropolis	4502	Unlost World	duty	1061	hb2	Hollow Bastion • dark	yes
+1296	The Ageless Necropolis	1062	the Minstrel's Ballad: Necron's Embrace	4502	Unlost World	duty	1062	hb2	Hollow Bastion • dark	yes
+1297	Zirgorteh the Open-armed	0		4500	Yok Tural	scene	1297	lk0	Pride Lands	yes
+1298	The Pâtisserie	1045	the Pâtisserie	23	The Black Shroud	duty	1045	dc0	Disney Castle	yes
+1299	Containment Complex 10-29	0		4501	Xak Tural	scene	1299	tt3	Twilight Town • terminal	yes
+1300	The Windward Wilds	1043	the Windward Wilds	4501	Xak Tural	duty	1043	lk0	Pride Lands	yes
+1301	The Windward Wilds	0		4501	Xak Tural	territory	1301	lk0	Pride Lands	yes
+1302		0		0		default	0	zz0	Classic	no
+1303	Cutter's Cry	12	Cutter's Cry	24	Thanalan	duty	12	al0	Agrabah	yes
+1304	San d'Oria: The Second Walk	1058	San d'Oria: The Second Walk	2405	???	duty	1058	bb0	Beast's Castle	yes
+1305	Haunted Manor	0		23	The Black Shroud	scene	1305	nm0	Halloween Town	yes
+1306	The Windward Wilds	1044	the Windward Wilds (Extreme)	4501	Xak Tural	duty	1044	lk0	Pride Lands	yes
+1307	Hell on Rails	1076	Hell on Rails	4502	Unlost World	duty	1076	hb0	Hollow Bastion	yes
+1308	Hell on Rails	1077	Hell on Rails (Extreme)	4502	Unlost World	duty	1077	hb0	Hollow Bastion	yes
+1309	Starlight Stalls	0		23	The Black Shroud	territory	1309	nm1	Christmas Town	yes
+1310	Oizys	0		3704	The Sea of Stars	territory	1310	tr0	Space Paranoids	yes
+1311	Pilgrim's Traverse	1063	the Final Verse (Quantum)	2950	Norvrandt	duty	1063	hb2	Hollow Bastion • dark	yes
+1312	The Ageless Necropolis	0		4502	Unlost World	scene	1312	hb2	Hollow Bastion • dark	yes
+1313	Worqor Chirteh	1080	Worqor Chirteh (Triumph)	4500	Yok Tural	duty	1080	lk0	Pride Lands	yes
+1314	Mistwake	1064	Mistwake	4502	Unlost World	region	4502	tt0	Twilight Town	yes
+1315	The Merchant's Tale	1066	The Merchant's Tale	2405	???	duty	1066	al0	Agrabah	yes
+1316	The Merchant's Tale	1084	The Merchant's Tale (Advanced)	2405	???	duty	1084	al0	Agrabah	yes
+1317	Another Merchant's Tale	1079	Another Merchant's Tale	2405	???	duty	1079	es0	Sandstone • es0	yes
+1318		0		0		default	0	zz0	Classic	no
+1319	Auxesia	0		3704	The Sea of Stars	territory	1319	tr0	Space Paranoids	yes
+1320	Ring Noir	1068	AAC Heavyweight M1	4501	Xak Tural	duty	1068	he0	Olympus Coliseum	yes
+1321	Ring Noir	1069	AAC Heavyweight M1 (Savage)	4501	Xak Tural	duty	1069	he0	Olympus Coliseum	yes
+1322	The X-Ring	1070	AAC Heavyweight M2	4501	Xak Tural	duty	1070	lm0	Atlantica	yes
+1323	The X-Ring	1071	AAC Heavyweight M2 (Savage)	4501	Xak Tural	duty	1071	lm0	Atlantica	yes
+1324	The Crown	1072	AAC Heavyweight M3	4501	Xak Tural	duty	1072	he0	Olympus Coliseum	yes
+1325	The Crown	1073	AAC Heavyweight M3 (Savage)	4501	Xak Tural	duty	1073	he0	Olympus Coliseum	yes
+1326	Arcadia	1074	AAC Heavyweight M4	4501	Xak Tural	duty	1074	he0	Olympus Coliseum	yes
+1327	Arcadia	1075	AAC Heavyweight M4 (Savage)	4501	Xak Tural	duty	1075	he0	Olympus Coliseum	yes
+1328	Treno	1085	Where We Call Home	4502	Unlost World	duty	1085	tt0	Twilight Town	yes
+1329	Kanilokka Corpus Substructure	1087	Clotted Crime	4501	Xak Tural	duty	1087	tr0	Space Paranoids	yes
+1330	Dzemael Darkhold	13	Dzemael Darkhold	25	Coerthas	duty	13	bb0	Beast's Castle	yes
+1331	Aurum Vale	5	the Aurum Vale	25	Coerthas	duty	5	dc1	Disney Castle • dark	yes
+1332	Treno	0		4502	Unlost World	scene	1332	tt0	Twilight Town	yes
+1333	Pilgrim's Traverse	1065	the Final Verse	2950	Norvrandt	duty	1065	hb2	Hollow Bastion • dark	yes
+1334	Alexandria Crater	0		4502	Unlost World	scene	1334	tr0	Space Paranoids	yes
+1335	The Gold Saucer	0		24	Thanalan	territory	1335	tt2	Twilight Town • sorcerer	yes
+1336	Lilyswim	0		23	The Black Shroud	territory	1336	lm0	Atlantica	yes
+1337	The Maiden's Home	0		2405	???	scene	1337	bb0	Beast's Castle	yes
+1338	Bentini Depot	0		4502	Unlost World	scene	1338	tr0	Space Paranoids	yes
+1339	First Board of the Unbroken	0		23	The Black Shroud	territory	1339	tt2	Twilight Town • sorcerer	yes
+1340	Second Board of the Unbroken	0		23	The Black Shroud	territory	1340	tt2	Twilight Town • sorcerer	yes
+1341	Third Board of the Unbroken	0		23	The Black Shroud	territory	1341	tt2	Twilight Town • sorcerer	yes
+1342	First Master's Board	0		23	The Black Shroud	territory	1342	tt2	Twilight Town • sorcerer	yes
+1343	Second Master's Board	0		23	The Black Shroud	territory	1343	tt2	Twilight Town • sorcerer	yes
+1344	Tritails Training	0		4501	Xak Tural	scene	1344	he0	Olympus Coliseum	yes
+1345	The Clyteum	1011	the Clyteum	3703	Ilsabard	duty	1011	hb0	Hollow Bastion	yes
+1346	North Horn	1093	the Occult Crescent: North Horn	2405	???	duty	1093	al0	Agrabah	yes
+1347		0		0		default	0	zz0	Classic	no
+1348		0		0		default	0	zz0	Classic	no
+1349		0		0		default	0	zz0	Classic	no
+1350		0		0		default	0	zz0	Classic	no
+1351		0		0		default	0	zz0	Classic	no
+1352		0		0		default	0	zz0	Classic	no
+1353		0		0		default	0	zz0	Classic	no
+1354		0		0		default	0	zz0	Classic	no
+1355		0		0		default	0	zz0	Classic	no
+1356		0		0		default	0	zz0	Classic	no
+1357	Archeia Harmonias	0		2405	???	scene	1357	hb1	Hollow Bastion • white	yes
+1358	Archeia Harmonias	0		2405	???	scene	1358	hb1	Hollow Bastion • white	yes
+1359	The Gold Saucer	0		24	Thanalan	territory	1359	tt2	Twilight Town • sorcerer	yes
+1360	Keybound Square	0		24	Thanalan	region	24	al0	Agrabah	yes
+1361	The Unmaking	1115	the Unmaking	2405	???	duty	1115	he1	Underworld	yes
+1362	The Unmaking	1116	the Unmaking (Extreme)	2405	???	duty	1116	he1	Underworld	yes
+1363	Sigmascape V4.0	1094	Dancing Mad (Ultimate)	2400	Gyr Abania	duty	1094	eh0	The World That Never Was	yes
+1364	Unmoored Isle	0		2405	???	scene	1364	hb1	Hollow Bastion • white	yes
+1365	Unmoored Isle	0		2405	???	territory	1365	hb1	Hollow Bastion • white	yes
+1366	Dusk Vigil	36	the Dusk Vigil	25	Coerthas	duty	36	bb0	Beast's Castle	yes
+1367	Shisui of the Violet Tides	235	Shisui of the Violet Tides	2401	Othard	duty	235	lm0	Atlantica	yes
+1368	Windurst: The Third Walk	1117	Windurst: The Third Walk	2405	???	duty	1117	po0	Hundred Acre Wood	yes
+1369	The Dire Deepcroft	0		23	The Black Shroud	scene	1369	nm0	Halloween Town	yes
+1370	The Dire Deepcroft	0		23	The Black Shroud	territory	1370	nm0	Halloween Town	yes
+1371	Unmoored Isle	1101	A Rush of Cold Wind	2405	???	duty	1101	hb1	Hollow Bastion • white	yes
+1372	Transparency	1118	Shinryu's Domain (Unreal)	2400	Gyr Abania	duty	1118	hb1	Hollow Bastion • white	yes
+1373	The Unmaking	0		2405	???	scene	1373	he1	Underworld	yes
+1374		0		0		default	0	zz0	Classic	yes
+1375		0		0		default	0	zz0	Classic	yes
+1376		0		0		default	0	zz0	Classic	yes
+1377		0		0		default	0	zz0	Classic	no
+1378		0		0		default	0	zz0	Classic	no
+1379		0		0		default	0	zz0	Classic	no
+1380		0		0		default	0	zz0	Classic	no
+1381		0		0		default	0	zz0	Classic	no
+1382		0		0		default	0	zz0	Classic	no
+1383		0		0		default	0	zz0	Classic	no
+1384	Starlight Stalls	0		23	The Black Shroud	territory	1384	nm1	Christmas Town	yes
+1385		0		0		default	0	zz0	Classic	no
+1386		0		0		default	0	zz0	Classic	no
+1387		0		0		default	0	zz0	Classic	no
+1388		0		0		default	0	zz0	Classic	no
+1389		0		0		default	0	zz0	Classic	no

@@ -1,0 +1,7 @@
+* text=auto
+
+# Preserve catalog hashes and trailing empty fields.
+KingdomHeartsPlugin/CommandAssets/** -text whitespace=cr-at-eol
+*.tsv -text whitespace=-blank-at-eol
+*.png binary
+*.wav binary
